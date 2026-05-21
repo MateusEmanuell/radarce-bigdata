@@ -1262,31 +1262,76 @@ body {
     box-shadow: 0 0 12px var(--color-orange);
 }
 
-.accident-marker-skull {
-    font-size: 14px;
-    color: #ff3838;
-    text-shadow: 0 0 5px rgba(255, 56, 56, 0.8);
+.accident-marker-custom {
+    background: transparent !important;
+    border: none !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.acc-marker-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(15, 23, 42, 0.85);
+    width: 100%;
+    height: 100%;
+    transition: all 0.2s ease-in-out;
+}
+
+.acc-marker-inner i {
+    font-size: 0.85em;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.accident-marker-victim {
-    width: 10px;
-    height: 10px;
-    background: var(--color-orange);
-    border: 1.5px solid #000;
-    border-radius: 50%;
-    box-shadow: 0 0 6px var(--color-orange);
+/* Fatal */
+.acc-marker-inner.fatal {
+    border: 1.8px solid #ff3838;
+    color: #ff3838;
+    box-shadow: 0 0 10px rgba(255, 56, 56, 0.8), inset 0 0 5px rgba(255, 56, 56, 0.4);
+}
+.acc-marker-inner.fatal i {
+    font-size: 10px;
 }
 
-.accident-marker-material {
-    width: 8px;
-    height: 8px;
-    background: var(--color-gold);
-    border: 1px solid #000;
-    border-radius: 50%;
-    box-shadow: 0 0 4px var(--color-gold);
+/* Com Vítima */
+.acc-marker-inner.victim {
+    border: 1.6px solid #ff7b00;
+    color: #ff7b00;
+    box-shadow: 0 0 8px rgba(255, 123, 0, 0.8), inset 0 0 4px rgba(255, 123, 0, 0.4);
+}
+.acc-marker-inner.victim i {
+    font-size: 9px;
+}
+
+/* Danos Materiais */
+.acc-marker-inner.material {
+    border: 1.2px solid #eab308;
+    color: #eab308;
+    box-shadow: 0 0 6px rgba(234, 179, 8, 0.8), inset 0 0 3px rgba(234, 179, 8, 0.4);
+}
+.acc-marker-inner.material i {
+    font-size: 8px;
+}
+
+/* Hover effects */
+.accident-marker-custom:hover .acc-marker-inner {
+    transform: scale(1.3);
+    z-index: 1000 !important;
+    background: rgba(15, 23, 42, 1);
+}
+.accident-marker-custom:hover .acc-marker-inner.fatal {
+    box-shadow: 0 0 16px rgba(255, 56, 56, 1), inset 0 0 7px rgba(255, 56, 56, 0.6);
+}
+.accident-marker-custom:hover .acc-marker-inner.victim {
+    box-shadow: 0 0 14px rgba(255, 123, 0, 1), inset 0 0 6px rgba(255, 123, 0, 0.6);
+}
+.accident-marker-custom:hover .acc-marker-inner.material {
+    box-shadow: 0 0 12px rgba(234, 179, 8, 1), inset 0 0 5px rgba(234, 179, 8, 0.6);
 }
 
 /* ==========================================================================

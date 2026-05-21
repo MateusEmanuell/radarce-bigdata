@@ -2,6 +2,16 @@ import csv
 import json
 import os
 
+def normalize_severidade(sev):
+    if not sev:
+        return "Danos Materiais"
+    s = str(sev).lower().strip()
+    if "fatal" in s or "obito" in s or "óbito" in s:
+        return "Fatal"
+    if "vit" in s or "vít" in s or "vt" in s or ("v" in s and "tima" in s) or "machucad" in s:
+        return "Com Vítima"
+    return "Danos Materiais"
+
 def load_csv_as_list(filepath, float_cols, int_cols):
     data = []
     if not os.path.exists(filepath):
@@ -75,7 +85,7 @@ def main():
             "cidade": a["cidade"],
             "avenida": a["avenida"],
             "tipo": a["tipo"],
-            "severidade": a["severidade"],
+            "severidade": normalize_severidade(a["severidade"]),
             "lat": a["latitude"],
             "lng": a["longitude"],
             "data": a["data"]
@@ -104,9 +114,12 @@ def main():
         
     parts = content.split(split_marker)
     
-    # Montar novo cabeçalho com os dados atualizados
-    radares_json = json.dumps(radares_js, indent=4, ensure_ascii=False)
-    acidentes_json = json.dumps(acidentes_js, indent=4, ensure_ascii=False)
+    # Montar novo cabeçalho com os dados atualizados em formato compacto (uma linha por objeto)
+    radares_json_lines = ",\n    ".join([json.dumps(r, ensure_ascii=False) for r in radares_js])
+    radares_json = f"[\n    {radares_json_lines}\n]"
+    
+    acidentes_json_lines = ",\n    ".join([json.dumps(a, ensure_ascii=False) for a in acidentes_js])
+    acidentes_json = f"[\n    {acidentes_json_lines}\n]"
     
     new_header = f"""// ==========================================================================
 // DATASETS: RADARES & ACIDENTES (DADOS DO CEARÁ)
