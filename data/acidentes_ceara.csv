@@ -1,199 +1,199 @@
 id,cidade,avenida,tipo,severidade,latitude,longitude,data
-AC-001,Fortaleza,Av. Washington Soares,Colisão Lateral,Com Vítima,-3.763182,-38.482102,2024-04-14
-AC-002,Fortaleza,Av. Washington Soares,Capotamento,Fatal,-3.763092,-38.482173,2024-02-02
-AC-003,Fortaleza,Av. Washington Soares,Queda de Moto,Com Vítima,-3.756522,-38.485919,2024-07-22
-AC-004,Fortaleza,Av. Washington Soares,Capotamento,Com Vítima,-3.756213,-38.486097,2025-08-26
-AC-005,Fortaleza,Av. Washington Soares,Colisão Lateral,Danos Materiais,-3.757328,-38.485444,2025-12-15
-AC-006,Fortaleza,Av. Washington Soares,Colisão Traseira,Com Vítima,-3.756937,-38.485670,2024-04-14
-AC-007,Fortaleza,Av. Washington Soares,Queda de Moto,Danos Materiais,-3.756603,-38.485854,2024-09-27
-AC-008,Fortaleza,Av. Washington Soares,Capotamento,Com Vítima,-3.756201,-38.486108,2024-03-21
-AC-009,Fortaleza,Av. Washington Soares,Colisão Traseira,Com Vítima,-3.757303,-38.485468,2025-08-14
-AC-010,Fortaleza,Av. Washington Soares,Colisão Traseira,Com Vítima,-3.756802,-38.485767,2024-03-22
-AC-011,Fortaleza,Av. Washington Soares,Capotamento,Com Vítima,-3.756106,-38.486159,2025-10-12
-AC-012,Fortaleza,Av. Washington Soares,Colisão Traseira,Com Vítima,-3.756563,-38.485889,2025-12-19
-AC-013,Fortaleza,Av. Washington Soares,Colisão Lateral,Com Vítima,-3.756250,-38.486083,2025-06-30
-AC-014,Fortaleza,Av. Washington Soares,Queda de Moto,Com Vítima,-3.756570,-38.485894,2024-08-12
-AC-015,Fortaleza,Av. Washington Soares,Colisão Lateral,Danos Materiais,-3.756114,-38.486140,2024-02-02
-AC-016,Fortaleza,Av. Washington Soares,Queda de Moto,Fatal,-3.756409,-38.485975,2024-11-18
-AC-017,Fortaleza,Av. Mister Hull,Capotamento,Danos Materiais,-3.741216,-38.587339,2024-05-26
-AC-018,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.741329,-38.586772,2025-08-21
-AC-019,Fortaleza,Av. Mister Hull,Colisão Lateral,Com Vítima,-3.741378,-38.586519,2025-06-05
-AC-020,Fortaleza,Av. Mister Hull,Colisão Lateral,Danos Materiais,-3.741428,-38.586393,2025-10-04
-AC-021,Fortaleza,Av. Mister Hull,Capotamento,Com Vítima,-3.741395,-38.586443,2025-01-25
-AC-022,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.741192,-38.587391,2024-01-12
-AC-023,Fortaleza,Av. Mister Hull,Colisão Traseira,Danos Materiais,-3.741258,-38.587130,2025-10-18
-AC-024,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.741349,-38.586737,2024-09-26
-AC-025,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.741136,-38.587612,2025-10-02
-AC-026,Fortaleza,Av. Mister Hull,Colisão Lateral,Com Vítima,-3.741400,-38.586477,2025-01-17
-AC-027,Fortaleza,Av. Mister Hull,Queda de Moto,Danos Materiais,-3.741195,-38.587451,2024-01-01
-AC-028,Fortaleza,Av. Mister Hull,Colisão Traseira,Fatal,-3.741205,-38.587408,2024-11-10
-AC-029,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.741322,-38.586771,2024-03-28
-AC-030,Fortaleza,Av. Mister Hull,Queda de Moto,Danos Materiais,-3.741139,-38.587647,2024-05-08
-AC-031,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.741362,-38.586595,2025-06-24
-AC-032,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.741198,-38.587356,2025-12-07
-AC-033,Fortaleza,Av. Mister Hull,Colisão Traseira,Danos Materiais,-3.741342,-38.586720,2025-03-24
-AC-034,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.738800,-38.598358,2024-01-22
-AC-035,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.738738,-38.598719,2025-10-08
-AC-036,Fortaleza,Av. Mister Hull,Colisão Traseira,Fatal,-3.738801,-38.598405,2024-03-13
-AC-037,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.738829,-38.598241,2024-05-15
-AC-038,Fortaleza,Av. Mister Hull,Colisão Lateral,Com Vítima,-3.738627,-38.599201,2025-04-29
-AC-039,Fortaleza,Av. Mister Hull,Capotamento,Fatal,-3.738732,-38.598685,2024-12-28
-AC-040,Fortaleza,Av. Mister Hull,Atropelamento,Danos Materiais,-3.738867,-38.598099,2024-03-03
-AC-041,Fortaleza,Av. Mister Hull,Colisão Lateral,Danos Materiais,-3.738841,-38.598201,2024-07-15
-AC-042,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.738877,-38.598123,2025-04-18
-AC-043,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.738949,-38.597767,2024-04-10
-AC-044,Fortaleza,Av. Mister Hull,Atropelamento,Danos Materiais,-3.738960,-38.597707,2024-08-30
-AC-045,Fortaleza,Av. Mister Hull,Capotamento,Com Vítima,-3.738882,-38.598093,2024-03-01
-AC-046,Fortaleza,Av. Mister Hull,Capotamento,Com Vítima,-3.738796,-38.598455,2024-10-19
-AC-047,Fortaleza,Av. Mister Hull,Queda de Moto,Danos Materiais,-3.738954,-38.597738,2025-11-08
-AC-048,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.738744,-38.598656,2025-08-16
-AC-049,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.738767,-38.598587,2025-08-21
-AC-050,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.738945,-38.597766,2025-06-04
-AC-051,Fortaleza,Av. Mister Hull,Colisão Lateral,Com Vítima,-3.738829,-38.598320,2025-02-17
-AC-052,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.738944,-38.597787,2024-02-10
-AC-053,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.738693,-38.598855,2024-11-19
-AC-054,Fortaleza,Av. Mister Hull,Colisão Lateral,Danos Materiais,-3.738737,-38.598690,2024-09-28
-AC-055,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.738898,-38.597953,2024-03-15
-AC-056,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.738680,-38.599010,2024-03-16
-AC-057,Fortaleza,Av. Mister Hull,Colisão Traseira,Fatal,-3.738685,-38.598919,2024-03-11
-AC-058,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.738721,-38.598825,2025-12-21
-AC-059,Fortaleza,Av. Mister Hull,Queda de Moto,Danos Materiais,-3.738954,-38.597723,2024-01-09
-AC-060,Fortaleza,Av. Mister Hull,Atropelamento,Danos Materiais,-3.738670,-38.598955,2024-05-17
-AC-061,Fortaleza,Av. Mister Hull,Colisão Lateral,Danos Materiais,-3.738933,-38.597790,2024-10-05
-AC-062,Fortaleza,Av. Leste-Oeste,Colisão Traseira,Com Vítima,-3.710586,-38.563153,2025-06-01
-AC-063,Fortaleza,Av. Leste-Oeste,Capotamento,Fatal,-3.701564,-38.586409,2024-10-10
-AC-064,Fortaleza,Av. Leste-Oeste,Colisão Traseira,Fatal,-3.701184,-38.587378,2024-06-14
-AC-065,Fortaleza,Av. Leste-Oeste,Atropelamento,Com Vítima,-3.701124,-38.587537,2024-04-24
-AC-066,Fortaleza,Av. Leste-Oeste,Queda de Moto,Danos Materiais,-3.701569,-38.586431,2024-02-06
-AC-067,Fortaleza,Av. Leste-Oeste,Colisão Lateral,Fatal,-3.701136,-38.587561,2024-02-12
-AC-068,Fortaleza,Av. Leste-Oeste,Atropelamento,Danos Materiais,-3.701569,-38.586424,2025-01-01
-AC-069,Fortaleza,Av. Leste-Oeste,Queda de Moto,Fatal,-3.701393,-38.586882,2025-02-20
-AC-070,Fortaleza,Av. Leste-Oeste,Colisão Lateral,Danos Materiais,-3.701085,-38.587681,2024-06-15
-AC-071,Fortaleza,Av. Leste-Oeste,Atropelamento,Danos Materiais,-3.701048,-38.587720,2024-07-02
-AC-072,Fortaleza,Av. Leste-Oeste,Colisão Lateral,Danos Materiais,-3.701183,-38.587378,2024-09-30
-AC-073,Fortaleza,Av. Leste-Oeste,Atropelamento,Com Vítima,-3.701516,-38.586562,2025-04-26
-AC-074,Fortaleza,Av. Leste-Oeste,Colisão Traseira,Com Vítima,-3.701540,-38.586474,2024-08-21
-AC-075,Fortaleza,Av. Leste-Oeste,Colisão Traseira,Com Vítima,-3.701502,-38.586592,2024-03-12
-AC-076,Fortaleza,Av. Leste-Oeste,Capotamento,Com Vítima,-3.701198,-38.587335,2025-11-26
-AC-077,Fortaleza,Av. Leste-Oeste,Atropelamento,Danos Materiais,-3.701138,-38.587524,2024-09-24
-AC-078,Fortaleza,Av. Leste-Oeste,Atropelamento,Com Vítima,-3.701589,-38.586378,2025-09-02
-AC-079,Fortaleza,Av. Leste-Oeste,Queda de Moto,Com Vítima,-3.701525,-38.586543,2025-06-07
-AC-080,Fortaleza,Av. Leste-Oeste,Atropelamento,Com Vítima,-3.701566,-38.586413,2025-03-22
-AC-081,Fortaleza,Av. Leste-Oeste,Colisão Lateral,Com Vítima,-3.701036,-38.587804,2025-01-07
-AC-082,Fortaleza,Av. Leste-Oeste,Queda de Moto,Danos Materiais,-3.701578,-38.586382,2024-11-17
-AC-083,Fortaleza,Av. Leste-Oeste,Queda de Moto,Danos Materiais,-3.701241,-38.587226,2024-11-12
-AC-084,Fortaleza,Av. Aguanambi,Colisão Lateral,Com Vítima,-3.734341,-38.524394,2024-07-15
-AC-085,Fortaleza,Av. Aguanambi,Colisão Lateral,Com Vítima,-3.734749,-38.524435,2025-09-22
-AC-086,Fortaleza,Av. Aguanambi,Colisão Traseira,Danos Materiais,-3.734337,-38.524410,2024-10-20
-AC-087,Fortaleza,Av. Aguanambi,Colisão Traseira,Com Vítima,-3.733343,-38.524287,2025-04-21
-AC-088,Fortaleza,Av. Aguanambi,Colisão Lateral,Com Vítima,-3.734542,-38.524409,2025-11-05
-AC-089,Fortaleza,Av. Aguanambi,Colisão Traseira,Com Vítima,-3.733553,-38.524297,2024-04-05
-AC-090,Fortaleza,Av. Aguanambi,Colisão Lateral,Com Vítima,-3.733376,-38.524279,2024-07-22
-AC-091,Fortaleza,Av. Aguanambi,Queda de Moto,Danos Materiais,-3.733910,-38.524353,2024-03-15
-AC-092,Fortaleza,Av. Aguanambi,Capotamento,Com Vítima,-3.734701,-38.524445,2025-05-21
-AC-093,Fortaleza,Av. Aguanambi,Atropelamento,Com Vítima,-3.734145,-38.524373,2025-03-11
-AC-094,Fortaleza,Av. Aguanambi,Capotamento,Com Vítima,-3.733332,-38.524273,2024-02-21
-AC-095,Fortaleza,Av. Aguanambi,Capotamento,Com Vítima,-3.746804,-38.525779,2025-11-14
-AC-096,Fortaleza,Av. Aguanambi,Capotamento,Com Vítima,-3.747952,-38.525923,2025-09-19
-AC-097,Fortaleza,Av. Bezerra de Menezes,Queda de Moto,Danos Materiais,-3.733327,-38.553845,2025-04-01
-AC-098,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Com Vítima,-3.733370,-38.554027,2024-09-10
-AC-099,Fortaleza,Av. Bezerra de Menezes,Capotamento,Danos Materiais,-3.733309,-38.553679,2025-10-03
-AC-100,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Danos Materiais,-3.733181,-38.553050,2024-10-05
-AC-101,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Fatal,-3.733143,-38.552710,2024-08-24
-AC-102,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.733234,-38.553262,2025-02-21
-AC-103,Fortaleza,Av. Bezerra de Menezes,Capotamento,Fatal,-3.733191,-38.553025,2025-02-02
-AC-104,Fortaleza,Av. Bezerra de Menezes,Queda de Moto,Com Vítima,-3.733332,-38.553915,2025-01-24
-AC-105,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.733387,-38.554182,2025-03-05
-AC-106,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Danos Materiais,-3.733346,-38.554024,2025-05-14
-AC-107,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Fatal,-3.733193,-38.553052,2025-11-15
-AC-108,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.733313,-38.553772,2024-05-10
-AC-109,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.731390,-38.542150,2024-03-26
-AC-110,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.731291,-38.541569,2024-09-23
-AC-111,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.731216,-38.541222,2024-10-11
-AC-112,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.731368,-38.542094,2025-04-26
-AC-113,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Danos Materiais,-3.731173,-38.540976,2024-08-17
-AC-114,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.731373,-38.542057,2024-09-10
-AC-115,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Com Vítima,-3.731256,-38.541360,2025-04-29
-AC-116,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Com Vítima,-3.731330,-38.541897,2025-01-12
-AC-117,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Danos Materiais,-3.731177,-38.540923,2024-06-16
-AC-118,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Fatal,-3.731280,-38.541545,2025-08-12
-AC-119,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Com Vítima,-3.731375,-38.542193,2024-03-18
-AC-120,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Com Vítima,-3.731375,-38.542093,2025-12-01
-AC-121,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Danos Materiais,-3.731280,-38.541557,2024-12-21
-AC-122,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Fatal,-3.731355,-38.541967,2024-01-13
-AC-123,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Fatal,-3.731368,-38.542089,2025-10-12
-AC-124,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Com Vítima,-3.731308,-38.541818,2025-06-18
-AC-125,Fortaleza,Av. Bezerra de Menezes,Queda de Moto,Danos Materiais,-3.731294,-38.541676,2025-05-10
-AC-126,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Com Vítima,-3.731132,-38.540757,2024-09-08
-AC-127,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Danos Materiais,-3.731286,-38.541531,2025-04-20
-AC-128,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.731358,-38.541969,2024-11-28
-AC-129,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Danos Materiais,-3.731231,-38.541214,2024-10-13
-AC-130,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.731347,-38.541997,2025-06-13
-AC-131,Fortaleza,Av. Bezerra de Menezes,Capotamento,Danos Materiais,-3.731262,-38.541531,2025-07-22
-AC-132,Fortaleza,Av. Osório de Paiva,Capotamento,Danos Materiais,-3.784203,-38.584329,2024-01-18
-AC-133,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Com Vítima,-3.784360,-38.584442,2025-11-10
-AC-134,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.784879,-38.584782,2025-07-17
-AC-135,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Com Vítima,-3.784070,-38.584221,2024-08-24
-AC-136,Fortaleza,Av. Osório de Paiva,Queda de Moto,Fatal,-3.784395,-38.584438,2025-12-07
-AC-137,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.784371,-38.584444,2025-06-21
-AC-138,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Danos Materiais,-3.785184,-38.585021,2024-08-20
-AC-139,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Danos Materiais,-3.784774,-38.584709,2024-10-07
-AC-140,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Com Vítima,-3.784477,-38.584509,2025-10-15
-AC-141,Fortaleza,Av. Osório de Paiva,Queda de Moto,Danos Materiais,-3.784202,-38.584317,2024-10-18
-AC-142,Fortaleza,Av. Osório de Paiva,Atropelamento,Com Vítima,-3.784854,-38.584771,2024-09-15
-AC-143,Fortaleza,Av. Osório de Paiva,Capotamento,Danos Materiais,-3.784204,-38.584329,2025-05-18
-AC-144,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Fatal,-3.784114,-38.584251,2025-07-30
-AC-145,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.784463,-38.584491,2025-03-02
-AC-146,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.785071,-38.584934,2025-01-24
-AC-147,Fortaleza,Av. Osório de Paiva,Capotamento,Danos Materiais,-3.784857,-38.584788,2024-11-08
-AC-148,Fortaleza,Av. Osório de Paiva,Atropelamento,Danos Materiais,-3.784621,-38.584603,2024-07-31
-AC-149,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Fatal,-3.784748,-38.584697,2024-06-26
-AC-150,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.784672,-38.584665,2025-04-26
-AC-151,Fortaleza,Av. Osório de Paiva,Capotamento,Danos Materiais,-3.784363,-38.584435,2024-03-13
-AC-152,Fortaleza,Av. Osório de Paiva,Queda de Moto,Danos Materiais,-3.785154,-38.584989,2025-11-08
-AC-153,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Fatal,-3.784708,-38.584675,2025-10-25
-AC-154,Fortaleza,Av. Osório de Paiva,Atropelamento,Fatal,-3.784346,-38.584405,2024-06-18
-AC-155,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Danos Materiais,-3.784953,-38.584839,2025-03-25
-AC-156,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Com Vítima,-3.784079,-38.584223,2025-05-27
-AC-157,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.784853,-38.584780,2024-11-26
-AC-158,Fortaleza,Av. Osório de Paiva,Queda de Moto,Danos Materiais,-3.799958,-38.595488,2025-08-24
-AC-159,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Com Vítima,-3.799387,-38.595083,2025-08-13
-AC-160,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.799544,-38.595189,2024-10-11
-AC-161,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.799637,-38.595273,2024-04-03
-AC-162,Fortaleza,Av. Osório de Paiva,Atropelamento,Com Vítima,-3.800339,-38.595758,2024-06-13
-AC-163,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.799570,-38.595235,2025-07-17
-AC-164,Fortaleza,Av. Osório de Paiva,Atropelamento,Com Vítima,-3.799945,-38.595500,2025-02-17
-AC-165,Fortaleza,Av. Osório de Paiva,Queda de Moto,Fatal,-3.799496,-38.595155,2025-04-18
-AC-166,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.800201,-38.595661,2025-10-02
-AC-167,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Com Vítima,-3.800110,-38.595611,2024-10-21
-AC-168,Fortaleza,Av. Osório de Paiva,Queda de Moto,Fatal,-3.800524,-38.595889,2024-09-02
-AC-169,Fortaleza,Av. Osório de Paiva,Capotamento,Fatal,-3.800276,-38.595711,2024-04-05
-AC-170,Fortaleza,Av. Osório de Paiva,Atropelamento,Fatal,-3.799476,-38.595169,2025-10-25
-AC-171,Fortaleza,Av. Osório de Paiva,Queda de Moto,Danos Materiais,-3.800389,-38.595805,2024-10-06
-AC-172,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.800384,-38.595798,2025-07-18
-AC-173,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Com Vítima,-3.799882,-38.595453,2024-03-12
-AC-174,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.799510,-38.595189,2024-09-30
-AC-175,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.800263,-38.595703,2025-08-16
-AC-176,Fortaleza,Av. Osório de Paiva,Queda de Moto,Fatal,-3.799707,-38.595306,2025-05-10
-AC-177,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.799663,-38.595285,2024-11-25
-AC-178,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.799399,-38.595098,2024-08-27
-AC-179,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.799754,-38.595351,2025-01-25
-AC-180,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Danos Materiais,-3.800491,-38.595883,2025-05-22
-AC-181,Fortaleza,BR-116,Atropelamento,Com Vítima,-3.867413,-38.487644,2025-03-26
+AC-001,Fortaleza,Av. Washington Soares,Colisão Lateral,Com Vítima,-3.819485,-38.480860,2024-04-14
+AC-002,Fortaleza,Av. Washington Soares,Capotamento,Fatal,-3.819395,-38.480930,2024-02-02
+AC-003,Fortaleza,Av. Washington Soares,Queda de Moto,Com Vítima,-3.812825,-38.484677,2024-07-22
+AC-004,Fortaleza,Av. Washington Soares,Capotamento,Com Vítima,-3.812516,-38.484855,2025-08-26
+AC-005,Fortaleza,Av. Washington Soares,Colisão Lateral,Danos Materiais,-3.813631,-38.484202,2025-12-15
+AC-006,Fortaleza,Av. Washington Soares,Colisão Traseira,Com Vítima,-3.813239,-38.484427,2024-04-14
+AC-007,Fortaleza,Av. Washington Soares,Queda de Moto,Danos Materiais,-3.812906,-38.484611,2024-09-27
+AC-008,Fortaleza,Av. Washington Soares,Capotamento,Com Vítima,-3.812504,-38.484866,2024-03-21
+AC-009,Fortaleza,Av. Washington Soares,Colisão Traseira,Com Vítima,-3.813606,-38.484226,2025-08-14
+AC-010,Fortaleza,Av. Washington Soares,Colisão Traseira,Com Vítima,-3.813105,-38.484524,2024-03-22
+AC-011,Fortaleza,Av. Washington Soares,Capotamento,Com Vítima,-3.812409,-38.484916,2025-10-12
+AC-012,Fortaleza,Av. Washington Soares,Colisão Traseira,Com Vítima,-3.812866,-38.484646,2025-12-19
+AC-013,Fortaleza,Av. Washington Soares,Colisão Lateral,Com Vítima,-3.812552,-38.484840,2025-06-30
+AC-014,Fortaleza,Av. Washington Soares,Queda de Moto,Com Vítima,-3.812873,-38.484652,2024-08-12
+AC-015,Fortaleza,Av. Washington Soares,Colisão Lateral,Danos Materiais,-3.812417,-38.484898,2024-02-02
+AC-016,Fortaleza,Av. Washington Soares,Queda de Moto,Fatal,-3.812712,-38.484733,2024-11-18
+AC-017,Fortaleza,Av. Mister Hull,Capotamento,Danos Materiais,-3.741500,-38.591819,2024-05-26
+AC-018,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.741613,-38.591252,2025-08-21
+AC-019,Fortaleza,Av. Mister Hull,Colisão Lateral,Com Vítima,-3.741662,-38.590999,2025-06-05
+AC-020,Fortaleza,Av. Mister Hull,Colisão Lateral,Danos Materiais,-3.741712,-38.590873,2025-10-04
+AC-021,Fortaleza,Av. Mister Hull,Capotamento,Com Vítima,-3.741679,-38.590923,2025-01-25
+AC-022,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.741476,-38.591871,2024-01-12
+AC-023,Fortaleza,Av. Mister Hull,Colisão Traseira,Danos Materiais,-3.741542,-38.591610,2025-10-18
+AC-024,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.741633,-38.591217,2024-09-26
+AC-025,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.741420,-38.592092,2025-10-02
+AC-026,Fortaleza,Av. Mister Hull,Colisão Lateral,Com Vítima,-3.741684,-38.590957,2025-01-17
+AC-027,Fortaleza,Av. Mister Hull,Queda de Moto,Danos Materiais,-3.741479,-38.591931,2024-01-01
+AC-028,Fortaleza,Av. Mister Hull,Colisão Traseira,Fatal,-3.741489,-38.591888,2024-11-10
+AC-029,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.741606,-38.591251,2024-03-28
+AC-030,Fortaleza,Av. Mister Hull,Queda de Moto,Danos Materiais,-3.741423,-38.592127,2024-05-08
+AC-031,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.741646,-38.591075,2025-06-24
+AC-032,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.741482,-38.591836,2025-12-07
+AC-033,Fortaleza,Av. Mister Hull,Colisão Traseira,Danos Materiais,-3.741626,-38.591200,2025-03-24
+AC-034,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.739084,-38.602838,2024-01-22
+AC-035,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.739022,-38.603199,2025-10-08
+AC-036,Fortaleza,Av. Mister Hull,Colisão Traseira,Fatal,-3.739085,-38.602885,2024-03-13
+AC-037,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.739113,-38.602721,2024-05-15
+AC-038,Fortaleza,Av. Mister Hull,Colisão Lateral,Com Vítima,-3.738910,-38.603681,2025-04-29
+AC-039,Fortaleza,Av. Mister Hull,Capotamento,Fatal,-3.739016,-38.603165,2024-12-28
+AC-040,Fortaleza,Av. Mister Hull,Atropelamento,Danos Materiais,-3.739151,-38.602579,2024-03-03
+AC-041,Fortaleza,Av. Mister Hull,Colisão Lateral,Danos Materiais,-3.739125,-38.602681,2024-07-15
+AC-042,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.739161,-38.602603,2025-04-18
+AC-043,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.739233,-38.602247,2024-04-10
+AC-044,Fortaleza,Av. Mister Hull,Atropelamento,Danos Materiais,-3.739244,-38.602187,2024-08-30
+AC-045,Fortaleza,Av. Mister Hull,Capotamento,Com Vítima,-3.739166,-38.602573,2024-03-01
+AC-046,Fortaleza,Av. Mister Hull,Capotamento,Com Vítima,-3.739080,-38.602935,2024-10-19
+AC-047,Fortaleza,Av. Mister Hull,Queda de Moto,Danos Materiais,-3.739238,-38.602218,2025-11-08
+AC-048,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.739028,-38.603137,2025-08-16
+AC-049,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.739051,-38.603067,2025-08-21
+AC-050,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.739229,-38.602246,2025-06-04
+AC-051,Fortaleza,Av. Mister Hull,Colisão Lateral,Com Vítima,-3.739113,-38.602800,2025-02-17
+AC-052,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.739228,-38.602267,2024-02-10
+AC-053,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.738977,-38.603335,2024-11-19
+AC-054,Fortaleza,Av. Mister Hull,Colisão Lateral,Danos Materiais,-3.739021,-38.603170,2024-09-28
+AC-055,Fortaleza,Av. Mister Hull,Colisão Traseira,Com Vítima,-3.739182,-38.602433,2024-03-15
+AC-056,Fortaleza,Av. Mister Hull,Atropelamento,Com Vítima,-3.738964,-38.603490,2024-03-16
+AC-057,Fortaleza,Av. Mister Hull,Colisão Traseira,Fatal,-3.738969,-38.603399,2024-03-11
+AC-058,Fortaleza,Av. Mister Hull,Queda de Moto,Com Vítima,-3.739005,-38.603305,2025-12-21
+AC-059,Fortaleza,Av. Mister Hull,Queda de Moto,Danos Materiais,-3.739238,-38.602203,2024-01-09
+AC-060,Fortaleza,Av. Mister Hull,Atropelamento,Danos Materiais,-3.738954,-38.603435,2024-05-17
+AC-061,Fortaleza,Av. Mister Hull,Colisão Lateral,Danos Materiais,-3.739217,-38.602270,2024-10-05
+AC-062,Fortaleza,Av. Leste-Oeste,Colisão Traseira,Com Vítima,-3.718221,-38.536739,2025-06-01
+AC-063,Fortaleza,Av. Leste-Oeste,Capotamento,Fatal,-3.709199,-38.559995,2024-10-10
+AC-064,Fortaleza,Av. Leste-Oeste,Colisão Traseira,Fatal,-3.708820,-38.560963,2024-06-14
+AC-065,Fortaleza,Av. Leste-Oeste,Atropelamento,Com Vítima,-3.708760,-38.561123,2024-04-24
+AC-066,Fortaleza,Av. Leste-Oeste,Queda de Moto,Danos Materiais,-3.709205,-38.560016,2024-02-06
+AC-067,Fortaleza,Av. Leste-Oeste,Colisão Lateral,Fatal,-3.708772,-38.561147,2024-02-12
+AC-068,Fortaleza,Av. Leste-Oeste,Atropelamento,Danos Materiais,-3.709205,-38.560009,2025-01-01
+AC-069,Fortaleza,Av. Leste-Oeste,Queda de Moto,Fatal,-3.709029,-38.560467,2025-02-20
+AC-070,Fortaleza,Av. Leste-Oeste,Colisão Lateral,Danos Materiais,-3.708720,-38.561266,2024-06-15
+AC-071,Fortaleza,Av. Leste-Oeste,Atropelamento,Danos Materiais,-3.708684,-38.561306,2024-07-02
+AC-072,Fortaleza,Av. Leste-Oeste,Colisão Lateral,Danos Materiais,-3.708819,-38.560963,2024-09-30
+AC-073,Fortaleza,Av. Leste-Oeste,Atropelamento,Com Vítima,-3.709151,-38.560147,2025-04-26
+AC-074,Fortaleza,Av. Leste-Oeste,Colisão Traseira,Com Vítima,-3.709175,-38.560059,2024-08-21
+AC-075,Fortaleza,Av. Leste-Oeste,Colisão Traseira,Com Vítima,-3.709137,-38.560177,2024-03-12
+AC-076,Fortaleza,Av. Leste-Oeste,Capotamento,Com Vítima,-3.708834,-38.560921,2025-11-26
+AC-077,Fortaleza,Av. Leste-Oeste,Atropelamento,Danos Materiais,-3.708774,-38.561110,2024-09-24
+AC-078,Fortaleza,Av. Leste-Oeste,Atropelamento,Com Vítima,-3.709224,-38.559964,2025-09-02
+AC-079,Fortaleza,Av. Leste-Oeste,Queda de Moto,Com Vítima,-3.709161,-38.560128,2025-06-07
+AC-080,Fortaleza,Av. Leste-Oeste,Atropelamento,Com Vítima,-3.709201,-38.559999,2025-03-22
+AC-081,Fortaleza,Av. Leste-Oeste,Colisão Lateral,Com Vítima,-3.708671,-38.561390,2025-01-07
+AC-082,Fortaleza,Av. Leste-Oeste,Queda de Moto,Danos Materiais,-3.709213,-38.559967,2024-11-17
+AC-083,Fortaleza,Av. Leste-Oeste,Queda de Moto,Danos Materiais,-3.708877,-38.560812,2024-11-12
+AC-084,Fortaleza,Av. Aguanambi,Colisão Lateral,Com Vítima,-3.731912,-38.523779,2024-07-15
+AC-085,Fortaleza,Av. Aguanambi,Colisão Lateral,Com Vítima,-3.732321,-38.523820,2025-09-22
+AC-086,Fortaleza,Av. Aguanambi,Colisão Traseira,Danos Materiais,-3.731908,-38.523795,2024-10-20
+AC-087,Fortaleza,Av. Aguanambi,Colisão Traseira,Com Vítima,-3.730915,-38.523672,2025-04-21
+AC-088,Fortaleza,Av. Aguanambi,Colisão Lateral,Com Vítima,-3.732114,-38.523793,2025-11-05
+AC-089,Fortaleza,Av. Aguanambi,Colisão Traseira,Com Vítima,-3.731124,-38.523682,2024-04-05
+AC-090,Fortaleza,Av. Aguanambi,Colisão Lateral,Com Vítima,-3.730947,-38.523664,2024-07-22
+AC-091,Fortaleza,Av. Aguanambi,Queda de Moto,Danos Materiais,-3.731482,-38.523738,2024-03-15
+AC-092,Fortaleza,Av. Aguanambi,Capotamento,Com Vítima,-3.732272,-38.523830,2025-05-21
+AC-093,Fortaleza,Av. Aguanambi,Atropelamento,Com Vítima,-3.731716,-38.523758,2025-03-11
+AC-094,Fortaleza,Av. Aguanambi,Capotamento,Com Vítima,-3.730904,-38.523658,2024-02-21
+AC-095,Fortaleza,Av. Aguanambi,Capotamento,Com Vítima,-3.744377,-38.525164,2025-11-14
+AC-096,Fortaleza,Av. Aguanambi,Capotamento,Com Vítima,-3.745523,-38.525308,2025-09-19
+AC-097,Fortaleza,Av. Bezerra de Menezes,Queda de Moto,Danos Materiais,-3.732253,-38.548784,2025-04-01
+AC-098,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Com Vítima,-3.732296,-38.548966,2024-09-10
+AC-099,Fortaleza,Av. Bezerra de Menezes,Capotamento,Danos Materiais,-3.732235,-38.548618,2025-10-03
+AC-100,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Danos Materiais,-3.732107,-38.547989,2024-10-05
+AC-101,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Fatal,-3.732069,-38.547649,2024-08-24
+AC-102,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.732160,-38.548201,2025-02-21
+AC-103,Fortaleza,Av. Bezerra de Menezes,Capotamento,Fatal,-3.732117,-38.547964,2025-02-02
+AC-104,Fortaleza,Av. Bezerra de Menezes,Queda de Moto,Com Vítima,-3.732258,-38.548854,2025-01-24
+AC-105,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.732312,-38.549121,2025-03-05
+AC-106,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Danos Materiais,-3.732272,-38.548963,2025-05-14
+AC-107,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Fatal,-3.732118,-38.547991,2025-11-15
+AC-108,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.732239,-38.548711,2024-05-10
+AC-109,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.730316,-38.537089,2024-03-26
+AC-110,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.730217,-38.536508,2024-09-23
+AC-111,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.730142,-38.536161,2024-10-11
+AC-112,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.730294,-38.537033,2025-04-26
+AC-113,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Danos Materiais,-3.730099,-38.535915,2024-08-17
+AC-114,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.730299,-38.536996,2024-09-10
+AC-115,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Com Vítima,-3.730182,-38.536299,2025-04-29
+AC-116,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Com Vítima,-3.730256,-38.536836,2025-01-12
+AC-117,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Danos Materiais,-3.730103,-38.535862,2024-06-16
+AC-118,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Fatal,-3.730205,-38.536484,2025-08-12
+AC-119,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Com Vítima,-3.730301,-38.537132,2024-03-18
+AC-120,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Com Vítima,-3.730301,-38.537032,2025-12-01
+AC-121,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Danos Materiais,-3.730206,-38.536496,2024-12-21
+AC-122,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Fatal,-3.730280,-38.536906,2024-01-13
+AC-123,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Fatal,-3.730294,-38.537028,2025-10-12
+AC-124,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Com Vítima,-3.730234,-38.536757,2025-06-18
+AC-125,Fortaleza,Av. Bezerra de Menezes,Queda de Moto,Danos Materiais,-3.730219,-38.536615,2025-05-10
+AC-126,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Com Vítima,-3.730058,-38.535696,2024-09-08
+AC-127,Fortaleza,Av. Bezerra de Menezes,Colisão Lateral,Danos Materiais,-3.730212,-38.536470,2025-04-20
+AC-128,Fortaleza,Av. Bezerra de Menezes,Capotamento,Com Vítima,-3.730284,-38.536908,2024-11-28
+AC-129,Fortaleza,Av. Bezerra de Menezes,Colisão Traseira,Danos Materiais,-3.730156,-38.536153,2024-10-13
+AC-130,Fortaleza,Av. Bezerra de Menezes,Atropelamento,Com Vítima,-3.730272,-38.536936,2025-06-13
+AC-131,Fortaleza,Av. Bezerra de Menezes,Capotamento,Danos Materiais,-3.730188,-38.536470,2025-07-22
+AC-132,Fortaleza,Av. Osório de Paiva,Capotamento,Danos Materiais,-3.807708,-38.607235,2024-01-18
+AC-133,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Com Vítima,-3.807864,-38.607348,2025-11-10
+AC-134,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.808384,-38.607688,2025-07-17
+AC-135,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Com Vítima,-3.807575,-38.607127,2024-08-24
+AC-136,Fortaleza,Av. Osório de Paiva,Queda de Moto,Fatal,-3.807900,-38.607344,2025-12-07
+AC-137,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.807876,-38.607350,2025-06-21
+AC-138,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Danos Materiais,-3.808689,-38.607927,2024-08-20
+AC-139,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Danos Materiais,-3.808279,-38.607615,2024-10-07
+AC-140,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Com Vítima,-3.807982,-38.607416,2025-10-15
+AC-141,Fortaleza,Av. Osório de Paiva,Queda de Moto,Danos Materiais,-3.807707,-38.607223,2024-10-18
+AC-142,Fortaleza,Av. Osório de Paiva,Atropelamento,Com Vítima,-3.808360,-38.607677,2024-09-15
+AC-143,Fortaleza,Av. Osório de Paiva,Capotamento,Danos Materiais,-3.807709,-38.607235,2025-05-18
+AC-144,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Fatal,-3.807620,-38.607157,2025-07-30
+AC-145,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.807968,-38.607397,2025-03-02
+AC-146,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.808577,-38.607840,2025-01-24
+AC-147,Fortaleza,Av. Osório de Paiva,Capotamento,Danos Materiais,-3.808362,-38.607694,2024-11-08
+AC-148,Fortaleza,Av. Osório de Paiva,Atropelamento,Danos Materiais,-3.808126,-38.607509,2024-07-31
+AC-149,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Fatal,-3.808253,-38.607603,2024-06-26
+AC-150,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.808177,-38.607572,2025-04-26
+AC-151,Fortaleza,Av. Osório de Paiva,Capotamento,Danos Materiais,-3.807868,-38.607341,2024-03-13
+AC-152,Fortaleza,Av. Osório de Paiva,Queda de Moto,Danos Materiais,-3.808659,-38.607895,2025-11-08
+AC-153,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Fatal,-3.808213,-38.607581,2025-10-25
+AC-154,Fortaleza,Av. Osório de Paiva,Atropelamento,Fatal,-3.807851,-38.607311,2024-06-18
+AC-155,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Danos Materiais,-3.808458,-38.607745,2025-03-25
+AC-156,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Com Vítima,-3.807584,-38.607129,2025-05-27
+AC-157,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.808358,-38.607687,2024-11-26
+AC-158,Fortaleza,Av. Osório de Paiva,Queda de Moto,Danos Materiais,-3.823463,-38.618394,2025-08-24
+AC-159,Fortaleza,Av. Osório de Paiva,Colisão Traseira,Com Vítima,-3.822893,-38.617990,2025-08-13
+AC-160,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.823049,-38.618095,2024-10-11
+AC-161,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.823141,-38.618180,2024-04-03
+AC-162,Fortaleza,Av. Osório de Paiva,Atropelamento,Com Vítima,-3.823844,-38.618665,2024-06-13
+AC-163,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.823075,-38.618141,2025-07-17
+AC-164,Fortaleza,Av. Osório de Paiva,Atropelamento,Com Vítima,-3.823450,-38.618406,2025-02-17
+AC-165,Fortaleza,Av. Osório de Paiva,Queda de Moto,Fatal,-3.823001,-38.618061,2025-04-18
+AC-166,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.823706,-38.618567,2025-10-02
+AC-167,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Com Vítima,-3.823616,-38.618517,2024-10-21
+AC-168,Fortaleza,Av. Osório de Paiva,Queda de Moto,Fatal,-3.824029,-38.618796,2024-09-02
+AC-169,Fortaleza,Av. Osório de Paiva,Capotamento,Fatal,-3.823782,-38.618618,2024-04-05
+AC-170,Fortaleza,Av. Osório de Paiva,Atropelamento,Fatal,-3.822980,-38.618076,2025-10-25
+AC-171,Fortaleza,Av. Osório de Paiva,Queda de Moto,Danos Materiais,-3.823894,-38.618712,2024-10-06
+AC-172,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.823889,-38.618705,2025-07-18
+AC-173,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Com Vítima,-3.823387,-38.618359,2024-03-12
+AC-174,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.823015,-38.618095,2024-09-30
+AC-175,Fortaleza,Av. Osório de Paiva,Queda de Moto,Com Vítima,-3.823768,-38.618610,2025-08-16
+AC-176,Fortaleza,Av. Osório de Paiva,Queda de Moto,Fatal,-3.823213,-38.618213,2025-05-10
+AC-177,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.823168,-38.618192,2024-11-25
+AC-178,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.822904,-38.618004,2024-08-27
+AC-179,Fortaleza,Av. Osório de Paiva,Capotamento,Com Vítima,-3.823259,-38.618257,2025-01-25
+AC-180,Fortaleza,Av. Osório de Paiva,Colisão Lateral,Danos Materiais,-3.823996,-38.618789,2025-05-22
+AC-181,Fortaleza,BR-116,Atropelamento,Com Vítima,-3.867413,-38.487645,2025-03-26
 AC-182,Fortaleza,BR-116,Colisão Lateral,Fatal,-3.867450,-38.487614,2025-02-23
 AC-183,Fortaleza,BR-116,Colisão Traseira,Fatal,-3.867421,-38.487658,2024-12-12
 AC-184,Fortaleza,BR-116,Colisão Traseira,Fatal,-3.868401,-38.487093,2025-11-21
 AC-185,Fortaleza,BR-116,Capotamento,Com Vítima,-3.867810,-38.487430,2025-07-08
-AC-186,Fortaleza,BR-116,Colisão Traseira,Com Vítima,-3.868013,-38.487298,2024-08-20
-AC-187,Fortaleza,BR-116,Atropelamento,Fatal,-3.867771,-38.487454,2025-03-30
+AC-186,Fortaleza,BR-116,Colisão Traseira,Com Vítima,-3.868013,-38.487299,2024-08-20
+AC-187,Fortaleza,BR-116,Atropelamento,Fatal,-3.867771,-38.487455,2025-03-30
 AC-188,Fortaleza,BR-116,Colisão Traseira,Fatal,-3.867861,-38.487406,2024-02-27
-AC-189,Fortaleza,BR-116,Queda de Moto,Fatal,-3.868387,-38.487099,2025-02-25
+AC-189,Fortaleza,BR-116,Queda de Moto,Fatal,-3.868387,-38.487100,2025-02-25
 AC-190,Fortaleza,BR-116,Atropelamento,Com Vítima,-3.868668,-38.486941,2025-09-16
 AC-191,Fortaleza,BR-116,Queda de Moto,Com Vítima,-3.867646,-38.487525,2024-05-26
 AC-192,Fortaleza,BR-116,Atropelamento,Com Vítima,-3.868565,-38.487005,2025-04-21
 AC-193,Fortaleza,BR-116,Capotamento,Com Vítima,-3.867600,-38.487531,2024-12-19
-AC-194,Fortaleza,BR-116,Colisão Traseira,Danos Materiais,-3.867863,-38.487396,2025-04-12
-AC-195,Fortaleza,BR-116,Colisão Lateral,Com Vítima,-3.838387,-38.504087,2025-01-25
+AC-194,Fortaleza,BR-116,Colisão Traseira,Danos Materiais,-3.867863,-38.487397,2025-04-12
+AC-195,Fortaleza,BR-116,Colisão Lateral,Com Vítima,-3.838386,-38.504086,2025-01-25
 AC-196,Fortaleza,Av. Santos Dumont,Atropelamento,Com Vítima,-3.739656,-38.487818,2025-11-05
 AC-197,Fortaleza,Av. Santos Dumont,Atropelamento,Danos Materiais,-3.739642,-38.488040,2025-09-12
 AC-198,Fortaleza,Av. Santos Dumont,Colisão Lateral,Danos Materiais,-3.739668,-38.488769,2025-09-13
@@ -204,387 +204,387 @@ AC-202,Fortaleza,Av. Santos Dumont,Colisão Traseira,Fatal,-3.739664,-38.488694,
 AC-203,Fortaleza,Av. Santos Dumont,Queda de Moto,Fatal,-3.739646,-38.488269,2025-01-09
 AC-204,Fortaleza,Av. Santos Dumont,Colisão Traseira,Danos Materiais,-3.739654,-38.488834,2025-05-08
 AC-205,Fortaleza,Av. Santos Dumont,Atropelamento,Danos Materiais,-3.739647,-38.488366,2025-04-24
-AC-206,Fortaleza,Av. Heráclito Graça,Capotamento,Com Vítima,-3.734578,-38.521545,2025-07-24
-AC-207,Fortaleza,Av. Heráclito Graça,Queda de Moto,Fatal,-3.734569,-38.520672,2024-05-06
-AC-208,Fortaleza,Av. Heráclito Graça,Queda de Moto,Com Vítima,-3.734578,-38.520760,2025-01-25
-AC-209,Fortaleza,Av. Heráclito Graça,Colisão Lateral,Fatal,-3.734594,-38.522094,2025-04-27
-AC-210,Fortaleza,Av. Heráclito Graça,Queda de Moto,Com Vítima,-3.734575,-38.520605,2024-08-14
-AC-211,Fortaleza,Av. Heráclito Graça,Colisão Traseira,Com Vítima,-3.734589,-38.521861,2025-10-26
-AC-212,Fortaleza,Av. Heráclito Graça,Colisão Traseira,Danos Materiais,-3.734580,-38.521172,2025-05-19
-AC-213,Fortaleza,Av. Heráclito Graça,Capotamento,Com Vítima,-3.734579,-38.521098,2025-04-09
-AC-214,Fortaleza,Av. Heráclito Graça,Queda de Moto,Com Vítima,-3.734593,-38.520553,2025-03-05
-AC-215,Fortaleza,Av. Heráclito Graça,Atropelamento,Danos Materiais,-3.734594,-38.521922,2025-05-16
-AC-216,Fortaleza,Av. Heráclito Graça,Colisão Traseira,Com Vítima,-3.734582,-38.522090,2024-08-10
-AC-217,Fortaleza,Av. Heráclito Graça,Atropelamento,Danos Materiais,-3.734587,-38.520554,2025-12-03
-AC-218,Fortaleza,Av. Heráclito Graça,Atropelamento,Com Vítima,-3.734572,-38.520595,2025-02-11
-AC-219,Fortaleza,Av. Heráclito Graça,Capotamento,Danos Materiais,-3.734575,-38.520534,2024-04-03
-AC-220,Fortaleza,Av. Heráclito Graça,Atropelamento,Com Vítima,-3.734594,-38.521863,2024-02-21
-AC-221,Fortaleza,Av. Heráclito Graça,Queda de Moto,Fatal,-3.734583,-38.521560,2024-07-29
-AC-222,Juazeiro do Norte,Av. Padre Cícero,Colisão Lateral,Com Vítima,-7.214234,-39.323769,2024-12-02
-AC-223,Juazeiro do Norte,Av. Padre Cícero,Colisão Traseira,Com Vítima,-7.214058,-39.323764,2024-05-28
-AC-224,Juazeiro do Norte,Av. Padre Cícero,Atropelamento,Danos Materiais,-7.214239,-39.323782,2025-11-07
-AC-225,Juazeiro do Norte,Av. Padre Cícero,Colisão Lateral,Com Vítima,-7.214553,-39.323768,2025-08-25
-AC-226,Juazeiro do Norte,Av. Padre Cícero,Capotamento,Fatal,-7.214879,-39.323770,2025-06-22
-AC-227,Juazeiro do Norte,Av. Padre Cícero,Colisão Traseira,Com Vítima,-7.214610,-39.323761,2025-06-09
+AC-206,Fortaleza,Av. Heráclito Graça,Capotamento,Com Vítima,-3.735066,-38.519762,2025-07-24
+AC-207,Fortaleza,Av. Heráclito Graça,Queda de Moto,Fatal,-3.735056,-38.518889,2024-05-06
+AC-208,Fortaleza,Av. Heráclito Graça,Queda de Moto,Com Vítima,-3.735065,-38.518977,2025-01-25
+AC-209,Fortaleza,Av. Heráclito Graça,Colisão Lateral,Fatal,-3.735082,-38.520311,2025-04-27
+AC-210,Fortaleza,Av. Heráclito Graça,Queda de Moto,Com Vítima,-3.735062,-38.518822,2024-08-14
+AC-211,Fortaleza,Av. Heráclito Graça,Colisão Traseira,Com Vítima,-3.735076,-38.520078,2025-10-26
+AC-212,Fortaleza,Av. Heráclito Graça,Colisão Traseira,Danos Materiais,-3.735067,-38.519389,2025-05-19
+AC-213,Fortaleza,Av. Heráclito Graça,Capotamento,Com Vítima,-3.735066,-38.519315,2025-04-09
+AC-214,Fortaleza,Av. Heráclito Graça,Queda de Moto,Com Vítima,-3.735081,-38.518770,2025-03-05
+AC-215,Fortaleza,Av. Heráclito Graça,Atropelamento,Danos Materiais,-3.735082,-38.520139,2025-05-16
+AC-216,Fortaleza,Av. Heráclito Graça,Colisão Traseira,Com Vítima,-3.735070,-38.520307,2024-08-10
+AC-217,Fortaleza,Av. Heráclito Graça,Atropelamento,Danos Materiais,-3.735074,-38.518771,2025-12-03
+AC-218,Fortaleza,Av. Heráclito Graça,Atropelamento,Com Vítima,-3.735059,-38.518812,2025-02-11
+AC-219,Fortaleza,Av. Heráclito Graça,Capotamento,Danos Materiais,-3.735063,-38.518751,2024-04-03
+AC-220,Fortaleza,Av. Heráclito Graça,Atropelamento,Com Vítima,-3.735081,-38.520080,2024-02-21
+AC-221,Fortaleza,Av. Heráclito Graça,Queda de Moto,Fatal,-3.735071,-38.519777,2024-07-29
+AC-222,Juazeiro do Norte,Av. Padre Cícero,Colisão Lateral,Com Vítima,-7.226827,-39.347665,2024-12-02
+AC-223,Juazeiro do Norte,Av. Padre Cícero,Colisão Traseira,Com Vítima,-7.226651,-39.347660,2024-05-28
+AC-224,Juazeiro do Norte,Av. Padre Cícero,Atropelamento,Danos Materiais,-7.226832,-39.347678,2025-11-07
+AC-225,Juazeiro do Norte,Av. Padre Cícero,Colisão Lateral,Com Vítima,-7.227146,-39.347664,2025-08-25
+AC-226,Juazeiro do Norte,Av. Padre Cícero,Capotamento,Fatal,-7.227472,-39.347666,2025-06-22
+AC-227,Juazeiro do Norte,Av. Padre Cícero,Colisão Traseira,Com Vítima,-7.227203,-39.347657,2025-06-09
 AC-228,Juazeiro do Norte,Av. Leão Sampaio,Atropelamento,Danos Materiais,-7.245639,-39.322269,2025-11-05
 AC-229,Juazeiro do Norte,Av. Leão Sampaio,Atropelamento,Danos Materiais,-7.246457,-39.322247,2025-05-05
-AC-230,Juazeiro do Norte,Av. Castelo Branco,Capotamento,Com Vítima,-7.223315,-39.324244,2024-03-16
-AC-231,Juazeiro do Norte,Av. Castelo Branco,Colisão Lateral,Fatal,-7.222465,-39.324241,2024-10-08
-AC-232,Juazeiro do Norte,Av. Castelo Branco,Capotamento,Danos Materiais,-7.223243,-39.324230,2025-09-03
-AC-233,Juazeiro do Norte,Av. Castelo Branco,Atropelamento,Com Vítima,-7.223137,-39.324228,2025-12-19
-AC-234,Juazeiro do Norte,Av. Castelo Branco,Queda de Moto,Danos Materiais,-7.222207,-39.324240,2024-08-08
-AC-235,Juazeiro do Norte,Av. Castelo Branco,Capotamento,Com Vítima,-7.223478,-39.324243,2025-02-12
-AC-236,Juazeiro do Norte,Av. Castelo Branco,Colisão Traseira,Com Vítima,-7.222866,-39.324222,2025-01-18
-AC-237,Juazeiro do Norte,Av. Castelo Branco,Atropelamento,Com Vítima,-7.222178,-39.324240,2024-03-28
-AC-238,Juazeiro do Norte,Av. Castelo Branco,Colisão Lateral,Danos Materiais,-7.222629,-39.324230,2025-07-23
-AC-239,Juazeiro do Norte,Av. Castelo Branco,Atropelamento,Com Vítima,-7.221975,-39.324229,2025-02-24
-AC-240,Juazeiro do Norte,Av. Castelo Branco,Atropelamento,Danos Materiais,-7.223304,-39.324235,2024-10-21
-AC-241,Juazeiro do Norte,Av. Castelo Branco,Colisão Lateral,Com Vítima,-7.223063,-39.324230,2024-06-07
-AC-242,Juazeiro do Norte,Av. Virgílio Távora,Queda de Moto,Com Vítima,-7.212021,-39.295725,2025-01-11
-AC-243,Juazeiro do Norte,Av. Virgílio Távora,Capotamento,Com Vítima,-7.212033,-39.296169,2025-07-28
-AC-244,Juazeiro do Norte,Rua São Pedro,Atropelamento,Com Vítima,-7.205578,-39.317887,2025-09-15
-AC-245,Juazeiro do Norte,Rua São Pedro,Colisão Lateral,Com Vítima,-7.205414,-39.317873,2024-10-06
-AC-246,Juazeiro do Norte,Rua São Pedro,Atropelamento,Com Vítima,-7.206368,-39.317886,2024-07-04
-AC-247,Juazeiro do Norte,Rua São Pedro,Colisão Lateral,Com Vítima,-7.205610,-39.317882,2025-10-10
-AC-248,Juazeiro do Norte,Rua São Pedro,Capotamento,Com Vítima,-7.205977,-39.317874,2025-03-05
-AC-249,Juazeiro do Norte,Rua São Pedro,Colisão Traseira,Com Vítima,-7.206256,-39.317884,2025-08-04
+AC-230,Juazeiro do Norte,Av. Castelo Branco,Capotamento,Com Vítima,-7.228611,-39.301541,2024-03-16
+AC-231,Juazeiro do Norte,Av. Castelo Branco,Colisão Lateral,Fatal,-7.227761,-39.301538,2024-10-08
+AC-232,Juazeiro do Norte,Av. Castelo Branco,Capotamento,Danos Materiais,-7.228539,-39.301527,2025-09-03
+AC-233,Juazeiro do Norte,Av. Castelo Branco,Atropelamento,Com Vítima,-7.228433,-39.301525,2025-12-19
+AC-234,Juazeiro do Norte,Av. Castelo Branco,Queda de Moto,Danos Materiais,-7.227503,-39.301537,2024-08-08
+AC-235,Juazeiro do Norte,Av. Castelo Branco,Capotamento,Com Vítima,-7.228774,-39.301540,2025-02-12
+AC-236,Juazeiro do Norte,Av. Castelo Branco,Colisão Traseira,Com Vítima,-7.228162,-39.301519,2025-01-18
+AC-237,Juazeiro do Norte,Av. Castelo Branco,Atropelamento,Com Vítima,-7.227474,-39.301537,2024-03-28
+AC-238,Juazeiro do Norte,Av. Castelo Branco,Colisão Lateral,Danos Materiais,-7.227925,-39.301527,2025-07-23
+AC-239,Juazeiro do Norte,Av. Castelo Branco,Atropelamento,Com Vítima,-7.227271,-39.301527,2025-02-24
+AC-240,Juazeiro do Norte,Av. Castelo Branco,Atropelamento,Danos Materiais,-7.228600,-39.301532,2024-10-21
+AC-241,Juazeiro do Norte,Av. Castelo Branco,Colisão Lateral,Com Vítima,-7.228359,-39.301528,2024-06-07
+AC-242,Juazeiro do Norte,Av. Virgílio Távora,Queda de Moto,Com Vítima,-7.211643,-39.298735,2025-01-11
+AC-243,Juazeiro do Norte,Av. Virgílio Távora,Capotamento,Com Vítima,-7.211655,-39.299179,2025-07-28
+AC-244,Juazeiro do Norte,Rua São Pedro,Atropelamento,Com Vítima,-7.205577,-39.317887,2025-09-15
+AC-245,Juazeiro do Norte,Rua São Pedro,Colisão Lateral,Com Vítima,-7.205413,-39.317873,2024-10-06
+AC-246,Juazeiro do Norte,Rua São Pedro,Atropelamento,Com Vítima,-7.206367,-39.317886,2024-07-04
+AC-247,Juazeiro do Norte,Rua São Pedro,Colisão Lateral,Com Vítima,-7.205609,-39.317882,2025-10-10
+AC-248,Juazeiro do Norte,Rua São Pedro,Capotamento,Com Vítima,-7.205976,-39.317874,2025-03-05
+AC-249,Juazeiro do Norte,Rua São Pedro,Colisão Traseira,Com Vítima,-7.206255,-39.317884,2025-08-04
 AC-250,Juazeiro do Norte,Rua São Pedro,Queda de Moto,Com Vítima,-7.206806,-39.317884,2024-02-20
 AC-251,Juazeiro do Norte,Rua São Pedro,Capotamento,Com Vítima,-7.206338,-39.317872,2025-09-13
-AC-252,Juazeiro do Norte,Rua São Pedro,Atropelamento,Danos Materiais,-7.206345,-39.317890,2024-12-19
-AC-253,Juazeiro do Norte,Rua São Pedro,Capotamento,Com Vítima,-7.206353,-39.317880,2025-06-23
+AC-252,Juazeiro do Norte,Rua São Pedro,Atropelamento,Danos Materiais,-7.206344,-39.317890,2024-12-19
+AC-253,Juazeiro do Norte,Rua São Pedro,Capotamento,Com Vítima,-7.206352,-39.317880,2025-06-23
 AC-254,Juazeiro do Norte,Rua São Pedro,Queda de Moto,Com Vítima,-7.206168,-39.317865,2024-02-26
 AC-255,Juazeiro do Norte,Rua São Pedro,Colisão Lateral,Com Vítima,-7.205809,-39.317866,2024-09-18
-AC-256,Juazeiro do Norte,Rua São Pedro,Capotamento,Com Vítima,-7.206221,-39.317890,2024-06-28
-AC-257,Juazeiro do Norte,Rua São Pedro,Queda de Moto,Com Vítima,-7.205638,-39.317887,2025-11-15
+AC-256,Juazeiro do Norte,Rua São Pedro,Capotamento,Com Vítima,-7.206220,-39.317890,2024-06-28
+AC-257,Juazeiro do Norte,Rua São Pedro,Queda de Moto,Com Vítima,-7.205637,-39.317887,2025-11-15
 AC-258,Juazeiro do Norte,Rua São Pedro,Atropelamento,Danos Materiais,-7.205995,-39.317885,2025-03-22
-AC-259,Juazeiro do Norte,Rua São Pedro,Queda de Moto,Danos Materiais,-7.205344,-39.317867,2025-03-15
-AC-260,Juazeiro do Norte,Rua São Pedro,Atropelamento,Com Vítima,-7.206678,-39.317869,2025-02-18
+AC-259,Juazeiro do Norte,Rua São Pedro,Queda de Moto,Danos Materiais,-7.205343,-39.317867,2025-03-15
+AC-260,Juazeiro do Norte,Rua São Pedro,Atropelamento,Com Vítima,-7.206677,-39.317869,2025-02-18
 AC-261,Juazeiro do Norte,Rua São Pedro,Queda de Moto,Danos Materiais,-7.205796,-39.317869,2025-04-16
 AC-262,Juazeiro do Norte,Rua São Pedro,Atropelamento,Fatal,-7.205345,-39.317882,2024-09-06
-AC-263,Juazeiro do Norte,Rua São Pedro,Colisão Traseira,Fatal,-7.206438,-39.317888,2024-12-13
+AC-263,Juazeiro do Norte,Rua São Pedro,Colisão Traseira,Fatal,-7.206437,-39.317888,2024-12-13
 AC-264,Juazeiro do Norte,Rua São Pedro,Atropelamento,Fatal,-7.205454,-39.317870,2025-06-27
 AC-265,Juazeiro do Norte,Rua São Pedro,Colisão Lateral,Com Vítima,-7.206831,-39.317873,2024-08-29
 AC-266,Juazeiro do Norte,Rua São Pedro,Colisão Lateral,Com Vítima,-7.205854,-39.317876,2025-11-02
 AC-267,Juazeiro do Norte,Rua São Pedro,Capotamento,Com Vítima,-7.205317,-39.317866,2025-07-31
 AC-268,Juazeiro do Norte,Rua São Pedro,Queda de Moto,Danos Materiais,-7.205702,-39.317875,2025-10-20
-AC-269,Juazeiro do Norte,Rua São Pedro,Colisão Traseira,Danos Materiais,-7.206604,-39.317892,2024-06-03
-AC-270,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.689684,-40.349021,2025-08-28
-AC-271,Sobral,Av. Dom José,Capotamento,Com Vítima,-3.689669,-40.348970,2024-02-08
-AC-272,Sobral,Av. Dom José,Atropelamento,Fatal,-3.689679,-40.348722,2025-09-21
-AC-273,Sobral,Av. Dom José,Atropelamento,Com Vítima,-3.689687,-40.349746,2025-04-05
-AC-274,Sobral,Av. Dom José,Queda de Moto,Com Vítima,-3.689665,-40.349893,2025-05-02
-AC-275,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.689664,-40.350189,2024-03-27
-AC-276,Sobral,Av. Dom José,Capotamento,Com Vítima,-3.689664,-40.349587,2025-03-25
-AC-277,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.689676,-40.349924,2025-01-31
-AC-278,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.689669,-40.349101,2024-03-08
-AC-279,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.689678,-40.348937,2025-11-03
-AC-280,Sobral,Av. Dom José,Atropelamento,Com Vítima,-3.689681,-40.349910,2025-08-19
-AC-281,Sobral,Av. Dom José,Capotamento,Com Vítima,-3.689667,-40.350157,2024-05-12
-AC-282,Sobral,Av. Dom José,Capotamento,Com Vítima,-3.689679,-40.350171,2025-10-20
-AC-283,Sobral,Av. Dom José,Queda de Moto,Com Vítima,-3.689668,-40.350069,2024-04-05
-AC-284,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.689675,-40.349771,2024-11-12
-AC-285,Sobral,Av. Dom José,Capotamento,Danos Materiais,-3.689686,-40.349197,2024-07-15
-AC-286,Sobral,Av. Dom José,Atropelamento,Fatal,-3.689684,-40.349256,2025-06-03
-AC-287,Sobral,Av. Dom José,Atropelamento,Danos Materiais,-3.689664,-40.350093,2025-11-08
-AC-288,Sobral,Av. Dom José,Capotamento,Fatal,-3.689673,-40.348774,2024-06-06
-AC-289,Sobral,Av. Dom José,Colisão Lateral,Danos Materiais,-3.689669,-40.348724,2025-03-24
-AC-290,Sobral,Av. Dom José,Capotamento,Danos Materiais,-3.689661,-40.349084,2025-09-17
-AC-291,Sobral,Av. Fernandes Távora,Colisão Lateral,Com Vítima,-3.714040,-40.335612,2024-11-12
-AC-292,Sobral,Av. Fernandes Távora,Colisão Lateral,Danos Materiais,-3.714036,-40.335618,2025-01-11
-AC-293,Sobral,Av. Fernandes Távora,Colisão Traseira,Com Vítima,-3.714026,-40.335451,2025-01-26
-AC-294,Sobral,Av. Fernandes Távora,Colisão Lateral,Com Vítima,-3.714039,-40.335343,2025-09-11
-AC-295,Sobral,Av. Fernandes Távora,Colisão Traseira,Com Vítima,-3.714034,-40.334737,2025-07-21
-AC-296,Sobral,Av. Fernandes Távora,Atropelamento,Com Vítima,-3.714030,-40.335564,2024-10-18
-AC-297,Sobral,Av. Fernandes Távora,Queda de Moto,Com Vítima,-3.714019,-40.334811,2024-05-30
-AC-298,Sobral,Av. Fernandes Távora,Capotamento,Danos Materiais,-3.714021,-40.335088,2024-12-23
-AC-299,Sobral,Av. John Sanford,Colisão Lateral,Com Vítima,-3.657957,-40.377198,2025-01-30
-AC-300,Sobral,Av. John Sanford,Atropelamento,Fatal,-3.657707,-40.377198,2025-10-27
-AC-301,Sobral,Av. John Sanford,Capotamento,Fatal,-3.658190,-40.377208,2025-12-13
-AC-302,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.657407,-40.377200,2024-01-06
-AC-303,Sobral,Av. John Sanford,Colisão Lateral,Com Vítima,-3.657979,-40.377207,2025-07-15
-AC-304,Sobral,Av. John Sanford,Colisão Traseira,Com Vítima,-3.657521,-40.377218,2024-08-31
-AC-305,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.658122,-40.377219,2025-04-13
-AC-306,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.657356,-40.377214,2024-01-17
-AC-307,Sobral,Av. John Sanford,Colisão Traseira,Danos Materiais,-3.658525,-40.377198,2025-03-15
-AC-308,Sobral,Av. John Sanford,Colisão Lateral,Com Vítima,-3.657727,-40.377201,2025-11-11
-AC-309,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.658484,-40.377199,2025-07-11
-AC-310,Sobral,Av. John Sanford,Capotamento,Com Vítima,-3.658838,-40.377198,2025-04-26
-AC-311,Sobral,Av. John Sanford,Atropelamento,Com Vítima,-3.657695,-40.377217,2024-12-31
-AC-312,Sobral,Av. John Sanford,Atropelamento,Danos Materiais,-3.657730,-40.377216,2025-08-18
-AC-313,Sobral,Av. John Sanford,Queda de Moto,Fatal,-3.658338,-40.377220,2024-12-12
-AC-314,Sobral,Av. John Sanford,Capotamento,Danos Materiais,-3.657863,-40.377201,2025-12-13
-AC-315,Sobral,Av. John Sanford,Capotamento,Fatal,-3.658218,-40.377198,2024-02-07
-AC-316,Sobral,Av. John Sanford,Atropelamento,Com Vítima,-3.658119,-40.377211,2024-11-19
-AC-317,Sobral,Av. John Sanford,Queda de Moto,Danos Materiais,-3.657599,-40.377206,2025-04-29
-AC-318,Sobral,Av. John Sanford,Colisão Traseira,Com Vítima,-3.658656,-40.377218,2024-02-18
-AC-319,Sobral,Av. John Sanford,Colisão Traseira,Fatal,-3.657740,-40.377197,2025-03-23
-AC-320,Sobral,Av. John Sanford,Capotamento,Danos Materiais,-3.657427,-40.377199,2024-12-13
-AC-321,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.657612,-40.377196,2024-09-30
-AC-322,Sobral,Av. John Sanford,Queda de Moto,Fatal,-3.657438,-40.377200,2024-07-03
-AC-323,Sobral,Av. John Sanford,Colisão Traseira,Fatal,-3.658328,-40.377198,2024-11-09
-AC-324,Sobral,Av. John Sanford,Capotamento,Com Vítima,-3.658632,-40.377222,2024-12-25
-AC-325,Sobral,Av. John Sanford,Queda de Moto,Danos Materiais,-3.658641,-40.377202,2025-03-21
-AC-326,Sobral,Av. John Sanford,Atropelamento,Danos Materiais,-3.658835,-40.377213,2025-11-18
-AC-327,Sobral,Av. Cleto Pontes,Colisão Lateral,Danos Materiais,-3.682012,-40.341067,2024-02-01
-AC-328,Sobral,Av. Cleto Pontes,Atropelamento,Danos Materiais,-3.682008,-40.340987,2024-05-09
-AC-329,Sobral,Av. Cleto Pontes,Capotamento,Com Vítima,-3.682010,-40.340863,2025-08-03
-AC-330,Sobral,Av. Cleto Pontes,Colisão Traseira,Com Vítima,-3.682008,-40.341337,2025-01-15
-AC-331,Sobral,Av. Cleto Pontes,Colisão Traseira,Fatal,-3.681994,-40.341392,2025-02-11
-AC-332,Sobral,Av. Cleto Pontes,Atropelamento,Danos Materiais,-3.682008,-40.341240,2024-07-09
-AC-333,Sobral,Av. Cleto Pontes,Colisão Traseira,Com Vítima,-3.681989,-40.341159,2024-09-23
-AC-334,Sobral,Av. Cleto Pontes,Capotamento,Com Vítima,-3.682010,-40.341709,2024-07-23
-AC-335,Sobral,Av. Cleto Pontes,Capotamento,Com Vítima,-3.682010,-40.340799,2024-03-30
-AC-336,Sobral,Av. Cleto Pontes,Colisão Traseira,Danos Materiais,-3.681992,-40.342286,2024-03-07
-AC-337,Sobral,Av. Cleto Pontes,Colisão Lateral,Com Vítima,-3.682009,-40.341763,2025-12-18
-AC-338,Sobral,Av. Dr. Guarany,Colisão Lateral,Com Vítima,-3.680895,-40.339573,2024-05-22
-AC-339,Sobral,Av. Dr. Guarany,Queda de Moto,Com Vítima,-3.680800,-40.339577,2025-01-12
-AC-340,Caucaia,Rodovia CE-085,Atropelamento,Com Vítima,-3.705180,-38.933711,2024-03-08
-AC-341,Caucaia,Av. Dom Lino Deodato,Capotamento,Com Vítima,-3.731493,-38.651405,2025-02-23
-AC-342,Caucaia,Av. Dom Lino Deodato,Atropelamento,Danos Materiais,-3.731487,-38.652102,2025-04-05
-AC-343,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Fatal,-3.731492,-38.651560,2025-10-17
-AC-344,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Fatal,-3.731495,-38.652634,2024-02-26
-AC-345,Caucaia,Av. Dom Lino Deodato,Colisão Lateral,Com Vítima,-3.731510,-38.652439,2024-11-26
-AC-346,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Danos Materiais,-3.731513,-38.652219,2024-10-17
-AC-347,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.731494,-38.652230,2024-10-08
-AC-348,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.731504,-38.651717,2025-10-18
-AC-349,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.731497,-38.651234,2025-09-11
-AC-350,Caucaia,Av. Dom Lino Deodato,Atropelamento,Fatal,-3.731513,-38.651250,2024-03-24
-AC-351,Caucaia,Av. Dom Lino Deodato,Colisão Lateral,Com Vítima,-3.731501,-38.651467,2025-08-08
-AC-352,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.731512,-38.651466,2024-10-23
-AC-353,Caucaia,Av. Dom Lino Deodato,Capotamento,Com Vítima,-3.731490,-38.652270,2024-10-31
-AC-354,Caucaia,Av. Dom Lino Deodato,Capotamento,Com Vítima,-3.731513,-38.651426,2025-05-10
-AC-355,Caucaia,Av. Dom Lino Deodato,Colisão Traseira,Fatal,-3.731491,-38.651691,2024-12-19
-AC-356,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.731513,-38.652141,2024-04-18
-AC-357,Caucaia,Av. Dom Lino Deodato,Colisão Lateral,Com Vítima,-3.731494,-38.651602,2024-05-24
-AC-358,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.731489,-38.651734,2025-03-04
-AC-359,Caucaia,Rodovia BR-222,Queda de Moto,Danos Materiais,-3.741261,-38.602698,2024-11-16
-AC-360,Caucaia,Rodovia BR-222,Capotamento,Danos Materiais,-3.741269,-38.601786,2025-05-25
-AC-361,Caucaia,Rodovia BR-222,Capotamento,Fatal,-3.741258,-38.602382,2025-06-01
-AC-362,Caucaia,Rodovia BR-222,Atropelamento,Com Vítima,-3.741266,-38.601728,2024-02-21
-AC-363,Caucaia,Rodovia BR-222,Capotamento,Danos Materiais,-3.741263,-38.601457,2024-10-19
-AC-364,Caucaia,Rodovia BR-222,Colisão Traseira,Com Vítima,-3.741260,-38.602647,2025-01-09
-AC-365,Caucaia,Rodovia BR-222,Queda de Moto,Com Vítima,-3.741265,-38.602278,2025-07-29
-AC-366,Caucaia,Av. Edson da Mota Carneiro,Capotamento,Com Vítima,-3.725762,-38.657007,2025-07-17
-AC-367,Caucaia,Av. Edson da Mota Carneiro,Atropelamento,Com Vítima,-3.726302,-38.656994,2024-05-11
-AC-368,Caucaia,Av. Edson da Mota Carneiro,Colisão Traseira,Danos Materiais,-3.725157,-38.657013,2025-07-25
-AC-369,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Com Vítima,-3.724876,-38.656989,2025-02-15
-AC-370,Caucaia,Av. Edson da Mota Carneiro,Colisão Traseira,Fatal,-3.725580,-38.656999,2025-04-30
-AC-371,Caucaia,Av. Edson da Mota Carneiro,Colisão Lateral,Danos Materiais,-3.725661,-38.656994,2024-12-01
-AC-372,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Com Vítima,-3.725214,-38.656993,2024-11-02
-AC-373,Caucaia,Av. Edson da Mota Carneiro,Capotamento,Com Vítima,-3.725932,-38.656995,2025-07-30
-AC-374,Caucaia,Av. Edson da Mota Carneiro,Atropelamento,Com Vítima,-3.726172,-38.657004,2025-03-02
-AC-375,Caucaia,Av. Edson da Mota Carneiro,Atropelamento,Danos Materiais,-3.726158,-38.657012,2025-09-03
-AC-376,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Danos Materiais,-3.726279,-38.656996,2025-08-14
-AC-377,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Com Vítima,-3.725420,-38.657005,2025-10-06
-AC-378,Caucaia,Av. Edson da Mota Carneiro,Colisão Lateral,Com Vítima,-3.726138,-38.657005,2024-02-02
-AC-379,Caucaia,Av. Edson da Mota Carneiro,Capotamento,Com Vítima,-3.726081,-38.656991,2024-11-17
-AC-380,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Com Vítima,-3.725858,-38.656994,2025-09-18
-AC-381,Caucaia,Av. Edson da Mota Carneiro,Atropelamento,Danos Materiais,-3.724784,-38.657005,2024-05-21
-AC-382,Caucaia,Av. Edson da Mota Carneiro,Capotamento,Danos Materiais,-3.725974,-38.657005,2025-06-22
-AC-383,Caucaia,Av. Central,Colisão Traseira,Danos Materiais,-3.742265,-38.602509,2025-07-13
-AC-384,Maracanaú,Av. Mendel Steinbruch,Colisão Traseira,Com Vítima,-3.840738,-38.583885,2025-09-16
-AC-385,Maracanaú,Av. Padre José Holanda,Colisão Lateral,Com Vítima,-3.851551,-38.644301,2024-10-31
-AC-386,Maracanaú,Av. Padre José Holanda,Capotamento,Com Vítima,-3.851547,-38.645121,2024-11-20
-AC-387,Maracanaú,Av. Padre José Holanda,Colisão Traseira,Danos Materiais,-3.851555,-38.644060,2024-10-21
-AC-388,Maracanaú,Av. Padre José Holanda,Capotamento,Com Vítima,-3.851569,-38.643969,2024-12-19
-AC-389,Maracanaú,Av. Padre José Holanda,Colisão Traseira,Com Vítima,-3.851562,-38.645195,2024-03-21
-AC-390,Maracanaú,Av. Padre José Holanda,Capotamento,Com Vítima,-3.851568,-38.644147,2024-08-07
-AC-391,Maracanaú,Av. Padre José Holanda,Colisão Traseira,Danos Materiais,-3.851560,-38.644073,2024-05-20
-AC-392,Maracanaú,Av. Padre José Holanda,Atropelamento,Com Vítima,-3.851551,-38.643924,2025-11-16
-AC-393,Maracanaú,Av. Padre José Holanda,Atropelamento,Com Vítima,-3.851558,-38.644752,2025-02-27
-AC-394,Maracanaú,Av. IV,Atropelamento,Danos Materiais,-3.877595,-38.622372,2025-07-17
-AC-395,Maracanaú,Av. IV,Capotamento,Com Vítima,-3.877313,-38.622365,2025-05-03
+AC-269,Juazeiro do Norte,Rua São Pedro,Colisão Traseira,Danos Materiais,-7.206603,-39.317892,2024-06-03
+AC-270,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.686426,-40.345714,2025-08-28
+AC-271,Sobral,Av. Dom José,Capotamento,Com Vítima,-3.686412,-40.345663,2024-02-08
+AC-272,Sobral,Av. Dom José,Atropelamento,Fatal,-3.686421,-40.345415,2025-09-21
+AC-273,Sobral,Av. Dom José,Atropelamento,Com Vítima,-3.686429,-40.346439,2025-04-05
+AC-274,Sobral,Av. Dom José,Queda de Moto,Com Vítima,-3.686407,-40.346586,2025-05-02
+AC-275,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.686407,-40.346882,2024-03-27
+AC-276,Sobral,Av. Dom José,Capotamento,Com Vítima,-3.686406,-40.346280,2025-03-25
+AC-277,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.686418,-40.346617,2025-01-31
+AC-278,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.686411,-40.345794,2024-03-08
+AC-279,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.686420,-40.345630,2025-11-03
+AC-280,Sobral,Av. Dom José,Atropelamento,Com Vítima,-3.686423,-40.346603,2025-08-19
+AC-281,Sobral,Av. Dom José,Capotamento,Com Vítima,-3.686409,-40.346850,2024-05-12
+AC-282,Sobral,Av. Dom José,Capotamento,Com Vítima,-3.686421,-40.346864,2025-10-20
+AC-283,Sobral,Av. Dom José,Queda de Moto,Com Vítima,-3.686411,-40.346762,2024-04-05
+AC-284,Sobral,Av. Dom José,Colisão Traseira,Com Vítima,-3.686417,-40.346464,2024-11-12
+AC-285,Sobral,Av. Dom José,Capotamento,Danos Materiais,-3.686428,-40.345890,2024-07-15
+AC-286,Sobral,Av. Dom José,Atropelamento,Fatal,-3.686426,-40.345949,2025-06-03
+AC-287,Sobral,Av. Dom José,Atropelamento,Danos Materiais,-3.686406,-40.346786,2025-11-08
+AC-288,Sobral,Av. Dom José,Capotamento,Fatal,-3.686415,-40.345467,2024-06-06
+AC-289,Sobral,Av. Dom José,Colisão Lateral,Danos Materiais,-3.686411,-40.345417,2025-03-24
+AC-290,Sobral,Av. Dom José,Capotamento,Danos Materiais,-3.686404,-40.345777,2025-09-17
+AC-291,Sobral,Av. Fernandes Távora,Colisão Lateral,Com Vítima,-3.705196,-40.337656,2024-11-12
+AC-292,Sobral,Av. Fernandes Távora,Colisão Lateral,Danos Materiais,-3.705193,-40.337662,2025-01-11
+AC-293,Sobral,Av. Fernandes Távora,Colisão Traseira,Com Vítima,-3.705182,-40.337495,2025-01-26
+AC-294,Sobral,Av. Fernandes Távora,Colisão Lateral,Com Vítima,-3.705195,-40.337387,2025-09-11
+AC-295,Sobral,Av. Fernandes Távora,Colisão Traseira,Com Vítima,-3.705190,-40.336781,2025-07-21
+AC-296,Sobral,Av. Fernandes Távora,Atropelamento,Com Vítima,-3.705187,-40.337608,2024-10-18
+AC-297,Sobral,Av. Fernandes Távora,Queda de Moto,Com Vítima,-3.705176,-40.336855,2024-05-30
+AC-298,Sobral,Av. Fernandes Távora,Capotamento,Danos Materiais,-3.705177,-40.337132,2024-12-23
+AC-299,Sobral,Av. John Sanford,Colisão Lateral,Com Vítima,-3.677222,-40.365694,2025-01-30
+AC-300,Sobral,Av. John Sanford,Atropelamento,Fatal,-3.676972,-40.365693,2025-10-27
+AC-301,Sobral,Av. John Sanford,Capotamento,Fatal,-3.677455,-40.365703,2025-12-13
+AC-302,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.676672,-40.365695,2024-01-06
+AC-303,Sobral,Av. John Sanford,Colisão Lateral,Com Vítima,-3.677244,-40.365702,2025-07-15
+AC-304,Sobral,Av. John Sanford,Colisão Traseira,Com Vítima,-3.676786,-40.365714,2024-08-31
+AC-305,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.677387,-40.365714,2025-04-13
+AC-306,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.676621,-40.365709,2024-01-17
+AC-307,Sobral,Av. John Sanford,Colisão Traseira,Danos Materiais,-3.677790,-40.365694,2025-03-15
+AC-308,Sobral,Av. John Sanford,Colisão Lateral,Com Vítima,-3.676992,-40.365696,2025-11-11
+AC-309,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.677749,-40.365695,2025-07-11
+AC-310,Sobral,Av. John Sanford,Capotamento,Com Vítima,-3.678103,-40.365694,2025-04-26
+AC-311,Sobral,Av. John Sanford,Atropelamento,Com Vítima,-3.676960,-40.365712,2024-12-31
+AC-312,Sobral,Av. John Sanford,Atropelamento,Danos Materiais,-3.676995,-40.365711,2025-08-18
+AC-313,Sobral,Av. John Sanford,Queda de Moto,Fatal,-3.677603,-40.365715,2024-12-12
+AC-314,Sobral,Av. John Sanford,Capotamento,Danos Materiais,-3.677128,-40.365697,2025-12-13
+AC-315,Sobral,Av. John Sanford,Capotamento,Fatal,-3.677483,-40.365694,2024-02-07
+AC-316,Sobral,Av. John Sanford,Atropelamento,Com Vítima,-3.677384,-40.365707,2024-11-19
+AC-317,Sobral,Av. John Sanford,Queda de Moto,Danos Materiais,-3.676864,-40.365701,2025-04-29
+AC-318,Sobral,Av. John Sanford,Colisão Traseira,Com Vítima,-3.677921,-40.365714,2024-02-18
+AC-319,Sobral,Av. John Sanford,Colisão Traseira,Fatal,-3.677005,-40.365693,2025-03-23
+AC-320,Sobral,Av. John Sanford,Capotamento,Danos Materiais,-3.676692,-40.365694,2024-12-13
+AC-321,Sobral,Av. John Sanford,Queda de Moto,Com Vítima,-3.676877,-40.365691,2024-09-30
+AC-322,Sobral,Av. John Sanford,Queda de Moto,Fatal,-3.676703,-40.365696,2024-07-03
+AC-323,Sobral,Av. John Sanford,Colisão Traseira,Fatal,-3.677593,-40.365694,2024-11-09
+AC-324,Sobral,Av. John Sanford,Capotamento,Com Vítima,-3.677897,-40.365717,2024-12-25
+AC-325,Sobral,Av. John Sanford,Queda de Moto,Danos Materiais,-3.677906,-40.365698,2025-03-21
+AC-326,Sobral,Av. John Sanford,Atropelamento,Danos Materiais,-3.678100,-40.365709,2025-11-18
+AC-327,Sobral,Av. Cleto Pontes,Colisão Lateral,Danos Materiais,-3.666933,-40.368596,2024-02-01
+AC-328,Sobral,Av. Cleto Pontes,Atropelamento,Danos Materiais,-3.666929,-40.368516,2024-05-09
+AC-329,Sobral,Av. Cleto Pontes,Capotamento,Com Vítima,-3.666931,-40.368392,2025-08-03
+AC-330,Sobral,Av. Cleto Pontes,Colisão Traseira,Com Vítima,-3.666929,-40.368866,2025-01-15
+AC-331,Sobral,Av. Cleto Pontes,Colisão Traseira,Fatal,-3.666915,-40.368921,2025-02-11
+AC-332,Sobral,Av. Cleto Pontes,Atropelamento,Danos Materiais,-3.666929,-40.368769,2024-07-09
+AC-333,Sobral,Av. Cleto Pontes,Colisão Traseira,Com Vítima,-3.666910,-40.368688,2024-09-23
+AC-334,Sobral,Av. Cleto Pontes,Capotamento,Com Vítima,-3.666931,-40.369238,2024-07-23
+AC-335,Sobral,Av. Cleto Pontes,Capotamento,Com Vítima,-3.666931,-40.368328,2024-03-30
+AC-336,Sobral,Av. Cleto Pontes,Colisão Traseira,Danos Materiais,-3.666913,-40.369815,2024-03-07
+AC-337,Sobral,Av. Cleto Pontes,Colisão Lateral,Com Vítima,-3.666929,-40.369292,2025-12-18
+AC-338,Sobral,Av. Dr. Guarany,Colisão Lateral,Com Vítima,-3.684768,-40.343539,2024-05-22
+AC-339,Sobral,Av. Dr. Guarany,Queda de Moto,Com Vítima,-3.684673,-40.343544,2025-01-12
+AC-340,Caucaia,Rodovia CE-085,Atropelamento,Com Vítima,-3.648702,-38.810583,2024-03-08
+AC-341,Caucaia,Av. Dom Lino Deodato,Capotamento,Com Vítima,-3.732151,-38.653495,2025-02-23
+AC-342,Caucaia,Av. Dom Lino Deodato,Atropelamento,Danos Materiais,-3.732146,-38.654192,2025-04-05
+AC-343,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Fatal,-3.732150,-38.653650,2025-10-17
+AC-344,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Fatal,-3.732154,-38.654724,2024-02-26
+AC-345,Caucaia,Av. Dom Lino Deodato,Colisão Lateral,Com Vítima,-3.732168,-38.654529,2024-11-26
+AC-346,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Danos Materiais,-3.732171,-38.654309,2024-10-17
+AC-347,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.732153,-38.654320,2024-10-08
+AC-348,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.732162,-38.653807,2025-10-18
+AC-349,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.732156,-38.653324,2025-09-11
+AC-350,Caucaia,Av. Dom Lino Deodato,Atropelamento,Fatal,-3.732172,-38.653340,2024-03-24
+AC-351,Caucaia,Av. Dom Lino Deodato,Colisão Lateral,Com Vítima,-3.732160,-38.653557,2025-08-08
+AC-352,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.732171,-38.653556,2024-10-23
+AC-353,Caucaia,Av. Dom Lino Deodato,Capotamento,Com Vítima,-3.732148,-38.654360,2024-10-31
+AC-354,Caucaia,Av. Dom Lino Deodato,Capotamento,Com Vítima,-3.732171,-38.653516,2025-05-10
+AC-355,Caucaia,Av. Dom Lino Deodato,Colisão Traseira,Fatal,-3.732150,-38.653781,2024-12-19
+AC-356,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.732171,-38.654231,2024-04-18
+AC-357,Caucaia,Av. Dom Lino Deodato,Colisão Lateral,Com Vítima,-3.732152,-38.653692,2024-05-24
+AC-358,Caucaia,Av. Dom Lino Deodato,Queda de Moto,Com Vítima,-3.732148,-38.653824,2025-03-04
+AC-359,Caucaia,Rodovia BR-222,Queda de Moto,Danos Materiais,-3.741084,-38.602411,2024-11-16
+AC-360,Caucaia,Rodovia BR-222,Capotamento,Danos Materiais,-3.741092,-38.601499,2025-05-25
+AC-361,Caucaia,Rodovia BR-222,Capotamento,Fatal,-3.741080,-38.602095,2025-06-01
+AC-362,Caucaia,Rodovia BR-222,Atropelamento,Com Vítima,-3.741088,-38.601441,2024-02-21
+AC-363,Caucaia,Rodovia BR-222,Capotamento,Danos Materiais,-3.741086,-38.601170,2024-10-19
+AC-364,Caucaia,Rodovia BR-222,Colisão Traseira,Com Vítima,-3.741082,-38.602360,2025-01-09
+AC-365,Caucaia,Rodovia BR-222,Queda de Moto,Com Vítima,-3.741087,-38.601991,2025-07-29
+AC-366,Caucaia,Av. Edson da Mota Carneiro,Capotamento,Com Vítima,-3.734640,-38.659367,2025-07-17
+AC-367,Caucaia,Av. Edson da Mota Carneiro,Atropelamento,Com Vítima,-3.735180,-38.659354,2024-05-11
+AC-368,Caucaia,Av. Edson da Mota Carneiro,Colisão Traseira,Danos Materiais,-3.734035,-38.659373,2025-07-25
+AC-369,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Com Vítima,-3.733754,-38.659348,2025-02-15
+AC-370,Caucaia,Av. Edson da Mota Carneiro,Colisão Traseira,Fatal,-3.734458,-38.659359,2025-04-30
+AC-371,Caucaia,Av. Edson da Mota Carneiro,Colisão Lateral,Danos Materiais,-3.734539,-38.659354,2024-12-01
+AC-372,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Com Vítima,-3.734092,-38.659353,2024-11-02
+AC-373,Caucaia,Av. Edson da Mota Carneiro,Capotamento,Com Vítima,-3.734810,-38.659355,2025-07-30
+AC-374,Caucaia,Av. Edson da Mota Carneiro,Atropelamento,Com Vítima,-3.735050,-38.659364,2025-03-02
+AC-375,Caucaia,Av. Edson da Mota Carneiro,Atropelamento,Danos Materiais,-3.735036,-38.659372,2025-09-03
+AC-376,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Danos Materiais,-3.735157,-38.659355,2025-08-14
+AC-377,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Com Vítima,-3.734298,-38.659364,2025-10-06
+AC-378,Caucaia,Av. Edson da Mota Carneiro,Colisão Lateral,Com Vítima,-3.735016,-38.659365,2024-02-02
+AC-379,Caucaia,Av. Edson da Mota Carneiro,Capotamento,Com Vítima,-3.734959,-38.659351,2024-11-17
+AC-380,Caucaia,Av. Edson da Mota Carneiro,Queda de Moto,Com Vítima,-3.734736,-38.659354,2025-09-18
+AC-381,Caucaia,Av. Edson da Mota Carneiro,Atropelamento,Danos Materiais,-3.733662,-38.659365,2024-05-21
+AC-382,Caucaia,Av. Edson da Mota Carneiro,Capotamento,Danos Materiais,-3.734852,-38.659365,2025-06-22
+AC-383,Caucaia,Av. Central,Colisão Traseira,Danos Materiais,-3.684282,-38.653795,2025-07-13
+AC-384,Maracanaú,Av. Mendel Steinbruch,Colisão Traseira,Com Vítima,-3.840740,-38.583885,2025-09-16
+AC-385,Maracanaú,Av. Padre José Holanda,Colisão Lateral,Com Vítima,-3.852993,-38.642783,2024-10-31
+AC-386,Maracanaú,Av. Padre José Holanda,Capotamento,Com Vítima,-3.852989,-38.643603,2024-11-20
+AC-387,Maracanaú,Av. Padre José Holanda,Colisão Traseira,Danos Materiais,-3.852997,-38.642542,2024-10-21
+AC-388,Maracanaú,Av. Padre José Holanda,Capotamento,Com Vítima,-3.853011,-38.642451,2024-12-19
+AC-389,Maracanaú,Av. Padre José Holanda,Colisão Traseira,Com Vítima,-3.853004,-38.643677,2024-03-21
+AC-390,Maracanaú,Av. Padre José Holanda,Capotamento,Com Vítima,-3.853010,-38.642629,2024-08-07
+AC-391,Maracanaú,Av. Padre José Holanda,Colisão Traseira,Danos Materiais,-3.853002,-38.642555,2024-05-20
+AC-392,Maracanaú,Av. Padre José Holanda,Atropelamento,Com Vítima,-3.852993,-38.642406,2025-11-16
+AC-393,Maracanaú,Av. Padre José Holanda,Atropelamento,Com Vítima,-3.853000,-38.643234,2025-02-27
+AC-394,Maracanaú,Av. IV,Atropelamento,Danos Materiais,-3.877594,-38.622372,2025-07-17
+AC-395,Maracanaú,Av. IV,Capotamento,Com Vítima,-3.877312,-38.622365,2025-05-03
 AC-396,Maracanaú,Av. IV,Colisão Traseira,Com Vítima,-3.878097,-38.622361,2025-10-23
 AC-397,Maracanaú,Av. IV,Colisão Lateral,Com Vítima,-3.876841,-38.622357,2025-07-01
-AC-398,Maracanaú,Av. IV,Colisão Lateral,Fatal,-3.878164,-38.622355,2025-03-03
-AC-399,Maracanaú,Av. IV,Capotamento,Danos Materiais,-3.877297,-38.622360,2025-05-22
+AC-398,Maracanaú,Av. IV,Colisão Lateral,Fatal,-3.878163,-38.622355,2025-03-03
+AC-399,Maracanaú,Av. IV,Capotamento,Danos Materiais,-3.877296,-38.622360,2025-05-22
 AC-400,Maracanaú,Av. IV,Colisão Traseira,Danos Materiais,-3.876857,-38.622360,2024-02-08
-AC-401,Maracanaú,Av. IV,Colisão Traseira,Fatal,-3.876993,-38.622367,2024-10-18
+AC-401,Maracanaú,Av. IV,Colisão Traseira,Fatal,-3.876992,-38.622367,2024-10-18
 AC-402,Maracanaú,Av. IV,Colisão Lateral,Com Vítima,-3.878005,-38.622360,2025-05-31
 AC-403,Maracanaú,Av. IV,Colisão Lateral,Fatal,-3.877668,-38.622348,2025-04-14
 AC-404,Maracanaú,Av. IV,Colisão Traseira,Fatal,-3.878067,-38.622351,2024-10-29
 AC-405,Maracanaú,Av. IV,Capotamento,Com Vítima,-3.878100,-38.622368,2025-03-13
-AC-406,Maracanaú,Av. IV,Colisão Lateral,Com Vítima,-3.877584,-38.622370,2024-05-23
+AC-406,Maracanaú,Av. IV,Colisão Lateral,Com Vítima,-3.877583,-38.622370,2024-05-23
 AC-407,Maracanaú,Av. IV,Capotamento,Fatal,-3.878232,-38.622358,2024-08-29
 AC-408,Maracanaú,Av. IV,Queda de Moto,Com Vítima,-3.877727,-38.622355,2025-08-09
 AC-409,Maracanaú,Av. IV,Atropelamento,Com Vítima,-3.876932,-38.622363,2025-11-14
-AC-410,Maracanaú,Av. IV,Queda de Moto,Com Vítima,-3.877191,-38.622350,2025-12-21
-AC-411,Maracanaú,Av. IV,Colisão Traseira,Com Vítima,-3.876901,-38.622352,2025-01-11
+AC-410,Maracanaú,Av. IV,Queda de Moto,Com Vítima,-3.877190,-38.622350,2025-12-21
+AC-411,Maracanaú,Av. IV,Colisão Traseira,Com Vítima,-3.876900,-38.622352,2025-01-11
 AC-412,Maracanaú,Av. IV,Colisão Lateral,Fatal,-3.877686,-38.622354,2025-04-10
-AC-413,Maracanaú,Av. Wilson Camurça,Capotamento,Danos Materiais,-3.869450,-38.616179,2025-07-04
-AC-414,Maracanaú,Av. Wilson Camurça,Queda de Moto,Danos Materiais,-3.869449,-38.616525,2024-03-24
-AC-415,Maracanaú,Av. Wilson Camurça,Queda de Moto,Com Vítima,-3.869445,-38.616294,2024-04-24
-AC-416,Maracanaú,Av. Wilson Camurça,Queda de Moto,Com Vítima,-3.869451,-38.615381,2025-07-03
-AC-417,Maracanaú,Av. Wilson Camurça,Atropelamento,Com Vítima,-3.869457,-38.615554,2025-11-27
-AC-418,Maracanaú,Av. Wilson Camurça,Queda de Moto,Fatal,-3.869467,-38.615358,2025-04-01
-AC-419,Maracanaú,Av. Wilson Camurça,Capotamento,Com Vítima,-3.869446,-38.616244,2025-07-31
-AC-420,Maracanaú,Av. Wilson Camurça,Atropelamento,Danos Materiais,-3.869455,-38.615452,2025-02-09
-AC-421,Maracanaú,Av. Wilson Camurça,Atropelamento,Com Vítima,-3.869461,-38.615798,2024-02-16
-AC-422,Maracanaú,Av. Wilson Camurça,Atropelamento,Com Vítima,-3.869449,-38.615261,2024-03-11
-AC-423,Maracanaú,Av. Wilson Camurça,Colisão Lateral,Com Vítima,-3.869463,-38.616251,2024-05-18
-AC-424,Maracanaú,Av. Dr. Almir Pinto,Capotamento,Com Vítima,-3.890562,-38.650693,2025-04-04
-AC-425,Maracanaú,Av. Dr. Almir Pinto,Queda de Moto,Com Vítima,-3.890393,-38.650584,2024-05-16
-AC-426,Rodovias,Rodovia CE-040,Capotamento,Danos Materiais,-3.955338,-38.384075,2025-06-25
-AC-427,Rodovias,Rodovia CE-040,Atropelamento,Danos Materiais,-3.954814,-38.384472,2024-11-01
-AC-428,Rodovias,Rodovia BR-116,Colisão Lateral,Com Vítima,-4.092460,-38.507993,2024-09-10
-AC-429,Rodovias,Rodovia BR-116,Atropelamento,Com Vítima,-4.092165,-38.507993,2024-02-02
-AC-430,Rodovias,Rodovia BR-116,Atropelamento,Danos Materiais,-4.091637,-38.508011,2024-09-03
-AC-431,Rodovias,Rodovia BR-116,Queda de Moto,Fatal,-4.091877,-38.508002,2025-11-19
-AC-432,Rodovias,Rodovia BR-116,Capotamento,Danos Materiais,-4.092082,-38.508009,2025-03-25
-AC-433,Rodovias,Rodovia BR-116,Atropelamento,Danos Materiais,-4.091790,-38.507988,2024-05-23
-AC-434,Rodovias,Rodovia BR-116,Queda de Moto,Danos Materiais,-4.092270,-38.508000,2024-11-22
-AC-435,Rodovias,Rodovia BR-116,Colisão Lateral,Danos Materiais,-4.092635,-38.508012,2024-11-05
-AC-436,Rodovias,Rodovia BR-116,Capotamento,Com Vítima,-4.091202,-38.508007,2024-11-03
-AC-437,Rodovias,Rodovia BR-116,Colisão Lateral,Com Vítima,-4.092474,-38.507991,2025-10-03
-AC-438,Rodovias,Rodovia BR-116,Colisão Traseira,Fatal,-4.092464,-38.508001,2025-10-20
-AC-439,Rodovias,Rodovia BR-116,Capotamento,Com Vítima,-4.092648,-38.507992,2025-02-22
-AC-440,Rodovias,Rodovia BR-116,Capotamento,Danos Materiais,-4.091665,-38.507995,2024-09-03
-AC-441,Rodovias,Rodovia BR-116,Capotamento,Danos Materiais,-4.091729,-38.507987,2024-02-29
-AC-442,Rodovias,Rodovia BR-116,Colisão Lateral,Com Vítima,-4.092789,-38.507997,2025-02-01
-AC-443,Rodovias,Rodovia BR-116,Capotamento,Com Vítima,-4.091801,-38.507988,2025-01-14
-AC-444,Rodovias,Rodovia BR-116,Colisão Traseira,Com Vítima,-4.091401,-38.507989,2025-01-21
-AC-445,Rodovias,Rodovia BR-116,Colisão Lateral,Danos Materiais,-4.092504,-38.507997,2025-08-24
-AC-446,Rodovias,Rodovia BR-116,Colisão Traseira,Com Vítima,-4.092476,-38.507994,2024-11-06
-AC-447,Rodovias,Rodovia BR-116,Atropelamento,Danos Materiais,-4.091946,-38.508000,2025-05-05
-AC-448,Rodovias,Rodovia BR-116,Capotamento,Danos Materiais,-4.091417,-38.507991,2024-09-02
-AC-449,Rodovias,Rodovia CE-040,Colisão Traseira,Com Vítima,-3.876164,-38.440845,2024-11-11
-AC-450,Rodovias,Rodovia CE-040,Atropelamento,Com Vítima,-3.876301,-38.440735,2025-04-25
-AC-451,Rodovias,Rodovia CE-085,Queda de Moto,Com Vítima,-3.619007,-38.891328,2024-08-14
-AC-452,Rodovias,Rodovia BR-222,Queda de Moto,Danos Materiais,-3.730999,-38.783758,2025-03-03
-AC-453,Rodovias,Rodovia BR-222,Queda de Moto,Com Vítima,-3.730993,-38.783804,2024-09-08
-AC-454,Rodovias,Rodovia BR-222,Colisão Traseira,Com Vítima,-3.730993,-38.783449,2025-05-15
-AC-455,Rodovias,Rodovia BR-222,Colisão Lateral,Com Vítima,-3.731004,-38.784533,2024-12-26
-AC-456,Rodovias,Rodovia BR-222,Queda de Moto,Com Vítima,-3.731007,-38.783404,2025-10-19
-AC-457,Rodovias,Rodovia BR-222,Atropelamento,Danos Materiais,-3.731001,-38.784447,2025-11-15
-AC-458,Rodovias,Rodovia BR-222,Colisão Lateral,Fatal,-3.731003,-38.783949,2024-03-10
-AC-459,Rodovias,Rodovia BR-222,Colisão Traseira,Com Vítima,-3.730994,-38.784051,2024-03-02
-AC-460,Rodovias,Rodovia BR-222,Capotamento,Com Vítima,-3.730989,-38.784553,2025-11-06
-AC-461,Rodovias,Rodovia BR-222,Atropelamento,Com Vítima,-3.730994,-38.783950,2024-01-18
-AC-462,Rodovias,Rodovia BR-222,Atropelamento,Danos Materiais,-3.730994,-38.784255,2025-05-29
-AC-463,Rodovias,Rodovia CE-060,Colisão Lateral,Danos Materiais,-3.992369,-38.618005,2024-04-19
-AC-464,Rodovias,Rodovia CE-060,Queda de Moto,Com Vítima,-3.991552,-38.617999,2025-06-23
-AC-465,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.991681,-38.618010,2025-01-17
-AC-466,Rodovias,Rodovia CE-060,Colisão Lateral,Com Vítima,-3.991607,-38.618007,2024-11-03
-AC-467,Rodovias,Rodovia CE-060,Atropelamento,Com Vítima,-3.992688,-38.617995,2024-04-05
-AC-468,Rodovias,Rodovia CE-060,Atropelamento,Com Vítima,-3.992338,-38.617994,2025-12-20
-AC-469,Rodovias,Rodovia CE-060,Colisão Traseira,Com Vítima,-3.991572,-38.618012,2025-08-02
-AC-470,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.991212,-38.618002,2024-08-23
-AC-471,Rodovias,Rodovia CE-060,Capotamento,Danos Materiais,-3.991291,-38.617999,2024-10-04
-AC-472,Rodovias,Rodovia CE-060,Queda de Moto,Danos Materiais,-3.991896,-38.618002,2025-07-31
-AC-473,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.992180,-38.618008,2024-07-31
-AC-474,Rodovias,Rodovia CE-060,Capotamento,Danos Materiais,-3.992619,-38.618002,2024-03-19
-AC-475,Rodovias,Rodovia CE-060,Capotamento,Com Vítima,-3.992473,-38.617989,2025-11-24
-AC-476,Rodovias,Rodovia CE-060,Colisão Lateral,Danos Materiais,-3.991700,-38.617998,2025-12-06
-AC-477,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.992425,-38.617995,2024-04-10
-AC-478,Rodovias,Rodovia CE-060,Queda de Moto,Com Vítima,-3.992681,-38.617990,2025-09-01
-AC-479,Rodovias,Rodovia CE-060,Colisão Traseira,Fatal,-3.992635,-38.617993,2025-04-06
-AC-480,Rodovias,Rodovia CE-060,Capotamento,Danos Materiais,-3.992321,-38.618003,2024-07-09
-AC-481,Rodovias,Rodovia CE-060,Queda de Moto,Fatal,-3.992553,-38.618013,2024-10-29
-AC-482,Rodovias,Rodovia CE-060,Colisão Lateral,Fatal,-3.991413,-38.618004,2025-01-24
-AC-483,Rodovias,Rodovia CE-060,Colisão Traseira,Danos Materiais,-3.992525,-38.617993,2025-01-04
-AC-484,Rodovias,Rodovia CE-060,Colisão Traseira,Com Vítima,-3.991951,-38.617990,2024-10-03
-AC-485,Rodovias,Rodovia CE-060,Queda de Moto,Com Vítima,-3.991887,-38.617988,2025-07-22
-AC-486,Rodovias,Rodovia CE-060,Queda de Moto,Fatal,-3.992120,-38.618002,2024-04-05
-AC-487,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.992646,-38.617993,2024-10-25
-AC-488,Rodovias,Rodovia CE-060,Queda de Moto,Danos Materiais,-3.992641,-38.617999,2024-09-05
-AC-489,Rodovias,Rodovia CE-060,Colisão Lateral,Com Vítima,-3.992179,-38.617997,2024-10-02
-AC-490,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Fatal,-3.740025,-38.592276,2024-10-09
-AC-491,Fortaleza,Av. Mister Hull (Km 3),Colisão Traseira,Fatal,-3.740025,-38.592683,2024-09-09
-AC-492,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740031,-38.593622,2024-04-19
-AC-493,Fortaleza,Av. Mister Hull (Km 3),Queda de Moto,Com Vítima,-3.740020,-38.593152,2025-01-24
-AC-494,Fortaleza,Av. Mister Hull (Km 3),Queda de Moto,Com Vítima,-3.740028,-38.593665,2024-05-19
-AC-495,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740037,-38.592771,2024-11-17
-AC-496,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740030,-38.593101,2025-08-12
-AC-497,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740024,-38.593974,2025-01-08
-AC-498,Fortaleza,Av. Mister Hull (Km 3),Queda de Moto,Com Vítima,-3.740032,-38.593281,2024-07-03
-AC-499,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Danos Materiais,-3.740022,-38.594333,2024-08-02
-AC-500,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740036,-38.593719,2025-11-20
-AC-501,Fortaleza,Av. Mister Hull (Km 3),Colisão Lateral,Com Vítima,-3.740020,-38.593921,2025-03-09
-AC-502,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Danos Materiais,-3.740030,-38.594109,2025-08-19
-AC-503,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Danos Materiais,-3.740034,-38.593722,2025-07-10
-AC-504,Fortaleza,Av. Mister Hull (Km 3),Queda de Moto,Danos Materiais,-3.740020,-38.593871,2025-08-31
-AC-505,Fortaleza,Av. Mister Hull (Km 3),Colisão Traseira,Danos Materiais,-3.740036,-38.594267,2024-06-19
-AC-506,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Capotamento,Danos Materiais,-3.760168,-38.484041,2024-12-05
-AC-507,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Traseira,Fatal,-3.760136,-38.484320,2024-08-15
-AC-508,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Queda de Moto,Com Vítima,-3.760133,-38.484261,2024-08-14
-AC-509,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Queda de Moto,Danos Materiais,-3.760145,-38.484244,2025-12-08
-AC-510,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Atropelamento,Fatal,-3.760098,-38.484524,2024-10-29
-AC-511,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Lateral,Fatal,-3.760170,-38.484064,2024-12-22
-AC-512,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Capotamento,Com Vítima,-3.760144,-38.484318,2024-12-22
-AC-513,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Traseira,Com Vítima,-3.760065,-38.484776,2024-03-09
-AC-514,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Traseira,Fatal,-3.760169,-38.484150,2025-10-25
-AC-515,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Lateral,Danos Materiais,-3.760095,-38.484657,2025-06-12
-AC-516,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Capotamento,Com Vítima,-3.760028,-38.485001,2024-08-25
-AC-517,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Capotamento,Com Vítima,-3.759884,-38.485929,2025-02-09
-AC-518,Fortaleza,Av. Osório de Paiva (Siqueira II),Queda de Moto,Com Vítima,-3.817626,-38.615487,2025-03-15
-AC-519,Fortaleza,Av. Osório de Paiva (Siqueira II),Atropelamento,Com Vítima,-3.819079,-38.615473,2025-08-14
-AC-520,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Traseira,Com Vítima,-3.817908,-38.615460,2024-07-20
-AC-521,Fortaleza,Av. Osório de Paiva (Siqueira II),Queda de Moto,Danos Materiais,-3.819145,-38.615478,2025-10-16
-AC-522,Fortaleza,Av. Osório de Paiva (Siqueira II),Atropelamento,Com Vítima,-3.819160,-38.615470,2024-12-22
-AC-523,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Traseira,Com Vítima,-3.819443,-38.615466,2025-09-21
-AC-524,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Lateral,Com Vítima,-3.819887,-38.615470,2024-11-08
-AC-525,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Fatal,-3.819070,-38.615467,2025-03-04
-AC-526,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Com Vítima,-3.820035,-38.615462,2025-10-12
-AC-527,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Lateral,Danos Materiais,-3.820582,-38.615482,2025-07-22
-AC-528,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Com Vítima,-3.819541,-38.615487,2025-09-26
-AC-529,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Lateral,Fatal,-3.819413,-38.615483,2024-07-18
-AC-530,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Com Vítima,-3.819469,-38.615484,2025-02-22
-AC-531,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Danos Materiais,-3.820158,-38.615469,2024-06-20
-AC-532,Juazeiro do Norte,Av. Padre Cícero (Km 4),Colisão Traseira,Danos Materiais,-7.213757,-39.323769,2024-02-03
-AC-533,Juazeiro do Norte,Av. Padre Cícero (Km 4),Capotamento,Com Vítima,-7.216166,-39.323778,2025-08-02
-AC-534,Juazeiro do Norte,Av. Padre Cícero (Km 4),Atropelamento,Com Vítima,-7.217359,-39.323765,2025-08-09
-AC-535,Juazeiro do Norte,Av. Padre Cícero (Km 4),Colisão Traseira,Danos Materiais,-7.217797,-39.323763,2025-07-09
-AC-536,Juazeiro do Norte,Av. Padre Cícero (Km 4),Queda de Moto,Danos Materiais,-7.219403,-39.323779,2024-08-11
-AC-537,Juazeiro do Norte,Av. Padre Cícero (Km 4),Colisão Lateral,Danos Materiais,-7.220199,-39.323767,2024-10-31
-AC-538,Juazeiro do Norte,Av. Padre Cícero (Km 4),Atropelamento,Com Vítima,-7.221104,-39.323764,2025-03-25
-AC-539,Juazeiro do Norte,Av. Padre Cícero (Km 4),Colisão Lateral,Danos Materiais,-7.221788,-39.323781,2025-08-25
-AC-540,Juazeiro do Norte,Av. Padre Cícero (Km 4),Capotamento,Com Vítima,-7.223695,-39.324224,2024-06-18
-AC-541,Juazeiro do Norte,Av. Padre Cícero (Km 4),Atropelamento,Danos Materiais,-7.223792,-39.323758,2025-08-06
-AC-542,Sobral,Av. John Sanford (Junco Sul),Colisão Traseira,Com Vítima,-3.658981,-40.377219,2025-12-21
-AC-543,Sobral,Av. John Sanford (Junco Sul),Queda de Moto,Danos Materiais,-3.661567,-40.377222,2025-11-26
-AC-544,Sobral,Av. John Sanford (Junco Sul),Capotamento,Danos Materiais,-3.664246,-40.377214,2024-03-01
-AC-545,Sobral,Av. John Sanford (Junco Sul),Colisão Lateral,Fatal,-3.666029,-40.377204,2024-09-12
-AC-546,Sobral,Av. John Sanford (Junco Sul),Capotamento,Com Vítima,-3.669151,-40.377196,2025-05-16
-AC-547,Sobral,Av. John Sanford (Junco Sul),Capotamento,Com Vítima,-3.671134,-40.377212,2025-04-07
-AC-548,Sobral,Av. John Sanford (Junco Sul),Capotamento,Danos Materiais,-3.672797,-40.377203,2025-06-11
-AC-549,Sobral,Av. John Sanford (Junco Sul),Capotamento,Danos Materiais,-3.675379,-40.377220,2025-05-14
-AC-550,Sobral,Av. John Sanford (Junco Sul),Atropelamento,Danos Materiais,-3.677046,-40.377204,2025-04-14
-AC-551,Sobral,Av. John Sanford (Junco Sul),Queda de Moto,Danos Materiais,-3.679034,-40.377205,2025-02-11
-AC-552,Sobral,Av. John Sanford (Junco Sul),Colisão Traseira,Com Vítima,-3.679785,-40.377220,2024-11-26
-AC-553,Caucaia,Rodovia BR-222 (Acesso),Queda de Moto,Com Vítima,-3.741270,-38.602903,2025-05-11
-AC-554,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Danos Materiais,-3.741272,-38.607694,2024-04-11
-AC-555,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Fatal,-3.741266,-38.611884,2025-03-27
-AC-556,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Com Vítima,-3.741253,-38.615080,2025-10-27
-AC-557,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Danos Materiais,-3.741276,-38.618288,2025-11-01
-AC-558,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Com Vítima,-3.741271,-38.622612,2024-02-23
-AC-559,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Com Vítima,-3.741259,-38.625745,2025-03-15
-AC-560,Caucaia,Rodovia BR-222 (Acesso),Capotamento,Fatal,-3.741261,-38.629607,2024-03-20
-AC-561,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Com Vítima,-3.741259,-38.631529,2024-01-09
-AC-562,Caucaia,Rodovia BR-222 (Acesso),Capotamento,Danos Materiais,-3.741263,-38.635138,2025-12-11
-AC-563,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Com Vítima,-3.741259,-38.636569,2024-04-15
-AC-564,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Fatal,-3.741272,-38.637959,2025-10-18
-AC-565,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Com Vítima,-3.741272,-38.640862,2025-09-16
-AC-566,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Lateral,Danos Materiais,-3.840977,-38.583893,2025-02-25
-AC-567,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Atropelamento,Com Vítima,-3.842610,-38.583870,2024-05-23
-AC-568,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Capotamento,Com Vítima,-3.844314,-38.583878,2024-11-18
-AC-569,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Lateral,Com Vítima,-3.846097,-38.583873,2025-07-20
-AC-570,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Atropelamento,Com Vítima,-3.848464,-38.583877,2025-11-05
-AC-571,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Lateral,Com Vítima,-3.849108,-38.583884,2025-02-05
-AC-572,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Lateral,Danos Materiais,-3.850619,-38.583876,2025-05-21
-AC-573,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Atropelamento,Com Vítima,-3.851966,-38.583870,2025-06-24
-AC-574,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Traseira,Com Vítima,-3.852734,-38.583888,2024-05-15
-AC-575,Rodovias,Rodovia BR-116 (Itaitinga),Queda de Moto,Com Vítima,-3.980611,-38.514274,2025-11-30
-AC-576,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Danos Materiais,-3.984343,-38.514281,2024-01-18
-AC-577,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Com Vítima,-3.989003,-38.514282,2025-02-11
-AC-578,Rodovias,Rodovia BR-116 (Itaitinga),Capotamento,Com Vítima,-3.993713,-38.514284,2025-03-09
-AC-579,Rodovias,Rodovia BR-116 (Itaitinga),Queda de Moto,Com Vítima,-3.996862,-38.514276,2024-06-05
-AC-580,Rodovias,Rodovia BR-116 (Itaitinga),Colisão Lateral,Com Vítima,-4.000427,-38.514288,2024-06-08
-AC-581,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Com Vítima,-4.004116,-38.514273,2024-11-13
-AC-582,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Danos Materiais,-4.007014,-38.514273,2024-09-07
-AC-583,Rodovias,Rodovia BR-116 (Itaitinga),Queda de Moto,Com Vítima,-4.009226,-38.514293,2024-02-26
-AC-584,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Danos Materiais,-4.012637,-38.514272,2024-01-13
-AC-585,Rodovias,Rodovia BR-116 (Itaitinga),Colisão Traseira,Com Vítima,-4.015048,-38.514289,2025-06-19
-AC-586,Rodovias,Rodovia BR-116 (Itaitinga),Colisão Traseira,Com Vítima,-4.018081,-38.514283,2024-05-09
-AC-587,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Danos Materiais,-4.019378,-38.514279,2024-01-31
-AC-588,Rodovias,Rodovia BR-116 (Itaitinga),Colisão Traseira,Com Vítima,-4.021670,-38.514285,2025-08-13
-AC-589,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Com Vítima,-4.023715,-38.514295,2025-05-26
+AC-413,Maracanaú,Av. Wilson Camurça,Capotamento,Danos Materiais,-3.869959,-38.614989,2025-07-04
+AC-414,Maracanaú,Av. Wilson Camurça,Queda de Moto,Danos Materiais,-3.869959,-38.615335,2024-03-24
+AC-415,Maracanaú,Av. Wilson Camurça,Queda de Moto,Com Vítima,-3.869954,-38.615104,2024-04-24
+AC-416,Maracanaú,Av. Wilson Camurça,Queda de Moto,Com Vítima,-3.869960,-38.614191,2025-07-03
+AC-417,Maracanaú,Av. Wilson Camurça,Atropelamento,Com Vítima,-3.869966,-38.614364,2025-11-27
+AC-418,Maracanaú,Av. Wilson Camurça,Queda de Moto,Fatal,-3.869976,-38.614168,2025-04-01
+AC-419,Maracanaú,Av. Wilson Camurça,Capotamento,Com Vítima,-3.869955,-38.615054,2025-07-31
+AC-420,Maracanaú,Av. Wilson Camurça,Atropelamento,Danos Materiais,-3.869964,-38.614262,2025-02-09
+AC-421,Maracanaú,Av. Wilson Camurça,Atropelamento,Com Vítima,-3.869970,-38.614608,2024-02-16
+AC-422,Maracanaú,Av. Wilson Camurça,Atropelamento,Com Vítima,-3.869959,-38.614071,2024-03-11
+AC-423,Maracanaú,Av. Wilson Camurça,Colisão Lateral,Com Vítima,-3.869972,-38.615061,2024-05-18
+AC-424,Maracanaú,Av. Dr. Almir Pinto,Capotamento,Com Vítima,-3.857935,-38.653824,2025-04-04
+AC-425,Maracanaú,Av. Dr. Almir Pinto,Queda de Moto,Com Vítima,-3.857767,-38.653714,2024-05-16
+AC-426,Rodovias,Rodovia CE-040,Capotamento,Danos Materiais,-3.904082,-38.441173,2025-06-25
+AC-427,Rodovias,Rodovia CE-040,Atropelamento,Danos Materiais,-3.903557,-38.441570,2024-11-01
+AC-428,Rodovias,Rodovia BR-116,Colisão Lateral,Com Vítima,-4.077794,-38.499936,2024-09-10
+AC-429,Rodovias,Rodovia BR-116,Atropelamento,Com Vítima,-4.077499,-38.499935,2024-02-02
+AC-430,Rodovias,Rodovia BR-116,Atropelamento,Danos Materiais,-4.076971,-38.499953,2024-09-03
+AC-431,Rodovias,Rodovia BR-116,Queda de Moto,Fatal,-4.077211,-38.499944,2025-11-19
+AC-432,Rodovias,Rodovia BR-116,Capotamento,Danos Materiais,-4.077416,-38.499951,2025-03-25
+AC-433,Rodovias,Rodovia BR-116,Atropelamento,Danos Materiais,-4.077124,-38.499930,2024-05-23
+AC-434,Rodovias,Rodovia BR-116,Queda de Moto,Danos Materiais,-4.077604,-38.499942,2024-11-22
+AC-435,Rodovias,Rodovia BR-116,Colisão Lateral,Danos Materiais,-4.077969,-38.499955,2024-11-05
+AC-436,Rodovias,Rodovia BR-116,Capotamento,Com Vítima,-4.076536,-38.499949,2024-11-03
+AC-437,Rodovias,Rodovia BR-116,Colisão Lateral,Com Vítima,-4.077808,-38.499933,2025-10-03
+AC-438,Rodovias,Rodovia BR-116,Colisão Traseira,Fatal,-4.077798,-38.499944,2025-10-20
+AC-439,Rodovias,Rodovia BR-116,Capotamento,Com Vítima,-4.077982,-38.499934,2025-02-22
+AC-440,Rodovias,Rodovia BR-116,Capotamento,Danos Materiais,-4.076999,-38.499938,2024-09-03
+AC-441,Rodovias,Rodovia BR-116,Capotamento,Danos Materiais,-4.077063,-38.499929,2024-02-29
+AC-442,Rodovias,Rodovia BR-116,Colisão Lateral,Com Vítima,-4.078123,-38.499940,2025-02-01
+AC-443,Rodovias,Rodovia BR-116,Capotamento,Com Vítima,-4.077135,-38.499930,2025-01-14
+AC-444,Rodovias,Rodovia BR-116,Colisão Traseira,Com Vítima,-4.076735,-38.499932,2025-01-21
+AC-445,Rodovias,Rodovia BR-116,Colisão Lateral,Danos Materiais,-4.077838,-38.499939,2025-08-24
+AC-446,Rodovias,Rodovia BR-116,Colisão Traseira,Com Vítima,-4.077810,-38.499936,2024-11-06
+AC-447,Rodovias,Rodovia BR-116,Atropelamento,Danos Materiais,-4.077280,-38.499942,2025-05-05
+AC-448,Rodovias,Rodovia BR-116,Capotamento,Danos Materiais,-4.076751,-38.499933,2024-09-02
+AC-449,Rodovias,Rodovia CE-040,Colisão Traseira,Com Vítima,-3.824908,-38.497942,2024-11-11
+AC-450,Rodovias,Rodovia CE-040,Atropelamento,Com Vítima,-3.825045,-38.497833,2025-04-25
+AC-451,Rodovias,Rodovia CE-085,Queda de Moto,Com Vítima,-3.540221,-39.060880,2024-08-14
+AC-452,Rodovias,Rodovia BR-222,Queda de Moto,Danos Materiais,-3.672260,-39.119432,2025-03-03
+AC-453,Rodovias,Rodovia BR-222,Queda de Moto,Com Vítima,-3.672254,-39.119478,2024-09-08
+AC-454,Rodovias,Rodovia BR-222,Colisão Traseira,Com Vítima,-3.672254,-39.119123,2025-05-15
+AC-455,Rodovias,Rodovia BR-222,Colisão Lateral,Com Vítima,-3.672264,-39.120207,2024-12-26
+AC-456,Rodovias,Rodovia BR-222,Queda de Moto,Com Vítima,-3.672268,-39.119078,2025-10-19
+AC-457,Rodovias,Rodovia BR-222,Atropelamento,Danos Materiais,-3.672261,-39.120121,2025-11-15
+AC-458,Rodovias,Rodovia BR-222,Colisão Lateral,Fatal,-3.672264,-39.119623,2024-03-10
+AC-459,Rodovias,Rodovia BR-222,Colisão Traseira,Com Vítima,-3.672254,-39.119725,2024-03-02
+AC-460,Rodovias,Rodovia BR-222,Capotamento,Com Vítima,-3.672249,-39.120227,2025-11-06
+AC-461,Rodovias,Rodovia BR-222,Atropelamento,Com Vítima,-3.672255,-39.119624,2024-01-18
+AC-462,Rodovias,Rodovia BR-222,Atropelamento,Danos Materiais,-3.672254,-39.119929,2025-05-29
+AC-463,Rodovias,Rodovia CE-060,Colisão Lateral,Danos Materiais,-3.928781,-38.608306,2024-04-19
+AC-464,Rodovias,Rodovia CE-060,Queda de Moto,Com Vítima,-3.927964,-38.608300,2025-06-23
+AC-465,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.928093,-38.608311,2025-01-17
+AC-466,Rodovias,Rodovia CE-060,Colisão Lateral,Com Vítima,-3.928019,-38.608309,2024-11-03
+AC-467,Rodovias,Rodovia CE-060,Atropelamento,Com Vítima,-3.929100,-38.608296,2024-04-05
+AC-468,Rodovias,Rodovia CE-060,Atropelamento,Com Vítima,-3.928750,-38.608296,2025-12-20
+AC-469,Rodovias,Rodovia CE-060,Colisão Traseira,Com Vítima,-3.927984,-38.608313,2025-08-02
+AC-470,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.927624,-38.608304,2024-08-23
+AC-471,Rodovias,Rodovia CE-060,Capotamento,Danos Materiais,-3.927703,-38.608300,2024-10-04
+AC-472,Rodovias,Rodovia CE-060,Queda de Moto,Danos Materiais,-3.928308,-38.608304,2025-07-31
+AC-473,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.928592,-38.608309,2024-07-31
+AC-474,Rodovias,Rodovia CE-060,Capotamento,Danos Materiais,-3.929031,-38.608304,2024-03-19
+AC-475,Rodovias,Rodovia CE-060,Capotamento,Com Vítima,-3.928885,-38.608290,2025-11-24
+AC-476,Rodovias,Rodovia CE-060,Colisão Lateral,Danos Materiais,-3.928112,-38.608299,2025-12-06
+AC-477,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.928837,-38.608296,2024-04-10
+AC-478,Rodovias,Rodovia CE-060,Queda de Moto,Com Vítima,-3.929093,-38.608292,2025-09-01
+AC-479,Rodovias,Rodovia CE-060,Colisão Traseira,Fatal,-3.929047,-38.608294,2025-04-06
+AC-480,Rodovias,Rodovia CE-060,Capotamento,Danos Materiais,-3.928733,-38.608305,2024-07-09
+AC-481,Rodovias,Rodovia CE-060,Queda de Moto,Fatal,-3.928965,-38.608315,2024-10-29
+AC-482,Rodovias,Rodovia CE-060,Colisão Lateral,Fatal,-3.927825,-38.608305,2025-01-24
+AC-483,Rodovias,Rodovia CE-060,Colisão Traseira,Danos Materiais,-3.928937,-38.608295,2025-01-04
+AC-484,Rodovias,Rodovia CE-060,Colisão Traseira,Com Vítima,-3.928363,-38.608292,2024-10-03
+AC-485,Rodovias,Rodovia CE-060,Queda de Moto,Com Vítima,-3.928299,-38.608289,2025-07-22
+AC-486,Rodovias,Rodovia CE-060,Queda de Moto,Fatal,-3.928532,-38.608304,2024-04-05
+AC-487,Rodovias,Rodovia CE-060,Atropelamento,Danos Materiais,-3.929058,-38.608295,2024-10-25
+AC-488,Rodovias,Rodovia CE-060,Queda de Moto,Danos Materiais,-3.929053,-38.608300,2024-09-05
+AC-489,Rodovias,Rodovia CE-060,Colisão Lateral,Com Vítima,-3.928591,-38.608299,2024-10-02
+AC-490,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Fatal,-3.740309,-38.586801,2024-10-09
+AC-491,Fortaleza,Av. Mister Hull (Km 3),Colisão Traseira,Fatal,-3.740309,-38.587042,2024-09-09
+AC-492,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740315,-38.600372,2024-04-19
+AC-493,Fortaleza,Av. Mister Hull (Km 3),Queda de Moto,Com Vítima,-3.740304,-38.600314,2025-01-24
+AC-494,Fortaleza,Av. Mister Hull (Km 3),Queda de Moto,Com Vítima,-3.740312,-38.600260,2024-05-19
+AC-495,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740321,-38.598282,2024-11-17
+AC-496,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740314,-38.598267,2025-08-12
+AC-497,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740307,-38.598224,2025-01-08
+AC-498,Fortaleza,Av. Mister Hull (Km 3),Queda de Moto,Com Vítima,-3.740316,-38.597821,2024-07-03
+AC-499,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Danos Materiais,-3.740306,-38.598143,2024-08-02
+AC-500,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Com Vítima,-3.740320,-38.597710,2025-11-20
+AC-501,Fortaleza,Av. Mister Hull (Km 3),Colisão Lateral,Com Vítima,-3.740304,-38.597662,2025-03-09
+AC-502,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Danos Materiais,-3.740314,-38.597617,2025-08-19
+AC-503,Fortaleza,Av. Mister Hull (Km 3),Capotamento,Danos Materiais,-3.740318,-38.597010,2025-07-10
+AC-504,Fortaleza,Av. Mister Hull (Km 3),Queda de Moto,Danos Materiais,-3.740304,-38.596954,2025-08-31
+AC-505,Fortaleza,Av. Mister Hull (Km 3),Colisão Traseira,Danos Materiais,-3.740320,-38.597157,2024-06-19
+AC-506,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Capotamento,Danos Materiais,-3.816487,-38.482692,2024-12-05
+AC-507,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Traseira,Fatal,-3.816335,-38.483769,2024-08-15
+AC-508,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Queda de Moto,Com Vítima,-3.816222,-38.484442,2024-08-14
+AC-509,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Queda de Moto,Danos Materiais,-3.816133,-38.485096,2025-12-08
+AC-510,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Atropelamento,Fatal,-3.815994,-38.485991,2024-10-29
+AC-511,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Lateral,Fatal,-3.815982,-38.486094,2024-12-22
+AC-512,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Capotamento,Com Vítima,-3.815878,-38.486865,2024-12-22
+AC-513,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Traseira,Com Vítima,-3.815728,-38.487798,2024-03-09
+AC-514,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Traseira,Fatal,-3.815767,-38.487606,2025-10-25
+AC-515,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Colisão Lateral,Danos Materiais,-3.815634,-38.488511,2025-06-12
+AC-516,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Capotamento,Com Vítima,-3.815511,-38.489219,2024-08-25
+AC-517,Fortaleza,Av. Washington Soares (Eng. Santana Jr.),Capotamento,Com Vítima,-3.815317,-38.490482,2025-02-09
+AC-518,Fortaleza,Av. Osório de Paiva (Siqueira II),Queda de Moto,Com Vítima,-3.807270,-38.612977,2025-03-15
+AC-519,Fortaleza,Av. Osório de Paiva (Siqueira II),Atropelamento,Com Vítima,-3.809464,-38.612963,2025-08-14
+AC-520,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Traseira,Com Vítima,-3.808979,-38.612951,2024-07-20
+AC-521,Fortaleza,Av. Osório de Paiva (Siqueira II),Queda de Moto,Danos Materiais,-3.810854,-38.612968,2025-10-16
+AC-522,Fortaleza,Av. Osório de Paiva (Siqueira II),Atropelamento,Com Vítima,-3.811461,-38.612960,2024-12-22
+AC-523,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Traseira,Com Vítima,-3.812294,-38.612957,2025-09-21
+AC-524,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Lateral,Com Vítima,-3.813249,-38.612960,2024-11-08
+AC-525,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Fatal,-3.812906,-38.612958,2025-03-04
+AC-526,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Com Vítima,-3.814311,-38.612952,2025-10-12
+AC-527,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Lateral,Danos Materiais,-3.815267,-38.612973,2025-07-22
+AC-528,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Com Vítima,-3.814605,-38.612977,2025-09-26
+AC-529,Fortaleza,Av. Osório de Paiva (Siqueira II),Colisão Lateral,Fatal,-3.814830,-38.612974,2024-07-18
+AC-530,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Com Vítima,-3.815213,-38.612974,2025-02-22
+AC-531,Fortaleza,Av. Osório de Paiva (Siqueira II),Capotamento,Danos Materiais,-3.816206,-38.612960,2024-06-20
+AC-532,Juazeiro do Norte,Av. Padre Cícero (Km 4),Colisão Traseira,Danos Materiais,-7.216060,-39.347665,2024-02-03
+AC-533,Juazeiro do Norte,Av. Padre Cícero (Km 4),Capotamento,Com Vítima,-7.218238,-39.347674,2025-08-02
+AC-534,Juazeiro do Norte,Av. Padre Cícero (Km 4),Atropelamento,Com Vítima,-7.219224,-39.347661,2025-08-09
+AC-535,Juazeiro do Norte,Av. Padre Cícero (Km 4),Colisão Traseira,Danos Materiais,-7.219476,-39.347659,2025-07-09
+AC-536,Juazeiro do Norte,Av. Padre Cícero (Km 4),Queda de Moto,Danos Materiais,-7.229349,-39.347675,2024-08-11
+AC-537,Juazeiro do Norte,Av. Padre Cícero (Km 4),Colisão Lateral,Danos Materiais,-7.228803,-39.347664,2024-10-31
+AC-538,Juazeiro do Norte,Av. Padre Cícero (Km 4),Atropelamento,Com Vítima,-7.228847,-39.347660,2025-03-25
+AC-539,Juazeiro do Norte,Av. Padre Cícero (Km 4),Colisão Lateral,Danos Materiais,-7.228758,-39.347677,2025-08-25
+AC-540,Juazeiro do Norte,Av. Padre Cícero (Km 4),Capotamento,Com Vítima,-7.229968,-39.347658,2024-06-18
+AC-541,Juazeiro do Norte,Av. Padre Cícero (Km 4),Atropelamento,Danos Materiais,-7.229437,-39.347654,2025-08-06
+AC-542,Sobral,Av. John Sanford (Junco Sul),Colisão Traseira,Com Vítima,-3.661458,-40.365715,2025-12-21
+AC-543,Sobral,Av. John Sanford (Junco Sul),Queda de Moto,Danos Materiais,-3.663819,-40.365717,2025-11-26
+AC-544,Sobral,Av. John Sanford (Junco Sul),Capotamento,Danos Materiais,-3.666293,-40.365709,2024-03-01
+AC-545,Sobral,Av. John Sanford (Junco Sul),Colisão Lateral,Fatal,-3.667890,-40.365700,2024-09-12
+AC-546,Sobral,Av. John Sanford (Junco Sul),Capotamento,Com Vítima,-3.670843,-40.365692,2025-05-16
+AC-547,Sobral,Av. John Sanford (Junco Sul),Capotamento,Com Vítima,-3.672672,-40.365707,2025-04-07
+AC-548,Sobral,Av. John Sanford (Junco Sul),Capotamento,Danos Materiais,-3.674195,-40.365698,2025-06-11
+AC-549,Sobral,Av. John Sanford (Junco Sul),Capotamento,Danos Materiais,-3.676358,-40.365716,2025-05-14
+AC-550,Sobral,Av. John Sanford (Junco Sul),Atropelamento,Danos Materiais,-3.678202,-40.365699,2025-04-14
+AC-551,Sobral,Av. John Sanford (Junco Sul),Queda de Moto,Danos Materiais,-3.680085,-40.365701,2025-02-11
+AC-552,Sobral,Av. John Sanford (Junco Sul),Colisão Traseira,Com Vítima,-3.680740,-40.365715,2024-11-26
+AC-553,Caucaia,Rodovia BR-222 (Acesso),Queda de Moto,Com Vítima,-3.741093,-38.553196,2025-05-11
+AC-554,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Danos Materiais,-3.741095,-38.562537,2024-04-11
+AC-555,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Fatal,-3.741088,-38.570200,2025-03-27
+AC-556,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Com Vítima,-3.741075,-38.576603,2025-10-27
+AC-557,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Danos Materiais,-3.741098,-38.581869,2025-11-01
+AC-558,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Com Vítima,-3.741093,-38.589827,2024-02-23
+AC-559,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Com Vítima,-3.741081,-38.595482,2025-03-15
+AC-560,Caucaia,Rodovia BR-222 (Acesso),Capotamento,Fatal,-3.741083,-38.650989,2024-03-20
+AC-561,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Com Vítima,-3.741082,-38.651266,2024-01-09
+AC-562,Caucaia,Rodovia BR-222 (Acesso),Capotamento,Danos Materiais,-3.741085,-38.653357,2025-12-11
+AC-563,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Com Vítima,-3.741081,-38.653386,2024-04-15
+AC-564,Caucaia,Rodovia BR-222 (Acesso),Colisão Lateral,Fatal,-3.741095,-38.653482,2025-10-18
+AC-565,Caucaia,Rodovia BR-222 (Acesso),Atropelamento,Com Vítima,-3.741094,-38.655191,2025-09-16
+AC-566,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Lateral,Danos Materiais,-3.831005,-38.583893,2025-02-25
+AC-567,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Atropelamento,Com Vítima,-3.833746,-38.583870,2024-05-23
+AC-568,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Capotamento,Com Vítima,-3.836435,-38.583878,2024-11-18
+AC-569,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Lateral,Com Vítima,-3.839088,-38.583873,2025-07-20
+AC-570,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Atropelamento,Com Vítima,-3.842238,-38.583877,2025-11-05
+AC-571,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Lateral,Com Vítima,-3.843574,-38.583884,2025-02-05
+AC-572,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Lateral,Danos Materiais,-3.845700,-38.583876,2025-05-21
+AC-573,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Atropelamento,Com Vítima,-3.847593,-38.583870,2025-06-24
+AC-574,Maracanaú,Av. Mendel Steinbruch (Ceasa Norte),Colisão Traseira,Com Vítima,-3.848848,-38.583888,2024-05-15
+AC-575,Rodovias,Rodovia BR-116 (Itaitinga),Queda de Moto,Com Vítima,-3.891859,-38.514274,2025-11-30
+AC-576,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Danos Materiais,-3.901507,-38.514281,2024-01-18
+AC-577,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Com Vítima,-4.011690,-38.514282,2025-02-11
+AC-578,Rodovias,Rodovia BR-116 (Itaitinga),Capotamento,Com Vítima,-4.014887,-38.514284,2025-03-09
+AC-579,Rodovias,Rodovia BR-116 (Itaitinga),Queda de Moto,Com Vítima,-4.016625,-38.514276,2024-06-05
+AC-580,Rodovias,Rodovia BR-116 (Itaitinga),Colisão Lateral,Com Vítima,-4.018873,-38.514288,2024-06-08
+AC-581,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Com Vítima,-4.021332,-38.514273,2024-11-13
+AC-582,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Danos Materiais,-4.023082,-38.514273,2024-09-07
+AC-583,Rodovias,Rodovia BR-116 (Itaitinga),Queda de Moto,Com Vítima,-4.024223,-38.514293,2024-02-26
+AC-584,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Danos Materiais,-4.026634,-38.514272,2024-01-13
+AC-585,Rodovias,Rodovia BR-116 (Itaitinga),Colisão Traseira,Com Vítima,-4.028112,-38.514289,2025-06-19
+AC-586,Rodovias,Rodovia BR-116 (Itaitinga),Colisão Traseira,Com Vítima,-4.030274,-38.514283,2024-05-09
+AC-587,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Danos Materiais,-4.030758,-38.514279,2024-01-31
+AC-588,Rodovias,Rodovia BR-116 (Itaitinga),Colisão Traseira,Com Vítima,-4.032291,-38.514285,2025-08-13
+AC-589,Rodovias,Rodovia BR-116 (Itaitinga),Atropelamento,Com Vítima,-4.033628,-38.514295,2025-05-26
