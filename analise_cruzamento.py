@@ -39,8 +39,6 @@ def carregar_radares(caminho_csv):
                 'multas': int(row['multas_anuais']),
                 'faturamento': float(row['faturamento_estimado_anual_rs']),
                 'classificacao': row['classificacao'],
-                'acidentes_declarados': int(row['acidentes_no_entorno_3anos']),
-                'obitos_declarados': int(row['obitos_no_entorno_3anos']),
                 'descricao': row['descricao']
             })
     return radares

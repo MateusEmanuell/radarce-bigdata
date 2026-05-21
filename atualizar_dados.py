@@ -37,7 +37,7 @@ def main():
     
     # 1. Carregar radares
     radares_cols_float = ['latitude', 'longitude']
-    radares_cols_int = ['velocidade_limite', 'multas_anuais', 'faturamento_estimado_anual_rs', 'acidentes_no_entorno_3anos', 'obitos_no_entorno_3anos']
+    radares_cols_int = ['velocidade_limite', 'multas_anuais', 'faturamento_estimado_anual_rs']
     radares_data = load_csv_as_list('data/radares_ceara.csv', radares_cols_float, radares_cols_int)
     
     if radares_data is None:
@@ -56,8 +56,6 @@ def main():
             "velocidade_limite": r["velocidade_limite"],
             "multas_anuais": r["multas_anuais"],
             "faturamento_estimado": r["faturamento_estimado_anual_rs"],
-            "acidentes_3anos": r["acidentes_no_entorno_3anos"],
-            "obitos_3anos": r["obitos_no_entorno_3anos"],
             "classificacao": r["classificacao"],
             "descricao": r["descricao"]
         })

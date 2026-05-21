@@ -13,8 +13,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 16151,
         "faturamento_estimado": 3149445,
-        "acidentes_3anos": 2,
-        "obitos_3anos": 1,
         "classificacao": "Arrecadador",
         "descricao": "Instalado logo após a descida do viaduto em reta de fluxo livre de alta velocidade. Captura motoristas em velocidade de cruzeiro."
     },
@@ -28,8 +26,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 22082,
         "faturamento_estimado": 4305990,
-        "acidentes_3anos": 14,
-        "obitos_3anos": 1,
         "classificacao": "Salva-Vidas",
         "descricao": "Cruzamento congestionado com tráfego intenso de pedestres e conversões perigosas. Reduziu colisões laterais graves no local."
     },
@@ -43,8 +39,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 33345,
         "faturamento_estimado": 6502275,
-        "acidentes_3anos": 17,
-        "obitos_3anos": 1,
         "classificacao": "Salva-Vidas",
         "descricao": "Zona de tráfego universitário intenso e travessia frequente de estudantes. Ponto crítico para redução de velocidade."
     },
@@ -58,8 +52,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 45607,
         "faturamento_estimado": 8893365,
-        "acidentes_3anos": 28,
-        "obitos_3anos": 3,
         "classificacao": "Salva-Vidas",
         "descricao": "Ponto crítico de segurança devido ao tráfego pesado de ônibus e movimentação massiva de pedestres que acessam o terminal."
     },
@@ -73,8 +65,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 16855,
         "faturamento_estimado": 3286725,
-        "acidentes_3anos": 1,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Instalado em reta plana à beira-mar com poucas travessias. Faturamento elevado devido à tendência natural de aceleração dos veículos."
     },
@@ -88,8 +78,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 25308,
         "faturamento_estimado": 4935060,
-        "acidentes_3anos": 21,
-        "obitos_3anos": 4,
         "classificacao": "Salva-Vidas",
         "descricao": "Protege a travessia de ciclistas e moradores em cruzamento crítico de acesso aos bairros populares do entorno."
     },
@@ -103,8 +91,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 30352,
         "faturamento_estimado": 5918640,
-        "acidentes_3anos": 11,
-        "obitos_3anos": 0,
         "classificacao": "Misto",
         "descricao": "Controla velocidade e invasão de faixas em cruzamento arterial no centro da cidade, registrando sinistralidade moderada."
     },
@@ -118,8 +104,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 25766,
         "faturamento_estimado": 5024370,
-        "acidentes_3anos": 2,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Ponto de transição rápida de fluxo da rodovia federal BR-116 para a avenida municipal, resultando em altos registros de infrações."
     },
@@ -133,8 +117,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 35995,
         "faturamento_estimado": 7019025,
-        "acidentes_3anos": 12,
-        "obitos_3anos": 3,
         "classificacao": "Misto",
         "descricao": "Avenida com corredor BRT. O radar fiscaliza limite de velocidade geral e invasões de faixas exclusivas em área comercial densa."
     },
@@ -148,8 +130,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 13679,
         "faturamento_estimado": 2667405,
-        "acidentes_3anos": 23,
-        "obitos_3anos": 3,
         "classificacao": "Salva-Vidas",
         "descricao": "Localizado em trecho com escolas e templos religiosos. Baixo volume de autuações, mas alta eficácia na contenção de atropelamentos."
     },
@@ -163,8 +143,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 44172,
         "faturamento_estimado": 8613540,
-        "acidentes_3anos": 26,
-        "obitos_3anos": 5,
         "classificacao": "Salva-Vidas",
         "descricao": "Área de extrema criticidade. Alto fluxo de ônibus, pedestres nas calçadas e mototaxistas. Proteção direta à integridade física."
     },
@@ -178,8 +156,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 30085,
         "faturamento_estimado": 5866575,
-        "acidentes_3anos": 23,
-        "obitos_3anos": 5,
         "classificacao": "Salva-Vidas",
         "descricao": "Interseção complexa com alto fluxo de caminhões e motos na periferia. Indispensável para prevenir colisões por conversões proibidas."
     },
@@ -193,8 +169,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 55000,
         "faturamento_estimado": 10725000,
-        "acidentes_3anos": 14,
-        "obitos_3anos": 6,
         "classificacao": "Salva-Vidas",
         "descricao": "Curva fechada em rodovia de tráfego intenso. Histórico de capotamentos graves de caminhões. Alta multa e alta redução de sinistros."
     },
@@ -208,8 +182,6 @@ let RADARES = [
         "velocidade_limite": 80,
         "multas_anuais": 40313,
         "faturamento_estimado": 7861035,
-        "acidentes_3anos": 1,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Reta plana de fluxo rápido em rodovia federal. O radar atua no limite de 80km/h com baixíssima taxa de acidentes no entorno imediato."
     },
@@ -223,8 +195,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 34293,
         "faturamento_estimado": 6687135,
-        "acidentes_3anos": 10,
-        "obitos_3anos": 3,
         "classificacao": "Misto",
         "descricao": "Localizado no coração financeiro da cidade. Controla velocidade e travessia de pedestres em cruzamento de alto padrão."
     },
@@ -238,8 +208,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 13802,
         "faturamento_estimado": 2691390,
-        "acidentes_3anos": 0,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Instalado em via rápida de acesso ao terminal aeroportuário. Captura turistas e moradores distraídos a caminho do embarque."
     },
@@ -253,8 +221,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 13591,
         "faturamento_estimado": 2650245,
-        "acidentes_3anos": 16,
-        "obitos_3anos": 3,
         "classificacao": "Salva-Vidas",
         "descricao": "Ponto de passagem crítico com alto tráfego comercial e travessia urbana. Historicamente propenso a colisões entre automóveis e ônibus."
     },
@@ -268,8 +234,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 12224,
         "faturamento_estimado": 2383680,
-        "acidentes_3anos": 6,
-        "obitos_3anos": 1,
         "classificacao": "Misto",
         "descricao": "Monitora principal artéria comercial do Cariri, garantindo velocidade segura em zona de alto tráfego de consumidores."
     },
@@ -283,8 +247,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 18816,
         "faturamento_estimado": 3669120,
-        "acidentes_3anos": 2,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Reta longa de descida na rodovia de ligação intermunicipal. Alto volume de multas devido à declividade natural da via."
     },
@@ -298,8 +260,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 20475,
         "faturamento_estimado": 3992625,
-        "acidentes_3anos": 12,
-        "obitos_3anos": 1,
         "classificacao": "Misto",
         "descricao": "Avenida urbana residencial e universitária. Controla a velocidade de veículos de passeio e protege acessos locais."
     },
@@ -313,8 +273,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 8899,
         "faturamento_estimado": 1735305,
-        "acidentes_3anos": 2,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Instalado em trecho retilíneo de acesso rápido. Pouca sinistralidade no entorno, mas alta incidência de multas."
     },
@@ -328,8 +286,6 @@ let RADARES = [
         "velocidade_limite": 40,
         "multas_anuais": 9924,
         "faturamento_estimado": 1935180,
-        "acidentes_3anos": 26,
-        "obitos_3anos": 3,
         "classificacao": "Salva-Vidas",
         "descricao": "Instalado em área comercial densa com alto fluxo de pedestres e romeiros. Essencial para a redução de atropelamentos no centro."
     },
@@ -343,8 +299,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 17215,
         "faturamento_estimado": 3356925,
-        "acidentes_3anos": 21,
-        "obitos_3anos": 3,
         "classificacao": "Salva-Vidas",
         "descricao": "Instalado no centro de Sobral. Velocidade restrita devido à intensa circulação de pedestres, ciclistas e tráfego local."
     },
@@ -358,8 +312,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 14115,
         "faturamento_estimado": 2752425,
-        "acidentes_3anos": 8,
-        "obitos_3anos": 0,
         "classificacao": "Misto",
         "descricao": "Ponto de alto tráfego nos turnos operários da fábrica. Controla velocidade e travessia massiva de trabalhadores."
     },
@@ -373,8 +325,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 20644,
         "faturamento_estimado": 4025580,
-        "acidentes_3anos": 28,
-        "obitos_3anos": 7,
         "classificacao": "Salva-Vidas",
         "descricao": "Protege pedestres e ciclistas em via que conecta bairros populosos de Sobral, com histórico expressivo de colisões."
     },
@@ -388,8 +338,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 22180,
         "faturamento_estimado": 4325100,
-        "acidentes_3anos": 11,
-        "obitos_3anos": 1,
         "classificacao": "Misto",
         "descricao": "Controla velocidade em via de ligação de comércio nobre e polos de saúde da cidade."
     },
@@ -403,8 +351,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 16701,
         "faturamento_estimado": 3256695,
-        "acidentes_3anos": 2,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Trecho de pista dupla com ampla visibilidade. Alta taxa de multas por limite excedido em descida reta suave."
     },
@@ -418,8 +364,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 29479,
         "faturamento_estimado": 5748405,
-        "acidentes_3anos": 1,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Localizado logo após a saída de aclive/túnel em via rápida que liga à zona turística do Cumbuco. Alto índice de infrações de velocidade."
     },
@@ -433,8 +377,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 22023,
         "faturamento_estimado": 4294485,
-        "acidentes_3anos": 18,
-        "obitos_3anos": 4,
         "classificacao": "Salva-Vidas",
         "descricao": "Via de acesso central. Protege travessia de pedestres e comércio, com histórico expressivo de acidentes antes da instalação."
     },
@@ -448,8 +390,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 16251,
         "faturamento_estimado": 3168945,
-        "acidentes_3anos": 7,
-        "obitos_3anos": 1,
         "classificacao": "Misto",
         "descricao": "Trecho rodoviário densamente povoado em Caucaia. Controla a velocidade no conflito de trânsito rodoviário e local."
     },
@@ -463,8 +403,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 13787,
         "faturamento_estimado": 2688465,
-        "acidentes_3anos": 17,
-        "obitos_3anos": 1,
         "classificacao": "Salva-Vidas",
         "descricao": "Posicionado em área governamental e escolar. Foco exclusivo na moderação de velocidade para a travessia de pedestres."
     },
@@ -478,8 +416,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 18797,
         "faturamento_estimado": 3665415,
-        "acidentes_3anos": 1,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Posicionado em reta de descida de acesso à praia. Aplica alto índice de penalidades nos períodos de fim de semana."
     },
@@ -493,8 +429,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 34741,
         "faturamento_estimado": 6774495,
-        "acidentes_3anos": 1,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Posicionado em reta rápida de forte tráfego de caminhões de carga e ônibus. Faturamento elevado em trecho plano."
     },
@@ -508,8 +442,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 6352,
         "faturamento_estimado": 1238640,
-        "acidentes_3anos": 9,
-        "obitos_3anos": 0,
         "classificacao": "Misto",
         "descricao": "Controla velocidade em via coletora no centro, com histórico moderado de colisões laterais em cruzamentos menores."
     },
@@ -523,8 +455,6 @@ let RADARES = [
         "velocidade_limite": 50,
         "multas_anuais": 15066,
         "faturamento_estimado": 2937870,
-        "acidentes_3anos": 19,
-        "obitos_3anos": 6,
         "classificacao": "Salva-Vidas",
         "descricao": "Instalado em avenida de alta circulação de bicicletas e pedestres no principal conjunto habitacional da cidade."
     },
@@ -538,8 +468,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 27858,
         "faturamento_estimado": 5432310,
-        "acidentes_3anos": 11,
-        "obitos_3anos": 1,
         "classificacao": "Misto",
         "descricao": "Localizado em via com tráfego de carretas e maquinários pesados. Previne acidentes de proporções severas."
     },
@@ -553,8 +481,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 13106,
         "faturamento_estimado": 2555670,
-        "acidentes_3anos": 2,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Instalado em trecho plano de aceração que divide os municípios. Registra alto volume de excesso de velocidade."
     },
@@ -568,8 +494,6 @@ let RADARES = [
         "velocidade_limite": 80,
         "multas_anuais": 16964,
         "faturamento_estimado": 3307980,
-        "acidentes_3anos": 2,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Instalado em reta longa de descida rodoviária em direção ao litoral leste. Pouco histórico de colisões, alta captação de excesso."
     },
@@ -583,8 +507,6 @@ let RADARES = [
         "velocidade_limite": 80,
         "multas_anuais": 55000,
         "faturamento_estimado": 10725000,
-        "acidentes_3anos": 21,
-        "obitos_3anos": 2,
         "classificacao": "Salva-Vidas",
         "descricao": "Rodovia federal cortando perímetro urbano movimentado. Histórico crítico de atropelamentos severos de moradores locais."
     },
@@ -598,8 +520,6 @@ let RADARES = [
         "velocidade_limite": 80,
         "multas_anuais": 27529,
         "faturamento_estimado": 5368155,
-        "acidentes_3anos": 2,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Reta plana de rodovia com múltiplas faixas. Monitoramento estrito com baixo índice de sinistros graves reportados."
     },
@@ -613,8 +533,6 @@ let RADARES = [
         "velocidade_limite": 80,
         "multas_anuais": 24146,
         "faturamento_estimado": 4708470,
-        "acidentes_3anos": 1,
-        "obitos_3anos": 0,
         "classificacao": "Arrecadador",
         "descricao": "Trecho retilíneo de tráfego portuário e turístico (acesso a Jericoacoara/Pecém). Alto volume de autuações."
     },
@@ -628,8 +546,6 @@ let RADARES = [
         "velocidade_limite": 80,
         "multas_anuais": 31095,
         "faturamento_estimado": 6063525,
-        "acidentes_3anos": 11,
-        "obitos_3anos": 1,
         "classificacao": "Misto",
         "descricao": "Área de passagem urbana de pequeno distrito. Controla a velocidade em interseção de pedestres."
     },
@@ -643,8 +559,6 @@ let RADARES = [
         "velocidade_limite": 60,
         "multas_anuais": 20501,
         "faturamento_estimado": 3997695,
-        "acidentes_3anos": 27,
-        "obitos_3anos": 4,
         "classificacao": "Salva-Vidas",
         "descricao": "Controla velocidade em descida sinuosa de rodovia estadual com alto tráfego. Reduziu capotamentos no local."
     }
@@ -6584,6 +6498,9 @@ async function initDashboard() {
         console.warn("Failed to load CSV dynamically (using precompiled fallback):", err);
     }
 
+    // Calcular cruzamento espacial dinamicamente (Haversine) em tempo de execução
+    computeSpatialJoin();
+
     // 0. Populate Avenues Dropdown dynamically
     populateAvenuesDropdown();
 
@@ -6601,6 +6518,38 @@ async function initDashboard() {
     
     // 5. Run initial simulation to sync controls
     updateSimulation();
+}
+
+function haversineDistance(lat1, lon1, lat2, lon2) {
+    const R = 6371000; // Raio da Terra em metros
+    const dLat = (lat2 - lat1) * Math.PI / 180;
+    const dLon = (lon2 - lon1) * Math.PI / 180;
+    const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+              Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+              Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    return R * c;
+}
+
+function computeSpatialJoin() {
+    console.time("SpatialJoinJS");
+    RADARES.forEach(radar => {
+        let accCount = 0;
+        let obitosCount = 0;
+        ACIDENTES.forEach(acc => {
+            const dist = haversineDistance(acc.lat, acc.lng, radar.lat, radar.lng);
+            if (dist <= 100.0) {
+                accCount++;
+                if (acc.severidade === "Fatal") {
+                    obitosCount++;
+                }
+            }
+        });
+        radar.acidentes_3anos = accCount;
+        radar.obitos_3anos = obitosCount;
+    });
+    console.timeEnd("SpatialJoinJS");
+    console.log(`Cruzamento espacial dinâmico concluído: ${RADARES.length} radares e ${ACIDENTES.length} acidentes processados.`);
 }
 
 async function loadCSVData() {
@@ -6626,8 +6575,8 @@ async function loadCSVData() {
             velocidade_limite: parseInt(row.velocidade_limite),
             multas_anuais: parseInt(row.multas_anuais),
             faturamento_estimado: parseInt(row.faturamento_estimado_anual_rs),
-            acidentes_3anos: parseInt(row.acidentes_no_entorno_3anos),
-            obitos_3anos: parseInt(row.obitos_no_entorno_3anos),
+            acidentes_3anos: 0,
+            obitos_3anos: 0,
             classificacao: row.classificacao,
             descricao: row.descricao
         }));
@@ -6981,7 +6930,7 @@ function renderMapElements() {
         });
     }
 
-    // 3. Render Heatmap (Zonas de Risco de Acidentes Reais/Simuladas)
+    // 3. Render Heatmap (Zonas de Risco de Acidentes Reais)
     if (isHeatmapActive) {
         const riskPoints = [
             // Fortaleza

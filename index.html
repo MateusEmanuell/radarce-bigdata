@@ -38,6 +38,13 @@
                 <span class="vs-text">VS</span>
                 <span class="badge label-morte"><i class="fa-solid fa-heart-pulse"></i> Indústria da Morte</span>
             </div>
+
+            <div class="header-actions">
+                <a href="Relatorio_Academico_RadarCE.docx" class="btn-download-abnt" download>
+                    <i class="fa-solid fa-file-word"></i>
+                    <span>Baixar Relatório (ABNT)</span>
+                </a>
+            </div>
         </header>
 
         <!-- KPI Banner Section -->
@@ -437,6 +444,38 @@
             </div>
         </section>
 
+        <!-- Academic Methodology & Science -->
+        <section class="methodology-section">
+            <div class="card methodology-card">
+                <div class="card-header">
+                    <div class="header-title">
+                        <i class="fa-solid fa-graduation-cap text-cyan"></i>
+                        <h2>Metodologia Científica & Algoritmo</h2>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="methodology-grid">
+                        <div class="method-col">
+                            <h3><i class="fa-solid fa-earth-americas"></i> 1. Distância Geodésica (Fórmula de Haversine)</h3>
+                            <p>Para a junção espacial (<em>Spatial Join</em>), computamos a distância linear entre os 589 acidentes e os 43 radares sobre a superfície curvada da Terra. Isso evita distorções comuns em projeções de planos cartesianos bidimensionais:</p>
+                            <div class="formula-box">
+                                <code>d = 2R · arcsin(√(sin²(Δφ/2) + cos(φ₁)·cos(φ₂)·sin²(Δλ/2)))</code>
+                            </div>
+                            <span class="formula-desc">Onde <strong>R = 6.371.000 metros</strong>. Se a distância resultante <strong>d ≤ 100m</strong>, o acidente é considerado dentro da área de influência direta do respectivo radar.</span>
+                        </div>
+                        <div class="method-col">
+                            <h3><i class="fa-solid fa-chart-line"></i> 2. Correlação Estatística (Pearson)</h3>
+                            <p>Mapeia a força da relação linear entre o <strong>Volume de Multas Aplicadas (X)</strong> e o <strong>Número de Acidentes no Entorno (Y)</strong>, demonstrando matematicamente o viés de implantação:</p>
+                            <div class="formula-box">
+                                <code>R = [nΣXY - (ΣX)(ΣY)] / √([nΣX² - (ΣX)²][nΣY² - (ΣY)²])</code>
+                            </div>
+                            <span class="formula-desc">Coeficiente geral no Ceará: <strong class="text-cyan">R = 0,2206</strong>. Indica uma correlação linear fraca/moderada, sustentando estatisticamente o modelo viário híbrido do estado.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Debate Verdict & Conclusion -->
         <section class="verdict-section">
             <div class="card verdict-card">
@@ -460,7 +499,7 @@
                     
                     <div class="final-verdict-box">
                         <h4>⚖️ Conclusão da Análise de Dados</h4>
-                        <p>O coeficiente geral de Pearson moderado ($R = 0,24$) comprova que o Ceará possui uma **política híbrida**. O debate não se encerra em um extremo simples: a rede viária de fato salva vidas nos cruzamentos urbanos críticos, mas o posicionamento de fotossensores em trechos de velocidade puramente retilíneos nutre o senso comum de que as multas servem de arrecadação. A recomendação estatística acadêmica propõe que o DETRAN e as autarquias municipais relocalizem os radares ineficientes das retas rápidas para as zonas de risco desprotegidas identificadas no mapa, otimizando o sistema de segurança viária de forma transparente.</p>
+                        <p>O coeficiente geral de Pearson moderado ($R = 0,2206$) comprova que o Ceará possui uma **política híbrida**. O debate não se encerra em um extremo simples: a rede viária de fato salva vidas nos cruzamentos urbanos críticos, mas o posicionamento de fotossensores em trechos de velocidade puramente retilíneos nutre o senso comum de que as multas servem de arrecadação. A recomendação estatística acadêmica propõe que o DETRAN e as autarquias municipais relocalizem os radares ineficientes das retas rápidas para as zonas de risco desprotegidas identificadas no mapa, otimizando o sistema de segurança viária de forma transparente.</p>
                     </div>
                 </div>
             </div>

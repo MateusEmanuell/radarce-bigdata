@@ -1288,3 +1288,124 @@ body {
     border-radius: 50%;
     box-shadow: 0 0 4px var(--color-gold);
 }
+
+/* ==========================================================================
+   DOWNLOAD RELATORIO BUTTON & METHODOLOGY
+   ========================================================================== */
+.header-actions {
+    display: flex;
+    align-items: center;
+}
+
+.btn-download-abnt {
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.9) 100%);
+    border: 1px solid rgba(0, 240, 255, 0.25);
+    border-radius: 12px;
+    padding: 8px 16px;
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-download-abnt i {
+    font-size: 1.1rem;
+    color: #2b579a; /* Word blue */
+    text-shadow: 0 0 10px rgba(43, 87, 154, 0.4);
+}
+
+.btn-download-abnt:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-cyan);
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
+    background: rgba(30, 41, 59, 1);
+}
+
+.btn-download-abnt:active {
+    transform: translateY(0);
+}
+
+/* Methodology Section Styling */
+.methodology-section {
+    margin-top: 24px;
+}
+
+.methodology-card {
+    background: linear-gradient(180deg, var(--bg-card) 0%, rgba(10, 12, 22, 0.9) 100%);
+    border: 1px solid rgba(0, 240, 255, 0.1);
+}
+
+.methodology-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+}
+
+@media (min-width: 768px) {
+    .methodology-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.method-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.method-col h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.method-col h3 i {
+    color: var(--color-cyan);
+}
+
+.method-col p {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.method-col em {
+    color: var(--color-cyan);
+    font-style: normal;
+    font-weight: 600;
+}
+
+.formula-box {
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px dashed rgba(0, 240, 255, 0.25);
+    padding: 14px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 8px 0;
+    overflow-x: auto;
+}
+
+.formula-box code {
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.9rem;
+    color: var(--color-cyan);
+    white-space: nowrap;
+    text-shadow: 0 0 5px rgba(0, 240, 255, 0.3);
+}
+
+.formula-desc {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
