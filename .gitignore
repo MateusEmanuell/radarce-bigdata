@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Temporarios / Scratch de desenvolvimento
+scratch/
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini

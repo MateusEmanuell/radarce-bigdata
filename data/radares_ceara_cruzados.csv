@@ -1,0 +1,44 @@
+id,cidade,avenida,localizacao,classificacao,multas_anuais,faturamento_estimado_rs,acidentes_calculados_100m,obitos_calculados_100m
+RAD-CE-001,Fortaleza,Av. Washington Soares,Próximo ao Shopping Via Sul,Arrecadador,16151,3149445.0,2,1
+RAD-CE-002,Fortaleza,Av. Washington Soares,Cruzamento com Av. Oliveira Paiva,Salva-Vidas,22082,4305990.0,14,1
+RAD-CE-003,Fortaleza,Av. Mister Hull,Próximo ao Campus do Pici (UFC),Salva-Vidas,33345,6502275.0,17,1
+RAD-CE-004,Fortaleza,Av. Mister Hull,Cruzamento com Terminal Antônio Bezerra,Salva-Vidas,45607,8893365.0,28,3
+RAD-CE-005,Fortaleza,Av. Leste-Oeste,Próximo ao Marina Park,Arrecadador,16855,3286725.0,1,0
+RAD-CE-006,Fortaleza,Av. Leste-Oeste,Cruzamento com Av. Pasteur,Salva-Vidas,25308,4935060.0,21,4
+RAD-CE-007,Fortaleza,Av. Aguanambi,Cruzamento com Av. Domingos Olímpio,Misto,30352,5918640.0,11,0
+RAD-CE-008,Fortaleza,Av. Aguanambi,Próximo à descida do Viaduto da BR-116,Arrecadador,25766,5024370.0,2,0
+RAD-CE-009,Fortaleza,Av. Bezerra de Menezes,Próximo ao North Shopping,Misto,35995,7019025.0,12,3
+RAD-CE-010,Fortaleza,Av. Bezerra de Menezes,Cruzamento com Rua Padre Anchieta,Salva-Vidas,13679,2667405.0,23,3
+RAD-CE-011,Fortaleza,Av. Osório de Paiva,Próximo ao Terminal do Siqueira,Salva-Vidas,44172,8613540.0,26,5
+RAD-CE-012,Fortaleza,Av. Osório de Paiva,Entroncamento com Av. Perimetral,Salva-Vidas,30085,5866575.0,23,5
+RAD-CE-013,Fortaleza,BR-116,Curva da Messejana - km 4,Salva-Vidas,55000,10725000.0,14,6
+RAD-CE-014,Fortaleza,BR-116,Trecho Aeroporto - km 2,Arrecadador,40313,7861035.0,1,0
+RAD-CE-025,Fortaleza,Av. Santos Dumont,Cruzamento com Av. Virgílio Távora,Misto,34293,6687135.0,10,3
+RAD-CE-026,Fortaleza,Av. Senador Carlos Jereissati,Acesso ao Aeroporto Pinto Martins,Arrecadador,13802,2691390.0,0,0
+RAD-CE-027,Fortaleza,Av. Heráclito Graça,Cruzamento com Av. Dom Manuel,Salva-Vidas,13591,2650245.0,16,3
+RAD-CE-015,Juazeiro do Norte,Av. Padre Cícero,Próximo ao Cariri Shopping,Misto,12224,2383680.0,6,1
+RAD-CE-016,Juazeiro do Norte,Av. Leão Sampaio,Divisa com Barbalha,Arrecadador,18816,3669120.0,2,0
+RAD-CE-028,Juazeiro do Norte,Av. Castelo Branco,Próximo ao Novo Juazeiro,Misto,20475,3992625.0,12,1
+RAD-CE-029,Juazeiro do Norte,Av. Virgílio Távora,Trecho de acesso ao Aeroporto Regional,Arrecadador,8899,1735305.0,2,0
+RAD-CE-030,Juazeiro do Norte,Rua São Pedro,Cruzamento central,Salva-Vidas,9924,1935180.0,26,3
+RAD-CE-017,Sobral,Av. Dom José,Centro de Sobral,Salva-Vidas,17215,3356925.0,21,3
+RAD-CE-018,Sobral,Av. Fernandes Távora,Próximo à Fábrica Grendene,Misto,14115,2752425.0,8,0
+RAD-CE-031,Sobral,Av. John Sanford,Próximo ao bairro Junco,Salva-Vidas,20644,4025580.0,28,7
+RAD-CE-032,Sobral,Av. Cleto Pontes,Próximo ao Sobral Shopping,Misto,22180,4325100.0,11,1
+RAD-CE-033,Sobral,Av. Dr. Guarany,Próximo ao Arco de Sobral,Arrecadador,16701,3256695.0,2,0
+RAD-CE-019,Caucaia,Rodovia CE-085,Trecho Km 5 - Caucaia,Arrecadador,29479,5748405.0,1,0
+RAD-CE-020,Caucaia,Av. Dom Lino Deodato,Centro de Caucaia,Salva-Vidas,22023,4294485.0,18,4
+RAD-CE-034,Caucaia,Rodovia BR-222,Km 10 - Tabapuá,Misto,16251,3168945.0,7,1
+RAD-CE-035,Caucaia,Av. Edson da Mota Carneiro,Próximo à Praça da Câmara,Salva-Vidas,13787,2688465.0,17,1
+RAD-CE-036,Caucaia,Av. Central,Entrada de Icaraí,Arrecadador,18797,3665415.0,1,0
+RAD-CE-021,Maracanaú,Av. Mendel Steinbruch,Próximo ao acesso da Ceasa,Arrecadador,34741,6774495.0,1,0
+RAD-CE-022,Maracanaú,Av. Padre José Holanda,Centro de Maracanaú,Misto,6352,1238640.0,9,0
+RAD-CE-037,Maracanaú,Av. IV,Próximo ao Jereissati I,Salva-Vidas,15066,2937870.0,19,6
+RAD-CE-038,Maracanaú,Av. Wilson Camurça,Distrito Industrial I,Misto,27858,5432310.0,11,1
+RAD-CE-039,Maracanaú,Av. Dr. Almir Pinto,Acesso a Maranguape,Arrecadador,13106,2555670.0,2,0
+RAD-CE-023,Rodovias,Rodovia CE-040,Trecho Km 22 - Aquiraz,Arrecadador,16964,3307980.0,2,0
+RAD-CE-024,Rodovias,Rodovia BR-116,Trecho Km 40 - Horizonte,Salva-Vidas,55000,10725000.0,21,2
+RAD-CE-040,Rodovias,Rodovia CE-040,Trecho Km 15 - Eusébio,Arrecadador,27529,5368155.0,2,0
+RAD-CE-041,Rodovias,Rodovia CE-085,Trecho Km 35 - São Gonçalo,Arrecadador,24146,4708470.0,1,0
+RAD-CE-042,Rodovias,Rodovia BR-222,Trecho Km 25 - Croatá,Misto,31095,6063525.0,11,1
+RAD-CE-043,Rodovias,Rodovia CE-060,Trecho Km 18 - Pacatuba,Salva-Vidas,20501,3997695.0,27,4

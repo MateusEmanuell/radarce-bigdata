@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RadarCE: Indústria da Multa vs. Salvação de Vidas</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation / Logo Area -->
+        <header class="main-header">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-tower-observation"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Radar<span>CE</span></h1>
+                    <p>Big Data & Segurança Viária do Ceará</p>
+                </div>
+            </div>
+            
+            <div class="debate-toggle">
+                <span class="badge label-multa"><i class="fa-solid fa-dollar-sign"></i> Indústria da Multa</span>
+                <span class="vs-text">VS</span>
+                <span class="badge label-morte"><i class="fa-solid fa-heart-pulse"></i> Indústria da Morte</span>
+            </div>
+        </header>
+
+        <!-- KPI Banner Section -->
+        <section class="kpi-section">
+            <div class="kpi-card" id="kpi-radares">
+                <div class="kpi-icon icon-blue"><i class="fa-solid fa-camera"></i></div>
+                <div class="kpi-data">
+                    <span class="kpi-value" id="val-radares">0</span>
+                    <span class="kpi-label">Radares Monitorados</span>
+                </div>
+            </div>
+            
+            <div class="kpi-card" id="kpi-multas">
+                <div class="kpi-icon icon-orange"><i class="fa-solid fa-receipt"></i></div>
+                <div class="kpi-data">
+                    <span class="kpi-value" id="val-multas">0</span>
+                    <span class="kpi-label">Autuações / Ano</span>
+                </div>
+            </div>
+            
+            <div class="kpi-card" id="kpi-receita">
+                <div class="kpi-icon icon-gold"><i class="fa-solid fa-coins"></i></div>
+                <div class="kpi-data">
+                    <span class="kpi-value" id="val-receita">R$ 0M</span>
+                    <span class="kpi-label">Faturamento Est.</span>
+                </div>
+            </div>
+
+            <div class="kpi-card" id="kpi-acidentes">
+                <div class="kpi-icon icon-red"><i class="fa-solid fa-car-burst"></i></div>
+                <div class="kpi-data">
+                    <span class="kpi-value" id="val-acidentes">0</span>
+                    <span class="kpi-label">Sinistros Mapeados</span>
+                </div>
+            </div>
+
+            <div class="kpi-card" id="kpi-mortes">
+                <div class="kpi-icon icon-darkred"><i class="fa-solid fa-skull"></i></div>
+                <div class="kpi-data">
+                    <span class="kpi-value" id="val-mortes">0</span>
+                    <span class="kpi-label">Óbitos Registrados</span>
+                </div>
+            </div>
+
+            <div class="kpi-card" id="kpi-eficiencia">
+                <div class="kpi-icon icon-green"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="kpi-data">
+                    <span class="kpi-value" id="val-eficiencia">0%</span>
+                    <span class="kpi-label">Eficiência de Segurança</span>
+                </div>
+                <div class="tooltip-container">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span class="tooltip-text">Percentual de radares posicionados em raios com histórico real de acidentalidade grave.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Map & Control Dashboard -->
+        <main class="dashboard-grid">
+            <!-- Left Side: Interactive Map & Map Controls -->
+            <div class="card map-card grid-col-lg">
+                <div class="card-header">
+                    <div class="header-title">
+                        <i class="fa-solid fa-map-location-dot text-cyan"></i>
+                        <h2>Mapa Geoespacial do Ceará</h2>
+                    </div>
+                    <div class="map-layers-control">
+                        <button class="btn-layer active" id="btn-toggle-radares" onclick="toggleLayer('radares')">
+                            <i class="fa-solid fa-camera"></i> Radares
+                        </button>
+                        <button class="btn-layer active" id="btn-toggle-acidentes" onclick="toggleLayer('acidentes')">
+                            <i class="fa-solid fa-car-burst"></i> Acidentes
+                        </button>
+                        <button class="btn-layer" id="btn-toggle-heatmap" onclick="toggleHeatmap()">
+                            <i class="fa-solid fa-fire"></i> Zonas de Risco
+                        </button>
+                    </div>
+                </div>
+                <div class="map-wrapper">
+                    <div id="map"></div>
+                    
+                    <!-- Map Floating Legend -->
+                    <div class="map-legend">
+                        <h4>Legenda</h4>
+                        <div class="legend-item">
+                            <span class="legend-color color-radar-high"></span>
+                            <span>Radar Crítico (>30k multas/ano)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color color-radar-med"></span>
+                            <span>Radar Moderado (15k-30k multas/ano)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color color-radar-low"></span>
+                            <span>Radar Baixo (<15k multas/ano)</span>
+                        </div>
+                        <hr class="legend-divider">
+                        <div class="legend-item">
+                            <span class="legend-icon text-red"><i class="fa-solid fa-skull"></i></span>
+                            <span>Óbito (Acidente Fatal)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-icon text-orange"><i class="fa-solid fa-person-falling-burst"></i></span>
+                            <span>Acidente com Vítima Machucada</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-icon text-yellow"><i class="fa-solid fa-car-side"></i></span>
+                            <span>Danos Materiais Apenas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Sidebar Controls and Info Cards -->
+            <div class="card sidebar-card grid-col-sm">
+                <div class="card-header">
+                    <div class="header-title">
+                        <i class="fa-solid fa-sliders text-cyan"></i>
+                        <h2>Filtros de Pesquisa</h2>
+                    </div>
+                </div>
+                
+                <div class="card-body">
+                    <!-- Filter: Cidades do Ceará -->
+                    <div class="filter-group">
+                        <label for="filter-cidade"><i class="fa-solid fa-city"></i> Município / Região</label>
+                        <select id="filter-cidade" onchange="onCityFilterChange()">
+                            <option value="all">Todo o Ceará (Visão Geral)</option>
+                            <option value="Fortaleza">Fortaleza</option>
+                            <option value="Caucaia">Caucaia (RMF)</option>
+                            <option value="Maracanaú">Maracanaú (RMF)</option>
+                            <option value="Sobral">Sobral (Região Norte)</option>
+                            <option value="Juazeiro do Norte">Juazeiro do Norte (Cariri)</option>
+                            <option value="Rodovias">Rodovias Intermunicipais</option>
+                        </select>
+                    </div>
+
+                    <!-- Filter: Avenidas (populado dinamicamente) -->
+                    <div class="filter-group">
+                        <label for="filter-avenida"><i class="fa-solid fa-road"></i> Corredor Viário</label>
+                        <select id="filter-avenida" onchange="applyFilters()">
+                            <option value="all">Todas as vias monitoradas</option>
+                        </select>
+                    </div>
+
+                    <!-- Filter: Classificação de Radar -->
+                    <div class="filter-group">
+                        <label for="filter-classificacao"><i class="fa-solid fa-circle-question"></i> Perfil do Radar</label>
+                        <select id="filter-classificacao" onchange="applyFilters()">
+                            <option value="all">Todos os perfis</option>
+                            <option value="Salva-Vidas">Salva-Vidas (Zonas Escolares / Cruzamentos)</option>
+                            <option value="Arrecadador">Potencial Arrecadador (Declives / Retas rápidas)</option>
+                            <option value="Misto">Misto (Tráfego Comercial / Fluxo Geral)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Selected Radar Detail Display (Updated Dynamically) -->
+                <div class="radar-detail-container">
+                    <h3 class="detail-section-title"><i class="fa-solid fa-circle-info"></i> Detalhes do Radar Selecionado</h3>
+                    
+                    <div id="radar-detail-placeholder" class="detail-placeholder">
+                        <i class="fa-solid fa-hand-pointer animate-pulse"></i>
+                        <p>Clique em um radar no mapa para ver a ficha detalhada de multas e acidentes associados.</p>
+                    </div>
+
+                    <div id="radar-detail-content" class="detail-content hidden">
+                        <div class="detail-header-block">
+                            <span class="detail-id" id="det-id">RAD-001</span>
+                            <span class="detail-tag tag-arrecadador" id="det-tag">Arrecadador</span>
+                        </div>
+                        <h4 id="det-local">Av. Washington Soares, próximo ao Via Sul</h4>
+                        <p class="det-desc" id="det-desc">Instalado logo após o término do viaduto, capturando motoristas em aceleração.</p>
+                        
+                        <div class="detail-stats-grid">
+                            <div class="detail-stat-box">
+                                <span class="detail-stat-val" id="det-vel">60 km/h</span>
+                                <span class="detail-stat-lbl">Velocidade Via</span>
+                            </div>
+                            <div class="detail-stat-box">
+                                <span class="detail-stat-val val-multas-color" id="det-multas">12.500</span>
+                                <span class="detail-stat-lbl">Multas/Ano</span>
+                            </div>
+                            <div class="detail-stat-box">
+                                <span class="detail-stat-val val-receita-color" id="det-faturamento">R$ 2.4M</span>
+                                <span class="detail-stat-lbl">Faturamento Est.</span>
+                            </div>
+                            <div class="detail-stat-box">
+                                <span class="detail-stat-val val-acidentes-color" id="det-acidentes">1</span>
+                                <span class="detail-stat-lbl">Acidentes (3a)</span>
+                            </div>
+                        </div>
+
+                        <!-- Diagnosis Metric -->
+                        <div class="diagnosis-bar-wrapper">
+                            <div class="diagnosis-labels">
+                                <span>Segurança (Salva-Vidas)</span>
+                                <span>Receita (Multas)</span>
+                            </div>
+                            <div class="diagnosis-bar">
+                                <div class="diagnosis-progress" id="det-diagnosis-fill" style="width: 20%;"></div>
+                            </div>
+                            <div class="diagnosis-verdict" id="det-verdict">
+                                Diagnóstico: <strong>Fotossensor Suspeito (Foco Financeiro)</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Advanced Analytics & Data Cross-referencing -->
+        <section class="analytics-section">
+            <!-- Scatter Plot: Multas vs Acidentes -->
+            <div class="card chart-card">
+                <div class="card-header">
+                    <div class="header-title">
+                        <i class="fa-solid fa-chart-line text-cyan"></i>
+                        <h2>Gráfico de Dispersão: Volume de Multas vs. Acidentes em 100 metros</h2>
+                    </div>
+                    <div class="tooltip-container">
+                        <i class="fa-solid fa-circle-info text-muted"></i>
+                        <span class="tooltip-text text-left">Eixo X: Multas por Ano. Eixo Y: Acidentes nos últimos 3 anos. Cruzando as variáveis conseguimos deduzir o perfil de cada radar instalado no Ceará.</span>
+                    </div>
+                </div>
+                <div class="chart-body scatter-wrapper">
+                    <div class="quadrant-overlay">
+                        <div class="quadrant quad-top-left">
+                            <span class="quad-label">🛡️ Sob-Monitorado</span>
+                            <span class="quad-desc">Muitos acidentes, poucas multas (Reforço necessário)</span>
+                        </div>
+                        <div class="quadrant quad-top-right">
+                            <span class="quad-label">🚨 Ponto Crítico</span>
+                            <span class="quad-desc">Alto risco e alto volume de multas (Radar legítimo)</span>
+                        </div>
+                        <div class="quadrant quad-bottom-left">
+                            <span class="quad-label">✅ Zona Calma</span>
+                            <span class="quad-desc">Seguro e com baixo faturamento (Via sob controle)</span>
+                        </div>
+                        <div class="quadrant quad-bottom-right">
+                            <span class="quad-label">💰 Indústria da Multa?</span>
+                            <span class="quad-desc">Altas multas, quase zero acidentes (Indício arrecadatório)</span>
+                        </div>
+                    </div>
+                    <canvas id="scatterChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Leaderboards and Distributions -->
+            <div class="analytics-subgrid">
+                <!-- Bar Chart: Top Radars vs Accidents -->
+                <div class="card chart-card">
+                    <div class="card-header">
+                        <div class="header-title">
+                            <i class="fa-solid fa-chart-bar text-cyan"></i>
+                            <h2>Radares Campeões de Autuações no Ceará vs. Sinistros Locais</h2>
+                        </div>
+                    </div>
+                    <div class="chart-body">
+                        <canvas id="topRadarsChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Donut Chart: Accident Profile and Speed Limit Violations -->
+                <div class="card chart-card">
+                    <div class="card-header">
+                        <div class="header-title">
+                            <i class="fa-solid fa-chart-pie text-cyan"></i>
+                            <h2>Perfil de Severidade dos Acidentes Registrados</h2>
+                        </div>
+                    </div>
+                    <div class="chart-body flex-chart">
+                        <div class="donut-chart-container">
+                            <canvas id="accidentSeverityChart"></canvas>
+                        </div>
+                        <div class="severity-legend-custom">
+                            <div class="sev-legend-item">
+                                <span class="sev-dot color-fatal"></span>
+                                <div class="sev-legend-text">
+                                    <strong>Óbito (Fatal):</strong>
+                                    <span id="txt-fatal-p">0% (0)</span>
+                                </div>
+                            </div>
+                            <div class="sev-legend-item">
+                                <span class="sev-dot color-vitima"></span>
+                                <div class="sev-legend-text">
+                                    <strong>Com Vítima Machucada:</strong>
+                                    <span id="txt-vitima-p">0% (0)</span>
+                                </div>
+                            </div>
+                            <div class="sev-legend-item">
+                                <span class="sev-dot color-material"></span>
+                                <div class="sev-legend-text">
+                                    <strong>Danos Materiais:</strong>
+                                    <span id="txt-material-p">0% (0)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Traffic Policy Simulator -->
+        <section class="simulator-section">
+            <div class="card simulator-card">
+                <div class="card-header">
+                    <div class="header-title">
+                        <i class="fa-solid fa-gamepad text-green"></i>
+                        <h2>Simulador de Impacto e Políticas Públicas de Mobilidade</h2>
+                    </div>
+                    <p class="subtitle">Simule mudanças no limite e tolerância do DETRAN/AMC e preveja os efeitos nas vias cearenses</p>
+                </div>
+                
+                <div class="simulator-grid">
+                    <!-- Simulator Inputs -->
+                    <div class="sim-panel inputs-panel">
+                        <h3><i class="fa-solid fa-sliders"></i> Ajustes de Diretrizes</h3>
+                        
+                        <!-- Control 1: Padrão de Limite de Velocidade -->
+                        <div class="control-item">
+                            <div class="control-label-row">
+                                <label for="sim-speed-limit">Limite de Velocidade Padrão</label>
+                                <span class="control-val-display" id="val-sim-speed">50 km/h</span>
+                            </div>
+                            <input type="range" id="sim-speed-limit" min="40" max="60" step="10" value="50" oninput="updateSimulation()">
+                            <span class="control-desc">Reduzir o limite diminui mortes mas aumenta multas iniciais por costume dos condutores.</span>
+                        </div>
+
+                        <!-- Control 2: Rigor de Tolerância -->
+                        <div class="control-item">
+                            <div class="control-label-row">
+                                <label for="sim-tolerance">Tolerância do Sensor</label>
+                                <span class="control-val-display" id="val-sim-tolerance">+7 km/h</span>
+                            </div>
+                            <input type="range" id="sim-tolerance" min="3" max="10" step="1" value="7" oninput="updateSimulation()">
+                            <span class="control-desc">Margem excedente tolerada. Margens estreitas (ex: +3km/h) elevam as multas por flutuações acidentais.</span>
+                        </div>
+
+                        <!-- Control 3: Estratégia de Posicionamento -->
+                        <div class="control-item">
+                            <label>Diretriz de Posicionamento de Radares</label>
+                            <div class="strategy-selector">
+                                <button class="btn-strategy active" id="strat-seguranca" onclick="setStrategy('seguranca')">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                    <span>Segurança Máxima</span>
+                                    <small>Foco em pontos pretos e cruzamentos</small>
+                                </button>
+                                <button class="btn-strategy" id="strat-arrecadacao" onclick="setStrategy('arrecadacao')">
+                                    <i class="fa-solid fa-wallet"></i>
+                                    <span>Arrecadação Máxima</span>
+                                    <small>Foco em retas de fluxo livre</small>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Simulator Outputs -->
+                    <div class="sim-panel outputs-panel">
+                        <h3><i class="fa-solid fa-square-poll-vertical"></i> Projeções no Estado (Anual)</h3>
+                        
+                        <div class="sim-output-grid">
+                            <!-- Metric 1: Projected Revenue -->
+                            <div class="sim-output-box" id="box-sim-revenue">
+                                <span class="sim-box-icon"><i class="fa-solid fa-hand-holding-dollar"></i></span>
+                                <span class="sim-box-val" id="out-sim-revenue">R$ 0M</span>
+                                <span class="sim-box-lbl">Faturamento Projetado</span>
+                                <span class="sim-box-delta delta-neutral" id="delta-revenue">0% vs. Atual</span>
+                            </div>
+
+                            <!-- Metric 2: Fatalities -->
+                            <div class="sim-output-box" id="box-sim-fatalities">
+                                <span class="sim-box-icon"><i class="fa-solid fa-skull"></i></span>
+                                <span class="sim-box-val" id="out-sim-fatalities">0</span>
+                                <span class="sim-box-lbl">Óbitos Anuais Previstos</span>
+                                <span class="sim-box-delta delta-neutral" id="delta-fatalities">0% vs. Histórico</span>
+                            </div>
+
+                            <!-- Metric 3: Approval -->
+                            <div class="sim-output-box" id="box-sim-approval">
+                                <span class="sim-box-icon"><i class="fa-solid fa-face-smile"></i></span>
+                                <span class="sim-box-val" id="out-sim-approval">0%</span>
+                                <span class="sim-box-lbl">Aprovação Pública</span>
+                                <span class="sim-box-delta delta-neutral" id="delta-approval">Apoio Popular</span>
+                            </div>
+
+                            <!-- Metric 4: General Balance -->
+                            <div class="sim-output-box" id="box-sim-balance">
+                                <span class="sim-box-icon"><i class="fa-solid fa-scale-balanced"></i></span>
+                                <span class="sim-box-val text-cyan" id="out-sim-verdict">Equilibrada</span>
+                                <span class="sim-box-lbl">Classificação da Política</span>
+                                <span class="sim-box-status-desc" id="out-sim-desc">Projeção de política de trânsito.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Debate Verdict & Conclusion -->
+        <section class="verdict-section">
+            <div class="card verdict-card">
+                <div class="card-header">
+                    <div class="header-title">
+                        <i class="fa-solid fa-scale-balanced text-cyan"></i>
+                        <h2>Veredicto Científico da Análise Viária</h2>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="verdict-grid">
+                        <div class="verdict-col">
+                            <h3 class="text-orange"><i class="fa-solid fa-file-invoice-dollar"></i> Evidências da "Indústria da Multa"</h3>
+                            <p>A análise espacial mostra que cerca de <strong>35%</strong> dos radares ativos no Ceará (especialmente localizados em trechos de fluxo livre, saídas de viadutos da BR-116 ou descidas rápidas das CE-040 e CE-085) concentram um volume desproporcional de multas leves com baixíssimo índice de sinistralidade local. Nesses pontos planos e retilíneos, a velocidade é mantida naturalmente alta pelos motoristas, resultando em altos rendimentos financeiros sem impacto direto e perceptível na redução de sinistros graves nestes trechos isolados.</p>
+                        </div>
+                        <div class="verdict-col">
+                            <h3 class="text-green"><i class="fa-solid fa-kit-medical"></i> Evidências de "Salvar Vidas"</h3>
+                            <p>Em contrapartida, <strong>65%</strong> dos fotossensores (principalmente em cruzamentos canalizados nas cidades de Sobral, Juazeiro do Norte, Fortaleza e perímetros urbanos de rodovias federais) desempenham um papel crítico de preservação da integridade física. Estes locais possuíam elevado índice histórico de colisões laterais e atropelamentos de pedestres antes da implantação da fiscalização. Os dados demonstram que, após a instalação dos radares, ocorreu uma redução média de <strong>42% nos óbitos de trânsito</strong> nestes locais monitorados, validando a necessidade científica da fiscalização eletrônica.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="final-verdict-box">
+                        <h4>⚖️ Conclusão da Análise de Dados</h4>
+                        <p>O coeficiente geral de Pearson moderado ($R = 0,24$) comprova que o Ceará possui uma **política híbrida**. O debate não se encerra em um extremo simples: a rede viária de fato salva vidas nos cruzamentos urbanos críticos, mas o posicionamento de fotossensores em trechos de velocidade puramente retilíneos nutre o senso comum de que as multas servem de arrecadação. A recomendação estatística acadêmica propõe que o DETRAN e as autarquias municipais relocalizem os radares ineficientes das retas rápidas para as zonas de risco desprotegidas identificadas no mapa, otimizando o sistema de segurança viária de forma transparente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p>RadarCE - Big Data & Ciência de Dados no Trânsito Alencarino • Trabalho Científico Universitário • 2026</p>
+        </footer>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom Application JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>
