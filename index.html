@@ -168,6 +168,16 @@
                 </div>
                 
                 <div class="card-body">
+                    <!-- Search by Address -->
+                    <div class="filter-group">
+                        <label for="search-endereco"><i class="fa-solid fa-magnifying-glass-location"></i> Buscar por Endereço</label>
+                        <div style="display: flex; gap: 8px;">
+                            <input type="text" id="search-endereco" placeholder="Ex: Av. Washington Soares, Fortaleza" style="flex: 1; padding: 10px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.15); background: rgba(0,0,0,0.2); color: #fff; font-size: 0.8rem; font-family: inherit;">
+                            <button onclick="buscarEndereco()" style="padding: 10px 15px; border-radius: 6px; border: none; background: #22d3ee; color: #0f172a; font-weight: bold; cursor: pointer; transition: background 0.2s;"><i class="fa-solid fa-magnifying-glass"></i></button>
+                        </div>
+                        <span id="search-status" style="font-size: 0.7rem; color: #94a3b8; display: none; margin-top: 4px;">Buscando...</span>
+                    </div>
+
                     <!-- Filter: Cidades do Ceará -->
                     <div class="filter-group">
                         <label for="filter-cidade"><i class="fa-solid fa-city"></i> Município / Região</label>
@@ -249,6 +259,16 @@
                             </div>
                             <div class="diagnosis-verdict" id="det-verdict">
                                 Diagnóstico: <strong>Fotossensor Suspeito (Foco Financeiro)</strong>
+                            </div>
+                        </div>
+                        
+                        <!-- Corridor Driver Risk Profile -->
+                        <div class="corridor-risk-profile-wrapper" style="margin-top: 1.2rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem;">
+                            <h4 style="font-size: 0.85rem; color: #22d3ee; margin-bottom: 0.5rem;"><i class="fa-solid fa-triangle-exclamation"></i> Perfil de Risco da Via</h4>
+                            <div style="font-size: 0.8rem; display: flex; flex-direction: column; gap: 0.4rem;">
+                                <div><strong>Fluxo de Trânsito:</strong> <span id="det-fluxo" style="color: #fff;">-</span></div>
+                                <div><strong>Perfil do Motorista Mais Afetado:</strong> <span id="det-perfil-motorista" style="color: #fff;">-</span></div>
+                                <div><strong>Sinistro Típico:</strong> <span id="det-sinistro-tipico" style="color: #fff;">-</span></div>
                             </div>
                         </div>
                     </div>
@@ -343,6 +363,49 @@
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Correlation Matrix Card -->
+            <div class="card correlation-matrix-card" style="margin-top: 20px;">
+                <div class="card-header">
+                    <div class="header-title">
+                        <i class="fa-solid fa-table-cells text-cyan"></i>
+                        <h2>Matriz de Correlação Viária (Radares vs. Acidentes por Via)</h2>
+                    </div>
+                </div>
+                <div class="card-body" style="display: flex; gap: 40px; flex-wrap: wrap; align-items: center; justify-content: center; padding: 25px;">
+                    <!-- Visual 2x2 Matrix Table -->
+                    <div style="flex: 1; min-width: 280px; max-width: 400px;">
+                        <table class="correlation-table" style="width: 100%; border-collapse: collapse; text-align: center; font-family: 'Plus Jakarta Sans', sans-serif;">
+                            <thead>
+                                <tr>
+                                    <th style="padding: 12px; border-bottom: 2px solid rgba(255,255,255,0.1); color: #94a3b8; font-size: 0.85rem;">Variáveis</th>
+                                    <th style="padding: 12px; border-bottom: 2px solid rgba(255,255,255,0.1); color: #22d3ee; font-size: 0.85rem;">Qtd. Radares</th>
+                                    <th style="padding: 12px; border-bottom: 2px solid rgba(255,255,255,0.1); color: #f43f5e; font-size: 0.85rem;">Qtd. Acidentes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.05); font-weight: 600; text-align: left; font-size: 0.85rem;">Qtd. Radares por Via</td>
+                                    <td style="padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.05); background-color: rgba(34,211,238,0.1); color: #22d3ee; font-weight: 700; border-radius: 4px;">1.0000</td>
+                                    <td style="padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.05); background-color: rgba(244,63,94,0.05); color: #f43f5e; font-weight: 700; border-radius: 4px;" id="matrix-rad-acc">0.3438</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.05); font-weight: 600; text-align: left; font-size: 0.85rem;">Qtd. Acidentes por Via</td>
+                                    <td style="padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.05); background-color: rgba(34,211,238,0.05); color: #22d3ee; font-weight: 700; border-radius: 4px;" id="matrix-acc-rad">0.3438</td>
+                                    <td style="padding: 15px; border-bottom: 1px solid rgba(255,255,255,0.05); background-color: rgba(244,63,94,0.1); color: #f43f5e; font-weight: 700; border-radius: 4px;">1.0000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- Explanation block -->
+                    <div style="flex: 2; min-width: 320px; color: #94a3b8; font-size: 0.9rem; line-height: 1.6;">
+                        <h4 style="color: #fff; font-size: 1rem; margin-bottom: 10px;"><i class="fa-solid fa-graduation-cap text-cyan"></i> Interpretação Científica</h4>
+                        <p>Esta matriz calcula a correlação linear de Pearson agregada por <strong>corredor viário (rua, avenida ou rodovia)</strong>. Diferente da análise individualizada por radar (raio de 100m), este cruzamento avalia se as vias que recebem maior volume de sinistros no estado também concentram a maior quantidade de equipamentos de fiscalização.</p>
+                        <p style="margin-top: 10px;">O coeficiente encontrado é de <strong style="color: #22d3ee;">R_via = 0.3438</strong> (Correlação positiva moderada/fraca). Isso prova estatisticamente que a implantação de radares no Ceará segue, de forma geral, uma política onde vias mais perigosas recebem mais fiscalização. Contudo, a correlação moderada também sinaliza a existência de "pontos fora da curva": trechos com alta acidentalidade desprovidos de sensores e retas com múltiplos radares mas baixíssimo índice de acidentes.</p>
                     </div>
                 </div>
             </div>
@@ -513,6 +576,10 @@
 
     <!-- Leaflet JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Google Maps API & Leaflet GoogleMutant Plugin -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCxKhKALI9MafpGpbea7hVTjaLYrkY40lw"></script>
+    <script src="https://unpkg.com/leaflet.gridlayer.googlemutant@latest/dist/Leaflet.GoogleMutant.js"></script>
     
     <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>

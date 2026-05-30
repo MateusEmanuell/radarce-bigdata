@@ -88,8 +88,8 @@ def executar_cruzamento():
     print("=" * 75)
     
     # 1. Carregar as bases estaduais
-    radares = carregar_radares('data/radares_ceara.csv')
-    acidentes = carregar_acidentes('data/acidentes_ceara.csv')
+    radares = carregar_radares('data/organizados/radares_ceara.csv')
+    acidentes = carregar_acidentes('data/organizados/acidentes_ceara.csv')
     
     print(f"-> Base de Radares do Ceará: {len(radares)} equipamentos carregados.")
     print(f"-> Base de Acidentes do Ceará: {len(acidentes)} ocorrências carregadas.")
@@ -132,7 +132,7 @@ def executar_cruzamento():
     lista_multas = []
     lista_acidentes = []
     
-    with open('data/radares_ceara_cruzados.csv', mode='w', encoding='utf-8', newline='') as f_out:
+    with open('data/organizados/radares_ceara_cruzados.csv', mode='w', encoding='utf-8', newline='') as f_out:
         writer = csv.writer(f_out)
         writer.writerow([
             'id', 'cidade', 'avenida', 'localizacao', 'classificacao', 
@@ -163,7 +163,7 @@ def executar_cruzamento():
                 'classificacao': rad['classificacao']
             })
             
-    print("-> Relatório estadual salvo com sucesso: 'data/radares_ceara_cruzados.csv'")
+    print("-> Relatório estadual salvo com sucesso: 'data/organizados/radares_ceara_cruzados.csv'")
     print("-" * 75)
     
     # 5. Análise de Correlação e Investigação da "Indústria da Multa"
@@ -182,6 +182,30 @@ def executar_cruzamento():
         print("  Parecer: Correlação linear moderada.")
         print("  Evidencia política de trânsito híbrida: mistura de radares prioritariamente de segurança")
         print("  com radares de posicionamento com perfil arrecadatório.")
+    print("-" * 75)
+    
+    # 5b. Correlação por Corredor Viário (Radares por Via vs. Acidentes por Via)
+    vias_radares = {}
+    for rad in radares:
+        key = (rad['cidade'], rad['avenida'])
+        vias_radares[key] = vias_radares.get(key, 0) + 1
+        
+    vias_acidentes = {}
+    for ac in acidentes:
+        key = (ac['cidade'], ac['avenida'])
+        vias_acidentes[key] = vias_acidentes.get(key, 0) + 1
+        
+    all_vias = set(vias_radares.keys()).union(set(vias_acidentes.keys()))
+    
+    lista_radares_via = []
+    lista_acidentes_via = []
+    for key in sorted(all_vias):
+        lista_radares_via.append(vias_radares.get(key, 0))
+        lista_acidentes_via.append(vias_acidentes.get(key, 0))
+        
+    coeficiente_corr_vias = calcular_correlacao_pearson(lista_radares_via, lista_acidentes_via)
+    print("ANÁLISE DE CORRELAÇÃO LINEAR DE PEARSON POR VIA (Qtd. Radares vs. Qtd. Acidentes por Via):")
+    print(f"  Coeficiente R_via = {coeficiente_corr_vias:.4f}")
     print("-" * 75)
 
     # 6. Exibir Campeões de Multas vs. Acidentes

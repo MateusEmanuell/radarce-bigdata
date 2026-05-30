@@ -48,7 +48,7 @@ def main():
     # 1. Carregar radares
     radares_cols_float = ['latitude', 'longitude']
     radares_cols_int = ['velocidade_limite', 'multas_anuais', 'faturamento_estimado_anual_rs']
-    radares_data = load_csv_as_list('data/radares_ceara.csv', radares_cols_float, radares_cols_int)
+    radares_data = load_csv_as_list('data/organizados/radares_ceara.csv', radares_cols_float, radares_cols_int)
     
     if radares_data is None:
         return
@@ -72,7 +72,7 @@ def main():
         
     # 2. Carregar acidentes
     acidentes_cols_float = ['latitude', 'longitude']
-    acidentes_data = load_csv_as_list('data/acidentes_ceara.csv', acidentes_cols_float, [])
+    acidentes_data = load_csv_as_list('data/organizados/acidentes_ceara.csv', acidentes_cols_float, [])
     
     if acidentes_data is None:
         return
@@ -82,13 +82,27 @@ def main():
     for a in acidentes_data:
         acidentes_js.append({
             "id": a["id"],
+            "numero_boletim": a["numero_boletim"],
             "cidade": a["cidade"],
             "avenida": a["avenida"],
             "tipo": a["tipo"],
             "severidade": normalize_severidade(a["severidade"]),
             "lat": a["latitude"],
             "lng": a["longitude"],
-            "data": a["data"]
+            "data": a["data"],
+            "hora": a["hora"],
+            "endereco": a["endereco"],
+            "tipo_via": a["tipo_via"],
+            "ponto_referencia": a["ponto_referencia"],
+            "condicao_climatica": a["condicao_climatica"],
+            "estado_pista": a["estado_pista"],
+            "sinalizacao": a["sinalizacao"],
+            "iluminacao": a["iluminacao"],
+            "envolvidos_perfil": a["envolvidos_perfil"],
+            "tipo_veiculo": a["tipo_veiculo"],
+            "estado_vitima": a["estado_vitima"],
+            "perfil_condutor_principal": a["perfil_condutor_principal"],
+            "fluxo_transito": a["fluxo_transito"]
         })
         
     print(f"-> {len(radares_js)} Radares lidos do CSV.")
