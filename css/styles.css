@@ -1135,6 +1135,12 @@ body {
     }
 }
 
+@media (min-width: 1024px) {
+    .verdict-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
 .verdict-col {
     display: flex;
     flex-direction: column;
@@ -1458,5 +1464,261 @@ body {
     font-size: 0.75rem;
     color: var(--text-muted);
     line-height: 1.4;
+}
+
+/* ==========================================================================
+   MOBILE RESPONSIVENESS (< 768px)
+   ========================================================================== */
+@media (max-width: 767px) {
+    .app-container {
+        padding: 10px;
+        gap: 16px;
+    }
+    
+    .card {
+        border-radius: 12px;
+    }
+    
+    .card-header {
+        padding: 12px 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .card-header .header-title {
+        width: 100%;
+    }
+    
+    /* Header layout stack */
+    .main-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 16px;
+        gap: 12px;
+    }
+    
+    .debate-toggle {
+        justify-content: center;
+        width: 100%;
+        max-width: 320px;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .header-actions {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .btn-download-abnt {
+        width: 100%;
+        justify-content: center;
+        padding: 10px 16px;
+    }
+    
+    /* KPI section 2 columns */
+    .kpi-section {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    
+    .kpi-card {
+        padding: 10px 12px;
+        gap: 10px;
+        border-radius: 12px;
+    }
+    
+    .kpi-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1.1rem;
+        border-radius: 8px;
+        flex-shrink: 0;
+    }
+    
+    .kpi-value {
+        font-size: 1.15rem;
+    }
+    
+    .kpi-label {
+        font-size: 0.65rem;
+        letter-spacing: 0px;
+    }
+    
+    .tooltip-container {
+        top: 6px;
+        right: 8px;
+        font-size: 0.7rem;
+    }
+    
+    /* Map layout stacking & height adjustment */
+    .map-card {
+        min-height: auto;
+    }
+    
+    .map-wrapper {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        overflow: visible;
+    }
+    
+    #map {
+        height: 280px;
+        flex: none;
+    }
+    
+    /* Map floating controls placement */
+    .map-layers-control {
+        gap: 4px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        width: 100%;
+    }
+    
+    .btn-layer {
+        padding: 5px 8px;
+        font-size: 0.72rem;
+    }
+    
+    /* Map legend repositioned to be inline & stack */
+    .map-legend {
+        position: static;
+        margin: 0;
+        max-width: 100%;
+        background: rgba(10, 12, 16, 0.95);
+        border: none;
+        border-top: 1px solid var(--border-color);
+        border-radius: 0 0 12px 12px;
+        padding: 12px 16px;
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        gap: 8px 12px;
+        justify-content: center;
+        pointer-events: auto;
+        box-shadow: none;
+    }
+    
+    .map-legend h4 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 2px;
+    }
+    
+    .legend-item {
+        font-size: 0.7rem;
+        gap: 6px;
+    }
+    
+    .legend-divider {
+        display: none;
+    }
+    
+    /* Search box styling */
+    .sidebar-card {
+        min-height: auto;
+    }
+    
+    .sidebar-card .card-body {
+        padding: 16px !important;
+    }
+    
+    /* Scatter Chart quadrant overlays text cleaning */
+    .quad-desc {
+        display: none !important;
+    }
+    
+    .quadrant-overlay {
+        top: 40px;
+        bottom: 30px;
+        left: 30px;
+        right: 15px;
+    }
+    
+    .quadrant {
+        padding: 4px;
+    }
+    
+    .quad-label {
+        font-size: 0.6rem;
+    }
+    
+    .scatter-wrapper {
+        height: 280px;
+    }
+    
+    /* Simulator output boxes */
+    .simulator-grid {
+        padding: 16px !important;
+        gap: 16px;
+    }
+    
+    .sim-output-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+    
+    .sim-output-box {
+        padding: 12px 8px;
+        border-radius: 12px;
+    }
+    
+    .sim-box-val {
+        font-size: 1.15rem;
+    }
+    
+    .sim-box-lbl {
+        font-size: 0.62rem;
+    }
+    
+    .sim-box-delta {
+        font-size: 0.65rem;
+        margin-top: 4px;
+    }
+    
+    .sim-box-status-desc {
+        font-size: 0.62rem;
+        margin-top: 4px;
+    }
+    
+    .btn-strategy {
+        padding: 8px;
+        border-radius: 8px;
+    }
+    
+    .btn-strategy span {
+        font-size: 0.75rem;
+    }
+    
+    .btn-strategy small {
+        font-size: 0.6rem;
+    }
+    
+    /* Other panels */
+    .verdict-grid, .methodology-grid {
+        padding: 16px !important;
+        gap: 16px;
+    }
+    
+    .final-verdict-box {
+        margin: 0 16px 16px;
+        padding: 12px;
+        border-radius: 12px;
+    }
+    
+    .method-col p, .verdict-col p {
+        text-align: left;
+    }
+    
+    .formula-box {
+        padding: 8px;
+    }
+    
+    .formula-box code {
+        font-size: 0.78rem;
+    }
 }
 

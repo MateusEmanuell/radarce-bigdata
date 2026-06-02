@@ -1477,6 +1477,12 @@ function showRadarDetails(radar) {
     document.getElementById("det-fluxo").innerText = fluxo;
     document.getElementById("det-perfil-motorista").innerText = perfil;
     document.getElementById("det-sinistro-tipico").innerText = sinistroTipico;
+
+    // Scroll to details on mobile screens
+    const detailContainer = document.querySelector('.radar-detail-container');
+    if (detailContainer && window.innerWidth < 1024) {
+        detailContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
 }
 
 // ==========================================================================
